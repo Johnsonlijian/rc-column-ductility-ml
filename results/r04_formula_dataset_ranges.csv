@@ -1,0 +1,8 @@
+variable,label,n,min,p25,median,p75,max
+fc_MPa,"Concrete strength, MPa",79,18.9,29.5,31.6,39.65,109.5
+fy_long_MPa,"Longitudinal steel yield, MPa",79,296.0,366.0,382.0,446.0,506.0
+rho_long,Longitudinal reinforcement ratio,79,0.0046,0.0213,0.0257,0.035250000000000004,0.0513
+rho_trans,Transverse reinforcement ratio as stored,79,0.0,0.015,0.51,1.02,4.27
+phys_axial_ratio,Axial-load ratio P/Agfc,79,0.0,0.0797046367776355,0.13743188010899182,0.25915824625848816,0.9003429878048782
+L_over_h,Shear-span/aspect ratio proxy L/H,79,1.0,1.5,2.0,4.349045346062052,6.557377049180328
+ductility_estimate,Observed displacement ductility,79,0.4341,3.05115,5.2306,7.873900000000001,16.7139

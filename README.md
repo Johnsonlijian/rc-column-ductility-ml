@@ -15,13 +15,15 @@ Machine learning models trained on pooled structural engineering datasets often 
 - **Campaign hierarchy is substantial** (ICC(1) ≈ 0.501), so specimen-level random splits are not a valid transfer test
 - **Campaign hierarchy also appears in key predictors**: R03 feature ICCs show strong source-domain structure for shear-span ratio, concrete strength, reinforcement ratios and axial-load ratio
 - **Low-complexity and regularized models partly mitigate transfer failure**, but group-bootstrap intervals still cross zero for absolute positive R²
-- Empirical formulas are retained as **bounded full-pool stress-test baselines** until original calibration-domain and input-definition checks are completed
+- Empirical formulas are retained as **bounded full-pool stress-test surrogates** until equation-level reimplementation, original calibration-domain extraction and input-definition checks are completed
+- **R04 reference audit passes metadata authenticity** for the 48-entry source bank, while final manuscript use still requires claim-by-claim citation insertion
 
 ## Repository structure
 
 ```
 .
 ├── README.md                    # This file
+├── VERIFIED_REFERENCES_R04_CLEAN.md # Metadata-authenticated reference bank
 ├── requirements.txt             # Python dependencies
 ├── LICENSE                      # MIT License
 ├── .gitignore                   # Git ignore rules
@@ -38,14 +40,20 @@ Machine learning models trained on pooled structural engineering datasets often 
 │   ├── 06_build_reproducibility.py      # Reproducibility package builder
 │   ├── run_r02_method_hardening.py      # R02 baselines, LOGO, bootstrap, stability
 │   ├── run_r03_campaign_structure_audit.py # R03 campaign/source-domain ICC analysis
-│   └── run_r03_empirical_formula_audit.py  # R03 real-data formula stress-test scaffold
+│   ├── run_r03_empirical_formula_audit.py  # R03 real-data formula stress-test scaffold
+│   ├── run_r04_reference_audit.py          # R04 reference authenticity and cleanup audit
+│   ├── run_r04_formula_domain_audit.py     # R04 formula calibration-domain gate
+│   └── run_r04_realdata_figures.py         # R04 real-data figure replacements
 ├── results/
 │   ├── r02_method_hardening_performance.csv
 │   ├── r02_group_bootstrap_r2_ci.csv
 │   ├── r02_group_bootstrap_delta_ci.csv
 │   ├── r02_lasso_feature_stability.csv
 │   ├── r03_feature_campaign_icc.csv
-│   └── r03_empirical_formula_stress_test_metrics.csv
+│   ├── r03_empirical_formula_stress_test_metrics.csv
+│   ├── r04_reference_audit.md
+│   ├── r04_formula_domain_audit.md
+│   └── r04_formula_domain_specimen_flags.csv
 └── figures/                      # Generated manuscript figures (PNG + PDF)
 ```
 
@@ -79,6 +87,9 @@ python 03_run_extended_analyses.py       # Supplementary diagnostics
 python run_r02_method_hardening.py       # R02 leakage-safe baselines and figures
 python run_r03_campaign_structure_audit.py # R03 source-domain feature ICCs
 python run_r03_empirical_formula_audit.py  # R03 formula stress-test scaffold
+python run_r04_reference_audit.py          # R04 reference/source metadata gate
+python run_r04_formula_domain_audit.py     # R04 formula-domain fairness gate
+python run_r04_realdata_figures.py         # R04 real-data replacement figures
 python 05_plot_figures.py                 # Generate all figures
 ```
 
@@ -90,7 +101,13 @@ The processed dataset contains 79 valid-group RC column specimens from 16 experi
 
 ## Figure provenance
 
-Only figures generated from repository source data and scripts should be used as scientific evidence. Conceptual schematics must be labelled as such. R03 added real-data campaign-structure and empirical-formula stress-test figures; earlier mock/synthetic figure sketches should not be treated as submission evidence.
+Only figures generated from repository source data and scripts should be used as scientific evidence. Conceptual schematics must be labelled as such. R04 adds real-data replacements for previous mock/synthetic feature, generalization-gap and synthesis sketches:
+
+- `figures/R04_feature_transfer_realdata.*`
+- `figures/R04_group_error_realdata.*`
+- `figures/R04_source_aware_synthesis_realdata.*`
+
+Earlier mock/synthetic figure sketches should not be treated as submission evidence.
 
 ## Dependencies
 
