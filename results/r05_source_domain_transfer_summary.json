@@ -1,0 +1,38 @@
+{
+  "n_specimens": 79,
+  "n_campaigns": 16,
+  "target_icc1": 0.5086577461173423,
+  "best_logo_model": {
+    "model": "Lasso alpha1 + all",
+    "protocol": "LOCO",
+    "R2": 0.18192389679136045,
+    "RMSE": 3.41052532476149,
+    "MAE": 2.8246235493596026,
+    "bias": -0.024944988361586703
+  },
+  "lasso_logo": {
+    "model": "Lasso alpha1 + all",
+    "protocol": "LOCO",
+    "R2": 0.18192389679136045,
+    "RMSE": 3.41052532476149,
+    "MAE": 2.8246235493596026,
+    "bias": -0.024944988361586703
+  },
+  "files": {
+    "campaign_atlas": "results/r05_campaign_domain_atlas.csv",
+    "icc": "results/r05_campaign_feature_icc.csv",
+    "logo_predictions": "results/r05_logo_oof_predictions.csv",
+    "logo_global": "results/r05_logo_global_metrics.csv",
+    "logo_campaign": "results/r05_logo_campaign_transfer_map.csv",
+    "source_count": "results/r05_source_count_learning_curve.csv",
+    "source_count_summary": "results/r05_source_count_learning_curve_summary.csv",
+    "source_bootstrap_pairwise": "results/r05_logo_pairwise_source_bootstrap.csv",
+    "feature_taxonomy": "results/r05_feature_taxonomy.csv",
+    "figures": [
+      "upgraded_figures/R05_campaign_domain_atlas.pdf",
+      "upgraded_figures/R05_logo_transfer_map.pdf",
+      "upgraded_figures/R05_source_count_learning_curve.pdf",
+      "upgraded_figures/R05_feature_taxonomy.pdf"
+    ]
+  }
+}

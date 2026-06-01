@@ -1,0 +1,554 @@
+filename,specimen_ref,source_group,ductility_estimate,model,prediction,residual
+10013015.txt,"Paultre, Legeron,  July-August 2000 test 10013015",paultre_2000,6.6068,Dummy mean,6.006222972972972,-0.6005770270270281
+10013025.txt,"Paultre, Legeron,  July-August 2000 test 10013025",paultre_2000,5.2756,Dummy mean,6.006222972972972,0.7306229729729719
+10013040.txt,"Paultre, Legeron,  July-August 2000 test 10013040",paultre_2000,2.7538,Dummy mean,6.006222972972972,3.2524229729729717
+1005540.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1005540",paultre_2001,6.2914,Dummy mean,5.8585319999999985,-0.4328680000000018
+1006025.txt,"Paultre, Legeron,  July-August 2000 test 1006025",paultre_2000,3.4031,Dummy mean,6.006222972972972,2.603122972972972
+1006040.txt,"Paultre, Legeron,  July-August 2000 test 1006040",paultre_2000,3.221,Dummy mean,6.006222972972972,2.7852229729729716
+1006052.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1006052",paultre_2001,4.0013,Dummy mean,5.8585319999999985,1.8572319999999989
+1206040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1206040",paultre_2001,6.4793,Dummy mean,5.8585319999999985,-0.6207680000000018
+806040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 806040",paultre_2001,9.5589,Dummy mean,5.8585319999999985,-3.700368000000001
+ang81u3.txt,Ang et al. 1981 Specimen 3,ang_1981,4.7163,Dummy mean,5.884498701298702,1.1681987012987012
+ang81u4.txt,Ang et al. 1981 Specimen 4,ang_1981,7.8981,Dummy mean,5.884498701298702,-2.013601298701299
+at75n10.txt,"Atalay and Penzien, 1975, Spec. 10",atalay_1975,3.2199,Dummy mean,6.001601315789474,2.7817013157894737
+at75n11.txt,"Atalay and Penzien, 1975, Spec. 11",atalay_1975,1.8967,Dummy mean,6.001601315789474,4.104901315789474
+at75n9.txt,"Atalay and Penzien, 1975, Spec. 9",atalay_1975,4.4825,Dummy mean,6.001601315789474,1.5191013157894737
+gill79s1.txt,Gill et al. 1979 Specimen 1,gill_1979,6.6101,Dummy mean,5.974293333333332,-0.6358066666666682
+gill79s2.txt,Gill et al. 1979 Specimen 2,gill_1979,4.9364,Dummy mean,5.974293333333332,1.037893333333332
+gill79s3.txt,Gill et al. 1979 Specimen 3,gill_1979,3.0561,Dummy mean,5.974293333333332,2.918193333333332
+gill79s4.txt,Gill et al. 1979 Specimen 4,gill_1979,3.0462,Dummy mean,5.974293333333332,2.928093333333332
+Pujol_10-2-2S.txt,"Pujol 2002, No. 10-2-2.25S",pujol_2002,0.5161,Dummy mean,6.028836363636364,5.512736363636364
+Pujol_10-3-1.5N.txt,"Pujol 2002, No. 10-3-1.5N",pujol_2002,0.9843,Dummy mean,6.028836363636364,5.044536363636364
+zho1007.txt,"Zhou et al. 1985, Specimen 1007",zhou_1985,1.9223,Dummy mean,6.064359210526315,4.142059210526315
+zho1309.txt,"Zhou et al. 1985, Specimen 1309",zhou_1985,0.9235,Dummy mean,6.064359210526315,5.140859210526315
+zho806.txt,"Zhou et al. 1985, specimen 806",zhou_1985,1.9837,Dummy mean,6.064359210526315,4.080659210526315
+ang85u10.txt,"Ang et al. 1985, Spec. 10",ang_1985,1.4253,Dummy mean,6.390048484848484,4.964748484848484
+ang85u12.txt,"Ang et al. 1985, Spec. 12",ang_1985,2.0377,Dummy mean,6.390048484848484,4.352348484848484
+ang85u13.txt,"Ang et al. 1985, Spec. 13",ang_1985,3.7603,Dummy mean,6.390048484848484,2.6297484848484842
+ang85u16.txt,"Ang et al. 1985, Spec. 16",ang_1985,4.6589,Dummy mean,6.390048484848484,1.7311484848484842
+ang85u2.txt,"Ang et al. 1985, Spec. 2",ang_1985,5.3532,Dummy mean,6.390048484848484,1.036848484848484
+ang85u20.txt,"Ang et al. 1985, Spec. 20",ang_1985,2.3935,Dummy mean,6.390048484848484,3.9965484848484842
+ang85u22.txt,"Ang et al. 1985, Spec. 22",ang_1985,4.6791,Dummy mean,6.390048484848484,1.7109484848484842
+ang85u24.txt,"Ang et al. 1985, Spec. 24",ang_1985,6.4697,Dummy mean,6.390048484848484,-0.07965151515151536
+ang85u25.txt,"Ang et al. 1985, Spec. 25",ang_1985,4.2234,Dummy mean,6.390048484848484,2.1666484848484844
+ang85u4.txt,"Ang et al. 1985, Spec. 4",ang_1985,2.2485,Dummy mean,6.390048484848484,4.141548484848484
+ang85u6.txt,"Ang et al. 1985, Spec. 6",ang_1985,0.4787,Dummy mean,6.390048484848484,5.911348484848484
+ang85u8.txt,"Ang et al. 1985, Spec. 8",ang_1985,2.5503,Dummy mean,6.390048484848484,3.839748484848484
+ang85u9.txt,"Ang et al. 1985, Spec. 9",ang_1985,3.699,Dummy mean,6.390048484848484,2.6910484848484844
+arak1.txt,"Arakawa et al. 1987, Spec. 1",arakawa_1987,5.2306,Dummy mean,5.516832835820895,0.2862328358208952
+arak10.txt,Arakawa et al. 1987 No.10,arakawa_1987,7.149,Dummy mean,5.516832835820895,-1.632167164179105
+arak11.txt,"Arakawa et al. 1987, Spec. 11",arakawa_1987,2.2033,Dummy mean,5.516832835820895,3.313532835820895
+arak12.txt,"Arakawa et al. 1987, Spec. 12",arakawa_1987,8.6562,Dummy mean,5.516832835820895,-3.139367164179105
+arak13.txt,"Arakawa et al. 1987, Spec. 13",arakawa_1987,11.0001,Dummy mean,5.516832835820895,-5.483267164179105
+arak14.txt,"Arakawa et al. 1987, Spec. 14",arakawa_1987,10.625,Dummy mean,5.516832835820895,-5.108167164179105
+arak2.txt,"Arakawa et al. 1987, Spec. 2",arakawa_1987,5.3967,Dummy mean,5.516832835820895,0.12013283582089507
+arak20.txt,"Arakawa et al. 1988, Spec. 20",arakawa_1988,5.2029,Dummy mean,5.73302857142857,0.5301285714285706
+arak21.txt,"Arakawa et al. 1988, Spec. 21",arakawa_1988,5.6119,Dummy mean,5.73302857142857,0.12112857142856992
+arak22.txt,"Arakawa et al. 1988, Spec. 22",arakawa_1988,8.0491,Dummy mean,5.73302857142857,-2.316071428571429
+arak23.txt,"Arakawa et al. 1988, Spec. 23",arakawa_1988,7.5684,Dummy mean,5.73302857142857,-1.8353714285714293
+arak24.txt,"Arakawa et al. 1988, Spec. 24",arakawa_1988,8.5626,Dummy mean,5.73302857142857,-2.8295714285714295
+arak25.txt,"Arakawa et al. 1988, Spec. 25",arakawa_1988,7.0713,Dummy mean,5.73302857142857,-1.3382714285714297
+arak26.txt,"Arakawa et al. 1988, Spec. 26",arakawa_1988,7.7145,Dummy mean,5.73302857142857,-1.9814714285714299
+arak27.txt,"Arakawa et al. 1988, Spec. 27",arakawa_1988,6.9074,Dummy mean,5.73302857142857,-1.1743714285714297
+arak28.txt,"Arakawa et al. 1988, Spec. 28",arakawa_1988,7.7207,Dummy mean,5.73302857142857,-1.9876714285714296
+arak3.txt,"Arakawa et al. 1987, Spec. 3",arakawa_1987,6.3437,Dummy mean,5.516832835820895,-0.826867164179105
+arak4.txt,"Arakawa et al. 1987, Spec. 4",arakawa_1987,7.6452,Dummy mean,5.516832835820895,-2.128367164179105
+arak6.txt,"Arakawa et al. 1987, Spec. 6",arakawa_1987,10.1765,Dummy mean,5.516832835820895,-4.659667164179106
+arak8.txt,"Arakawa et al. 1987, Spec. 8",arakawa_1987,11.3334,Dummy mean,5.516832835820895,-5.816567164179104
+arak9.txt,"Arakawa et al. 1987, Spec. 9",arakawa_1987,10.3333,Dummy mean,5.516832835820895,-4.816467164179104
+dav75u1.txt,"Davey 1975, Spec. 1",davey_1975,3.3047,Dummy mean,6.0326986842105255,2.7279986842105255
+dav75u2.txt,"Davey 1975, Spec. 2",davey_1975,3.4969,Dummy mean,6.0326986842105255,2.5357986842105253
+dav75u3.txt,"Davey 1975, Spec. 3",davey_1975,0.4341,Dummy mean,6.0326986842105255,5.5985986842105255
+graf01C5.txt,"Graff, 2001, C5",graff_2001,14.4632,Dummy mean,5.541025333333332,-8.922174666666669
+graf01C6.txt,"graff,2001,C6",graff_2001,11.6463,Dummy mean,5.541025333333332,-6.105274666666668
+graf01C7.txt,"graff,2001,c7",graff_2001,12.5242,Dummy mean,5.541025333333332,-6.9831746666666685
+graf01C8.txt,"graff,2001,c8",graff_2001,11.5102,Dummy mean,5.541025333333332,-5.969174666666667
+j2spbaa1.txt,BRI No. 2 (Japan) spbaa1,bri_na,8.8402,Dummy mean,5.598338356164383,-3.241861643835616
+j3ws21bs.txt,BRI No. 3 (Japan) ws21bs,bri_na,16.6097,Dummy mean,5.598338356164383,-11.011361643835617
+j3ws22bs.txt,BRI No. 3 (Japan) ws22bs,bri_na,7.8497,Dummy mean,5.598338356164383,-2.251361643835617
+j3ws25bs.txt,BRI No. 3 (Japan) ws25bs,bri_na,1.08,Dummy mean,5.598338356164383,4.518338356164383
+j3ws26bs.txt,BRI No. 3 (Japan) ws26bs,bri_na,5.9486,Dummy mean,5.598338356164383,-0.35026164383561653
+j3ws27bs.txt,BRI No. 3 (Japan) ws27bs,bri_na,16.7139,Dummy mean,5.598338356164383,-11.115561643835616
+mcdanielS1-2.txt,"McDaniel 1997, S1-2",mcdaniel_1997,2.9972,Dummy mean,5.951577922077921,2.954377922077921
+mcdanielS1.txt,"McDaniel 1997, S1",mcdaniel_1997,4.4521,Dummy mean,5.951577922077921,1.4994779220779213
+sod01C1.txt,"Soderstrom, 2001,C1",soderstrom_2001,9.0167,Dummy mean,5.737209333333332,-3.2794906666666686
+sod01C2.txt,"Soderstrom, 2001,C2",soderstrom_2001,11.9756,Dummy mean,5.737209333333332,-6.238390666666668
+sod01C3.txt,"Soderstrom, 2001,C3",soderstrom_2001,12.896,Dummy mean,5.737209333333332,-7.158790666666669
+sod01C4.txt,"Soderstrom, 2001,C4",soderstrom_2001,1.5418,Dummy mean,5.737209333333332,4.195409333333331
+wong90u1.txt,"Wong et al. 1990, Spec. 1",wong_1990,4.7725,Dummy mean,5.994261842105263,1.2217618421052627
+wong90u2.txt,"Wong et al. 1990, Spec. 2",wong_1990,1.6482,Dummy mean,5.994261842105263,4.346061842105263
+wong90u3.txt,"Wong et al. 1990, Spec. 3",wong_1990,3.7362,Dummy mean,5.994261842105263,2.2580618421052625
+10013015.txt,"Paultre, Legeron,  July-August 2000 test 10013015",paultre_2000,6.6068,Ridge alpha10 + all,6.243228833730177,-0.3635711662698231
+10013025.txt,"Paultre, Legeron,  July-August 2000 test 10013025",paultre_2000,5.2756,Ridge alpha10 + all,5.448875877437631,0.1732758774376313
+10013040.txt,"Paultre, Legeron,  July-August 2000 test 10013040",paultre_2000,2.7538,Ridge alpha10 + all,4.656338634891881,1.9025386348918811
+1005540.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1005540",paultre_2001,6.2914,Ridge alpha10 + all,6.730164290181441,0.4387642901814406
+1006025.txt,"Paultre, Legeron,  July-August 2000 test 1006025",paultre_2000,3.4031,Ridge alpha10 + all,5.201044748858289,1.797944748858289
+1006040.txt,"Paultre, Legeron,  July-August 2000 test 1006040",paultre_2000,3.221,Ridge alpha10 + all,4.265154065559473,1.0441540655594732
+1006052.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1006052",paultre_2001,4.0013,Ridge alpha10 + all,5.820345952643726,1.8190459526437266
+1206040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1206040",paultre_2001,6.4793,Ridge alpha10 + all,6.708262487945905,0.22896248794590512
+806040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 806040",paultre_2001,9.5589,Ridge alpha10 + all,5.740388267495162,-3.818511732504837
+ang81u3.txt,Ang et al. 1981 Specimen 3,ang_1981,4.7163,Ridge alpha10 + all,1.8495007524094245,-2.866799247590576
+ang81u4.txt,Ang et al. 1981 Specimen 4,ang_1981,7.8981,Ridge alpha10 + all,2.920224872529747,-4.977875127470254
+at75n10.txt,"Atalay and Penzien, 1975, Spec. 10",atalay_1975,3.2199,Ridge alpha10 + all,5.208265881980426,1.9883658819804264
+at75n11.txt,"Atalay and Penzien, 1975, Spec. 11",atalay_1975,1.8967,Ridge alpha10 + all,5.1102905934286795,3.2135905934286795
+at75n9.txt,"Atalay and Penzien, 1975, Spec. 9",atalay_1975,4.4825,Ridge alpha10 + all,5.292833166538143,0.8103331665381432
+gill79s1.txt,Gill et al. 1979 Specimen 1,gill_1979,6.6101,Ridge alpha10 + all,-0.2629699784395241,-6.873069978439524
+gill79s2.txt,Gill et al. 1979 Specimen 2,gill_1979,4.9364,Ridge alpha10 + all,0.3912086347638546,-4.545191365236145
+gill79s3.txt,Gill et al. 1979 Specimen 3,gill_1979,3.0561,Ridge alpha10 + all,-1.9426146920786271,-4.998714692078627
+gill79s4.txt,Gill et al. 1979 Specimen 4,gill_1979,3.0462,Ridge alpha10 + all,-3.9883932366181476,-7.034593236618147
+Pujol_10-2-2S.txt,"Pujol 2002, No. 10-2-2.25S",pujol_2002,0.5161,Ridge alpha10 + all,3.954759195499065,3.4386591954990653
+Pujol_10-3-1.5N.txt,"Pujol 2002, No. 10-3-1.5N",pujol_2002,0.9843,Ridge alpha10 + all,3.7645137729886633,2.780213772988663
+zho1007.txt,"Zhou et al. 1985, Specimen 1007",zhou_1985,1.9223,Ridge alpha10 + all,8.303818833434812,6.3815188334348125
+zho1309.txt,"Zhou et al. 1985, Specimen 1309",zhou_1985,0.9235,Ridge alpha10 + all,8.040037088475627,7.116537088475627
+zho806.txt,"Zhou et al. 1985, specimen 806",zhou_1985,1.9837,Ridge alpha10 + all,8.32504639911876,6.34134639911876
+ang85u10.txt,"Ang et al. 1985, Spec. 10",ang_1985,1.4253,Ridge alpha10 + all,7.2030761065442634,5.777776106544263
+ang85u12.txt,"Ang et al. 1985, Spec. 12",ang_1985,2.0377,Ridge alpha10 + all,6.3466175034607115,4.3089175034607115
+ang85u13.txt,"Ang et al. 1985, Spec. 13",ang_1985,3.7603,Ridge alpha10 + all,6.790928975439019,3.0306289754390194
+ang85u16.txt,"Ang et al. 1985, Spec. 16",ang_1985,4.6589,Ridge alpha10 + all,5.761477948524339,1.1025779485243392
+ang85u2.txt,"Ang et al. 1985, Spec. 2",ang_1985,5.3532,Ridge alpha10 + all,5.333244625493162,-0.019955374506838375
+ang85u20.txt,"Ang et al. 1985, Spec. 20",ang_1985,2.3935,Ridge alpha10 + all,6.126921242028464,3.7334212420284643
+ang85u22.txt,"Ang et al. 1985, Spec. 22",ang_1985,4.6791,Ridge alpha10 + all,5.196508860445497,0.5174088604454967
+ang85u24.txt,"Ang et al. 1985, Spec. 24",ang_1985,6.4697,Ridge alpha10 + all,5.922270795972937,-0.547429204027063
+ang85u25.txt,"Ang et al. 1985, Spec. 25",ang_1985,4.2234,Ridge alpha10 + all,4.266847642521867,0.04344764252186728
+ang85u4.txt,"Ang et al. 1985, Spec. 4",ang_1985,2.2485,Ridge alpha10 + all,5.348130713700643,3.099630713700643
+ang85u6.txt,"Ang et al. 1985, Spec. 6",ang_1985,0.4787,Ridge alpha10 + all,5.215800963851855,4.737100963851855
+ang85u8.txt,"Ang et al. 1985, Spec. 8",ang_1985,2.5503,Ridge alpha10 + all,7.1617857559234634,4.611485755923463
+ang85u9.txt,"Ang et al. 1985, Spec. 9",ang_1985,3.699,Ridge alpha10 + all,7.244510742344023,3.545510742344023
+arak1.txt,"Arakawa et al. 1987, Spec. 1",arakawa_1987,5.2306,Ridge alpha10 + all,3.491890900899697,-1.7387090991003031
+arak10.txt,Arakawa et al. 1987 No.10,arakawa_1987,7.149,Ridge alpha10 + all,6.159150846261482,-0.9898491537385183
+arak11.txt,"Arakawa et al. 1987, Spec. 11",arakawa_1987,2.2033,Ridge alpha10 + all,4.162336310610485,1.9590363106104847
+arak12.txt,"Arakawa et al. 1987, Spec. 12",arakawa_1987,8.6562,Ridge alpha10 + all,5.212847912735802,-3.4433520872641985
+arak13.txt,"Arakawa et al. 1987, Spec. 13",arakawa_1987,11.0001,Ridge alpha10 + all,6.400126206538928,-4.599973793461071
+arak14.txt,"Arakawa et al. 1987, Spec. 14",arakawa_1987,10.625,Ridge alpha10 + all,7.2918221187571,-3.3331778812429
+arak2.txt,"Arakawa et al. 1987, Spec. 2",arakawa_1987,5.3967,Ridge alpha10 + all,4.1739478530396354,-1.2227521469603646
+arak20.txt,"Arakawa et al. 1988, Spec. 20",arakawa_1988,5.2029,Ridge alpha10 + all,7.689339289914127,2.486439289914127
+arak21.txt,"Arakawa et al. 1988, Spec. 21",arakawa_1988,5.6119,Ridge alpha10 + all,6.529775664056808,0.9178756640568073
+arak22.txt,"Arakawa et al. 1988, Spec. 22",arakawa_1988,8.0491,Ridge alpha10 + all,5.460759297613583,-2.5883407023864162
+arak23.txt,"Arakawa et al. 1988, Spec. 23",arakawa_1988,7.5684,Ridge alpha10 + all,7.212756377459389,-0.35564362254061077
+arak24.txt,"Arakawa et al. 1988, Spec. 24",arakawa_1988,8.5626,Ridge alpha10 + all,6.864203601934674,-1.6983963980653254
+arak25.txt,"Arakawa et al. 1988, Spec. 25",arakawa_1988,7.0713,Ridge alpha10 + all,6.875496868556787,-0.19580313144321249
+arak26.txt,"Arakawa et al. 1988, Spec. 26",arakawa_1988,7.7145,Ridge alpha10 + all,7.05661120121945,-0.65788879878055
+arak27.txt,"Arakawa et al. 1988, Spec. 27",arakawa_1988,6.9074,Ridge alpha10 + all,6.109631076465734,-0.7977689235342664
+arak28.txt,"Arakawa et al. 1988, Spec. 28",arakawa_1988,7.7207,Ridge alpha10 + all,7.56309877796918,-0.15760122203082005
+arak3.txt,"Arakawa et al. 1987, Spec. 3",arakawa_1987,6.3437,Ridge alpha10 + all,3.6342458025565003,-2.7094541974435
+arak4.txt,"Arakawa et al. 1987, Spec. 4",arakawa_1987,7.6452,Ridge alpha10 + all,4.5688580657414235,-3.0763419342585765
+arak6.txt,"Arakawa et al. 1987, Spec. 6",arakawa_1987,10.1765,Ridge alpha10 + all,5.329036561438346,-4.847463438561655
+arak8.txt,"Arakawa et al. 1987, Spec. 8",arakawa_1987,11.3334,Ridge alpha10 + all,6.180911912927634,-5.152488087072365
+arak9.txt,"Arakawa et al. 1987, Spec. 9",arakawa_1987,10.3333,Ridge alpha10 + all,4.707262543619766,-5.626037456380233
+dav75u1.txt,"Davey 1975, Spec. 1",davey_1975,3.3047,Ridge alpha10 + all,9.639199346343094,6.334499346343094
+dav75u2.txt,"Davey 1975, Spec. 2",davey_1975,3.4969,Ridge alpha10 + all,9.782584465309307,6.285684465309307
+dav75u3.txt,"Davey 1975, Spec. 3",davey_1975,0.4341,Ridge alpha10 + all,9.683442025457861,9.24934202545786
+graf01C5.txt,"Graff, 2001, C5",graff_2001,14.4632,Ridge alpha10 + all,6.75496266916587,-7.70823733083413
+graf01C6.txt,"graff,2001,C6",graff_2001,11.6463,Ridge alpha10 + all,6.537218161332692,-5.109081838667308
+graf01C7.txt,"graff,2001,c7",graff_2001,12.5242,Ridge alpha10 + all,6.537218161332692,-5.986981838667308
+graf01C8.txt,"graff,2001,c8",graff_2001,11.5102,Ridge alpha10 + all,6.75496266916587,-4.755237330834129
+j2spbaa1.txt,BRI No. 2 (Japan) spbaa1,bri_na,8.8402,Ridge alpha10 + all,10.428360191772207,1.5881601917722072
+j3ws21bs.txt,BRI No. 3 (Japan) ws21bs,bri_na,16.6097,Ridge alpha10 + all,11.98728389247714,-4.622416107522859
+j3ws22bs.txt,BRI No. 3 (Japan) ws22bs,bri_na,7.8497,Ridge alpha10 + all,6.291343790258926,-1.5583562097410741
+j3ws25bs.txt,BRI No. 3 (Japan) ws25bs,bri_na,1.08,Ridge alpha10 + all,10.834321551879675,9.754321551879675
+j3ws26bs.txt,BRI No. 3 (Japan) ws26bs,bri_na,5.9486,Ridge alpha10 + all,5.929962851488906,-0.018637148511094104
+j3ws27bs.txt,BRI No. 3 (Japan) ws27bs,bri_na,16.7139,Ridge alpha10 + all,11.26292157870823,-5.450978421291769
+mcdanielS1-2.txt,"McDaniel 1997, S1-2",mcdaniel_1997,2.9972,Ridge alpha10 + all,3.0154748011223313,0.018274801122331485
+mcdanielS1.txt,"McDaniel 1997, S1",mcdaniel_1997,4.4521,Ridge alpha10 + all,3.267497726424218,-1.1846022735757815
+sod01C1.txt,"Soderstrom, 2001,C1",soderstrom_2001,9.0167,Ridge alpha10 + all,8.909658752312476,-0.10704124768752443
+sod01C2.txt,"Soderstrom, 2001,C2",soderstrom_2001,11.9756,Ridge alpha10 + all,9.004630680391013,-2.9709693196089866
+sod01C3.txt,"Soderstrom, 2001,C3",soderstrom_2001,12.896,Ridge alpha10 + all,9.574400494127524,-3.321599505872477
+sod01C4.txt,"Soderstrom, 2001,C4",soderstrom_2001,1.5418,Ridge alpha10 + all,9.58667299706925,8.04487299706925
+wong90u1.txt,"Wong et al. 1990, Spec. 1",wong_1990,4.7725,Ridge alpha10 + all,7.630438185698945,2.857938185698945
+wong90u2.txt,"Wong et al. 1990, Spec. 2",wong_1990,1.6482,Ridge alpha10 + all,5.687627169498816,4.039427169498816
+wong90u3.txt,"Wong et al. 1990, Spec. 3",wong_1990,3.7362,Ridge alpha10 + all,8.485936599073248,4.749736599073248
+10013015.txt,"Paultre, Legeron,  July-August 2000 test 10013015",paultre_2000,6.6068,Lasso alpha1 + all,4.848926951860755,-1.7578730481392446
+10013025.txt,"Paultre, Legeron,  July-August 2000 test 10013025",paultre_2000,5.2756,Lasso alpha1 + all,4.848926951860755,-0.42667304813924467
+10013040.txt,"Paultre, Legeron,  July-August 2000 test 10013040",paultre_2000,2.7538,Lasso alpha1 + all,4.848926951860755,2.095126951860755
+1005540.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1005540",paultre_2001,6.2914,Lasso alpha1 + all,4.6173381823373445,-1.6740618176626558
+1006025.txt,"Paultre, Legeron,  July-August 2000 test 1006025",paultre_2000,3.4031,Lasso alpha1 + all,4.848926951860755,1.4458269518607554
+1006040.txt,"Paultre, Legeron,  July-August 2000 test 1006040",paultre_2000,3.221,Lasso alpha1 + all,4.848926951860755,1.627926951860755
+1006052.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1006052",paultre_2001,4.0013,Lasso alpha1 + all,4.6173381823373445,0.6160381823373449
+1206040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1206040",paultre_2001,6.4793,Lasso alpha1 + all,4.6173381823373445,-1.8619618176626558
+806040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 806040",paultre_2001,9.5589,Lasso alpha1 + all,4.6173381823373445,-4.941561817662655
+ang81u3.txt,Ang et al. 1981 Specimen 3,ang_1981,4.7163,Lasso alpha1 + all,4.787541386234196,0.0712413862341954
+ang81u4.txt,Ang et al. 1981 Specimen 4,ang_1981,7.8981,Lasso alpha1 + all,4.778689239030482,-3.1194107609695187
+at75n10.txt,"Atalay and Penzien, 1975, Spec. 10",atalay_1975,3.2199,Lasso alpha1 + all,4.931005089095038,1.711105089095038
+at75n11.txt,"Atalay and Penzien, 1975, Spec. 11",atalay_1975,1.8967,Lasso alpha1 + all,4.939317001775473,3.042617001775473
+at75n9.txt,"Atalay and Penzien, 1975, Spec. 9",atalay_1975,4.4825,Lasso alpha1 + all,4.939317001775473,0.45681700177547313
+gill79s1.txt,Gill et al. 1979 Specimen 1,gill_1979,6.6101,Lasso alpha1 + all,4.854954502007098,-1.7551454979929018
+gill79s2.txt,Gill et al. 1979 Specimen 2,gill_1979,4.9364,Lasso alpha1 + all,4.866486350060735,-0.06991364993926474
+gill79s3.txt,Gill et al. 1979 Specimen 3,gill_1979,3.0561,Lasso alpha1 + all,4.862161907040622,1.8060619070406219
+gill79s4.txt,Gill et al. 1979 Specimen 4,gill_1979,3.0462,Lasso alpha1 + all,4.88378412214119,1.8375841221411902
+Pujol_10-2-2S.txt,"Pujol 2002, No. 10-2-2.25S",pujol_2002,0.5161,Lasso alpha1 + all,5.002421986392682,4.486321986392682
+Pujol_10-3-1.5N.txt,"Pujol 2002, No. 10-3-1.5N",pujol_2002,0.9843,Lasso alpha1 + all,5.002421986392682,4.018121986392682
+zho1007.txt,"Zhou et al. 1985, Specimen 1007",zhou_1985,1.9223,Lasso alpha1 + all,5.038233404161325,3.115933404161325
+zho1309.txt,"Zhou et al. 1985, Specimen 1309",zhou_1985,0.9235,Lasso alpha1 + all,5.038233404161325,4.114733404161325
+zho806.txt,"Zhou et al. 1985, specimen 806",zhou_1985,1.9837,Lasso alpha1 + all,5.038233404161325,3.054533404161325
+ang85u10.txt,"Ang et al. 1985, Spec. 10",ang_1985,1.4253,Lasso alpha1 + all,6.773560688011098,5.348260688011098
+ang85u12.txt,"Ang et al. 1985, Spec. 12",ang_1985,2.0377,Lasso alpha1 + all,6.773560688011098,4.735860688011098
+ang85u13.txt,"Ang et al. 1985, Spec. 13",ang_1985,3.7603,Lasso alpha1 + all,6.773560688011098,3.0132606880110977
+ang85u16.txt,"Ang et al. 1985, Spec. 16",ang_1985,4.6589,Lasso alpha1 + all,5.993229384229826,1.334329384229826
+ang85u2.txt,"Ang et al. 1985, Spec. 2",ang_1985,5.3532,Lasso alpha1 + all,5.993229384229826,0.6400293842298259
+ang85u20.txt,"Ang et al. 1985, Spec. 20",ang_1985,2.3935,Lasso alpha1 + all,5.794321404834601,3.4008214048346006
+ang85u22.txt,"Ang et al. 1985, Spec. 22",ang_1985,4.6791,Lasso alpha1 + all,5.809622018634233,1.1305220186342329
+ang85u24.txt,"Ang et al. 1985, Spec. 24",ang_1985,6.4697,Lasso alpha1 + all,6.391045343020279,-0.07865465697972063
+ang85u25.txt,"Ang et al. 1985, Spec. 25",ang_1985,4.2234,Lasso alpha1 + all,5.212898080448555,0.9894980804485556
+ang85u4.txt,"Ang et al. 1985, Spec. 4",ang_1985,2.2485,Lasso alpha1 + all,5.993229384229826,3.744729384229826
+ang85u6.txt,"Ang et al. 1985, Spec. 6",ang_1985,0.4787,Lasso alpha1 + all,5.993229384229826,5.514529384229826
+ang85u8.txt,"Ang et al. 1985, Spec. 8",ang_1985,2.5503,Lasso alpha1 + all,6.773560688011098,4.223260688011098
+ang85u9.txt,"Ang et al. 1985, Spec. 9",ang_1985,3.699,Lasso alpha1 + all,6.773560688011098,3.074560688011098
+arak1.txt,"Arakawa et al. 1987, Spec. 1",arakawa_1987,5.2306,Lasso alpha1 + all,5.113740560041887,-0.11685943995811332
+arak10.txt,Arakawa et al. 1987 No.10,arakawa_1987,7.149,Lasso alpha1 + all,5.775646789602348,-1.373353210397652
+arak11.txt,"Arakawa et al. 1987, Spec. 11",arakawa_1987,2.2033,Lasso alpha1 + all,4.451834330481425,2.248534330481425
+arak12.txt,"Arakawa et al. 1987, Spec. 12",arakawa_1987,8.6562,Lasso alpha1 + all,5.113740560041887,-3.5424594399581135
+arak13.txt,"Arakawa et al. 1987, Spec. 13",arakawa_1987,11.0001,Lasso alpha1 + all,5.775646789602348,-5.224453210397652
+arak14.txt,"Arakawa et al. 1987, Spec. 14",arakawa_1987,10.625,Lasso alpha1 + all,6.3389712402921035,-4.2860287597078965
+arak2.txt,"Arakawa et al. 1987, Spec. 2",arakawa_1987,5.3967,Lasso alpha1 + all,5.775646789602348,0.37894678960234796
+arak20.txt,"Arakawa et al. 1988, Spec. 20",arakawa_1988,5.2029,Lasso alpha1 + all,6.622974364826945,1.4200743648269452
+arak21.txt,"Arakawa et al. 1988, Spec. 21",arakawa_1988,5.6119,Lasso alpha1 + all,5.536848442574183,-0.0750515574258177
+arak22.txt,"Arakawa et al. 1988, Spec. 22",arakawa_1988,8.0491,Lasso alpha1 + all,5.536848442574183,-2.5122515574258166
+arak23.txt,"Arakawa et al. 1988, Spec. 23",arakawa_1988,7.5684,Lasso alpha1 + all,5.536848442574183,-2.031551557425817
+arak24.txt,"Arakawa et al. 1988, Spec. 24",arakawa_1988,8.5626,Lasso alpha1 + all,5.536848442574183,-3.025751557425817
+arak25.txt,"Arakawa et al. 1988, Spec. 25",arakawa_1988,7.0713,Lasso alpha1 + all,5.536848442574183,-1.5344515574258173
+arak26.txt,"Arakawa et al. 1988, Spec. 26",arakawa_1988,7.7145,Lasso alpha1 + all,5.536848442574183,-2.1776515574258175
+arak27.txt,"Arakawa et al. 1988, Spec. 27",arakawa_1988,6.9074,Lasso alpha1 + all,5.536848442574183,-1.3705515574258174
+arak28.txt,"Arakawa et al. 1988, Spec. 28",arakawa_1988,7.7207,Lasso alpha1 + all,5.536848442574183,-2.1838515574258173
+arak3.txt,"Arakawa et al. 1987, Spec. 3",arakawa_1987,6.3437,Lasso alpha1 + all,4.451834330481425,-1.891865669518575
+arak4.txt,"Arakawa et al. 1987, Spec. 4",arakawa_1987,7.6452,Lasso alpha1 + all,5.113740560041887,-2.5314594399581134
+arak6.txt,"Arakawa et al. 1987, Spec. 6",arakawa_1987,10.1765,Lasso alpha1 + all,5.775646789602348,-4.400853210397653
+arak8.txt,"Arakawa et al. 1987, Spec. 8",arakawa_1987,11.3334,Lasso alpha1 + all,6.3389712402921035,-4.994428759707896
+arak9.txt,"Arakawa et al. 1987, Spec. 9",arakawa_1987,10.3333,Lasso alpha1 + all,5.775646789602348,-4.5576532103976515
+dav75u1.txt,"Davey 1975, Spec. 1",davey_1975,3.3047,Lasso alpha1 + all,5.582100165305274,2.277400165305274
+dav75u2.txt,"Davey 1975, Spec. 2",davey_1975,3.4969,Lasso alpha1 + all,5.582100165305274,2.085200165305274
+dav75u3.txt,"Davey 1975, Spec. 3",davey_1975,0.4341,Lasso alpha1 + all,5.582100165305274,5.148000165305274
+graf01C5.txt,"Graff, 2001, C5",graff_2001,14.4632,Lasso alpha1 + all,6.83372646296557,-7.62947353703443
+graf01C6.txt,"graff,2001,C6",graff_2001,11.6463,Lasso alpha1 + all,6.83372646296557,-4.81257353703443
+graf01C7.txt,"graff,2001,c7",graff_2001,12.5242,Lasso alpha1 + all,6.83372646296557,-5.69047353703443
+graf01C8.txt,"graff,2001,c8",graff_2001,11.5102,Lasso alpha1 + all,6.83372646296557,-4.676473537034429
+j2spbaa1.txt,BRI No. 2 (Japan) spbaa1,bri_na,8.8402,Lasso alpha1 + all,8.93085849431685,0.09065849431685002
+j3ws21bs.txt,BRI No. 3 (Japan) ws21bs,bri_na,16.6097,Lasso alpha1 + all,11.061664477434492,-5.548035522565508
+j3ws22bs.txt,BRI No. 3 (Japan) ws22bs,bri_na,7.8497,Lasso alpha1 + all,6.204022865571892,-1.6456771344281087
+j3ws25bs.txt,BRI No. 3 (Japan) ws25bs,bri_na,1.08,Lasso alpha1 + all,9.348079246255969,8.268079246255969
+j3ws26bs.txt,BRI No. 3 (Japan) ws26bs,bri_na,5.9486,Lasso alpha1 + all,5.816603595914139,-0.13199640408586077
+j3ws27bs.txt,BRI No. 3 (Japan) ws27bs,bri_na,16.7139,Lasso alpha1 + all,9.78020073933577,-6.933699260664229
+mcdanielS1-2.txt,"McDaniel 1997, S1-2",mcdaniel_1997,2.9972,Lasso alpha1 + all,5.053157606017317,2.055957606017317
+mcdanielS1.txt,"McDaniel 1997, S1",mcdaniel_1997,4.4521,Lasso alpha1 + all,5.053157606017317,0.6010576060173172
+sod01C1.txt,"Soderstrom, 2001,C1",soderstrom_2001,9.0167,Lasso alpha1 + all,7.230804326210203,-1.7858956737897973
+sod01C2.txt,"Soderstrom, 2001,C2",soderstrom_2001,11.9756,Lasso alpha1 + all,7.230804326210203,-4.744795673789797
+sod01C3.txt,"Soderstrom, 2001,C3",soderstrom_2001,12.896,Lasso alpha1 + all,7.452919502427749,-5.443080497572252
+sod01C4.txt,"Soderstrom, 2001,C4",soderstrom_2001,1.5418,Lasso alpha1 + all,7.452919502427749,5.9111195024277485
+wong90u1.txt,"Wong et al. 1990, Spec. 1",wong_1990,4.7725,Lasso alpha1 + all,7.007520590762407,2.2350205907624074
+wong90u2.txt,"Wong et al. 1990, Spec. 2",wong_1990,1.6482,Lasso alpha1 + all,5.5944813298919565,3.9462813298919563
+wong90u3.txt,"Wong et al. 1990, Spec. 3",wong_1990,3.7362,Lasso alpha1 + all,7.007520590762407,3.271320590762407
+10013015.txt,"Paultre, Legeron,  July-August 2000 test 10013015",paultre_2000,6.6068,ElasticNet alpha1 + physics,5.5629156030238756,-1.0438843969761242
+10013025.txt,"Paultre, Legeron,  July-August 2000 test 10013025",paultre_2000,5.2756,ElasticNet alpha1 + physics,5.4817284765835215,0.20612847658352162
+10013040.txt,"Paultre, Legeron,  July-August 2000 test 10013040",paultre_2000,2.7538,ElasticNet alpha1 + physics,5.413875403512175,2.6600754035121748
+1005540.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1005540",paultre_2001,6.2914,ElasticNet alpha1 + physics,4.724748659310155,-1.5666513406898455
+1006025.txt,"Paultre, Legeron,  July-August 2000 test 1006025",paultre_2000,3.4031,ElasticNet alpha1 + physics,5.473831651068643,2.0707316510686433
+1006040.txt,"Paultre, Legeron,  July-August 2000 test 1006040",paultre_2000,3.221,ElasticNet alpha1 + physics,5.399259438988244,2.1782594389882437
+1006052.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1006052",paultre_2001,4.0013,ElasticNet alpha1 + physics,4.585060352593354,0.5837603525933543
+1206040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1206040",paultre_2001,6.4793,ElasticNet alpha1 + physics,4.723060558291614,-1.7562394417083862
+806040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 806040",paultre_2001,9.5589,ElasticNet alpha1 + physics,4.748920277562574,-4.809979722437426
+ang81u3.txt,Ang et al. 1981 Specimen 3,ang_1981,4.7163,ElasticNet alpha1 + physics,5.0652697648778675,0.34896976487786713
+ang81u4.txt,Ang et al. 1981 Specimen 4,ang_1981,7.8981,ElasticNet alpha1 + physics,5.1759920654103215,-2.722107934589679
+at75n10.txt,"Atalay and Penzien, 1975, Spec. 10",atalay_1975,3.2199,ElasticNet alpha1 + physics,5.322749517508546,2.102849517508546
+at75n11.txt,"Atalay and Penzien, 1975, Spec. 11",atalay_1975,1.8967,ElasticNet alpha1 + physics,5.323543857553647,3.4268438575536466
+at75n9.txt,"Atalay and Penzien, 1975, Spec. 9",atalay_1975,4.4825,ElasticNet alpha1 + physics,5.3352598652360745,0.8527598652360746
+gill79s1.txt,Gill et al. 1979 Specimen 1,gill_1979,6.6101,ElasticNet alpha1 + physics,5.229212588091213,-1.3808874119087875
+gill79s2.txt,Gill et al. 1979 Specimen 2,gill_1979,4.9364,ElasticNet alpha1 + physics,5.250680936381146,0.31428093638114607
+gill79s3.txt,Gill et al. 1979 Specimen 3,gill_1979,3.0561,ElasticNet alpha1 + physics,5.15747445573436,2.1013744557343603
+gill79s4.txt,Gill et al. 1979 Specimen 4,gill_1979,3.0462,ElasticNet alpha1 + physics,5.104013739708444,2.057813739708444
+Pujol_10-2-2S.txt,"Pujol 2002, No. 10-2-2.25S",pujol_2002,0.5161,ElasticNet alpha1 + physics,5.496235751873677,4.980135751873677
+Pujol_10-3-1.5N.txt,"Pujol 2002, No. 10-3-1.5N",pujol_2002,0.9843,ElasticNet alpha1 + physics,5.488019752865654,4.503719752865654
+zho1007.txt,"Zhou et al. 1985, Specimen 1007",zhou_1985,1.9223,ElasticNet alpha1 + physics,5.58936888503905,3.6670688850390505
+zho1309.txt,"Zhou et al. 1985, Specimen 1309",zhou_1985,0.9235,ElasticNet alpha1 + physics,5.592306371262317,4.668806371262317
+zho806.txt,"Zhou et al. 1985, specimen 806",zhou_1985,1.9837,ElasticNet alpha1 + physics,5.588712853257842,3.6050128532578425
+ang85u10.txt,"Ang et al. 1985, Spec. 10",ang_1985,1.4253,ElasticNet alpha1 + physics,6.937944837431442,5.512644837431442
+ang85u12.txt,"Ang et al. 1985, Spec. 12",ang_1985,2.0377,ElasticNet alpha1 + physics,6.971183352739574,4.933483352739574
+ang85u13.txt,"Ang et al. 1985, Spec. 13",ang_1985,3.7603,ElasticNet alpha1 + physics,6.759281292888691,2.9989812928886908
+ang85u16.txt,"Ang et al. 1985, Spec. 16",ang_1985,4.6589,ElasticNet alpha1 + physics,6.393798262694477,1.7348982626944771
+ang85u2.txt,"Ang et al. 1985, Spec. 2",ang_1985,5.3532,ElasticNet alpha1 + physics,6.433460148921062,1.0802601489210621
+ang85u20.txt,"Ang et al. 1985, Spec. 20",ang_1985,2.3935,ElasticNet alpha1 + physics,6.1740291848466,3.7805291848466003
+ang85u22.txt,"Ang et al. 1985, Spec. 22",ang_1985,4.6791,ElasticNet alpha1 + physics,6.410365786319472,1.7312657863194723
+ang85u24.txt,"Ang et al. 1985, Spec. 24",ang_1985,6.4697,ElasticNet alpha1 + physics,6.636180455021305,0.16648045502130504
+ang85u25.txt,"Ang et al. 1985, Spec. 25",ang_1985,4.2234,ElasticNet alpha1 + physics,6.142602334562081,1.9192023345620814
+ang85u4.txt,"Ang et al. 1985, Spec. 4",ang_1985,2.2485,ElasticNet alpha1 + physics,6.496208141313393,4.247708141313393
+ang85u6.txt,"Ang et al. 1985, Spec. 6",ang_1985,0.4787,ElasticNet alpha1 + physics,6.502083066605335,6.023383066605335
+ang85u8.txt,"Ang et al. 1985, Spec. 8",ang_1985,2.5503,ElasticNet alpha1 + physics,7.03872259246327,4.48842259246327
+ang85u9.txt,"Ang et al. 1985, Spec. 9",ang_1985,3.699,ElasticNet alpha1 + physics,6.988209679834818,3.2892096798348183
+arak1.txt,"Arakawa et al. 1987, Spec. 1",arakawa_1987,5.2306,ElasticNet alpha1 + physics,4.71455535745759,-0.5160446425424103
+arak10.txt,Arakawa et al. 1987 No.10,arakawa_1987,7.149,ElasticNet alpha1 + physics,5.6045985472839845,-1.5444014527160155
+arak11.txt,"Arakawa et al. 1987, Spec. 11",arakawa_1987,2.2033,ElasticNet alpha1 + physics,4.375520694236594,2.1722206942365943
+arak12.txt,"Arakawa et al. 1987, Spec. 12",arakawa_1987,8.6562,ElasticNet alpha1 + physics,4.985270138629525,-3.6709298613704755
+arak13.txt,"Arakawa et al. 1987, Spec. 13",arakawa_1987,11.0001,ElasticNet alpha1 + physics,5.549129951369274,-5.450970048630726
+arak14.txt,"Arakawa et al. 1987, Spec. 14",arakawa_1987,10.625,ElasticNet alpha1 + physics,5.98847037731919,-4.63652962268081
+arak2.txt,"Arakawa et al. 1987, Spec. 2",arakawa_1987,5.3967,ElasticNet alpha1 + physics,5.0380764903313064,-0.3586235096686936
+arak20.txt,"Arakawa et al. 1988, Spec. 20",arakawa_1988,5.2029,ElasticNet alpha1 + physics,6.408158268161575,1.2052582681615753
+arak21.txt,"Arakawa et al. 1988, Spec. 21",arakawa_1988,5.6119,ElasticNet alpha1 + physics,5.650360371615021,0.03846037161502025
+arak22.txt,"Arakawa et al. 1988, Spec. 22",arakawa_1988,8.0491,ElasticNet alpha1 + physics,5.899809284445582,-2.149290715554417
+arak23.txt,"Arakawa et al. 1988, Spec. 23",arakawa_1988,7.5684,ElasticNet alpha1 + physics,5.538891417350054,-2.029508582649946
+arak24.txt,"Arakawa et al. 1988, Spec. 24",arakawa_1988,8.5626,ElasticNet alpha1 + physics,5.712102176854471,-2.8504978231455285
+arak25.txt,"Arakawa et al. 1988, Spec. 25",arakawa_1988,7.0713,ElasticNet alpha1 + physics,5.748171838914409,-1.3231281610855907
+arak26.txt,"Arakawa et al. 1988, Spec. 26",arakawa_1988,7.7145,ElasticNet alpha1 + physics,5.724432901975437,-1.9900670980245634
+arak27.txt,"Arakawa et al. 1988, Spec. 27",arakawa_1988,6.9074,ElasticNet alpha1 + physics,6.283342252524779,-0.6240577474752209
+arak28.txt,"Arakawa et al. 1988, Spec. 28",arakawa_1988,7.7207,ElasticNet alpha1 + physics,5.572232431967956,-2.1484675680320438
+arak3.txt,"Arakawa et al. 1987, Spec. 3",arakawa_1987,6.3437,ElasticNet alpha1 + physics,4.391823216396905,-1.9518767836030948
+arak4.txt,"Arakawa et al. 1987, Spec. 4",arakawa_1987,7.6452,ElasticNet alpha1 + physics,4.8699157426237,-2.7752842573763
+arak6.txt,"Arakawa et al. 1987, Spec. 6",arakawa_1987,10.1765,ElasticNet alpha1 + physics,5.324869067380557,-4.851630932619444
+arak8.txt,"Arakawa et al. 1987, Spec. 8",arakawa_1987,11.3334,ElasticNet alpha1 + physics,5.649341455898343,-5.6840585441016565
+arak9.txt,"Arakawa et al. 1987, Spec. 9",arakawa_1987,10.3333,ElasticNet alpha1 + physics,5.011446955260164,-5.321853044739836
+dav75u1.txt,"Davey 1975, Spec. 1",davey_1975,3.3047,ElasticNet alpha1 + physics,5.8719942835178625,2.5672942835178625
+dav75u2.txt,"Davey 1975, Spec. 2",davey_1975,3.4969,ElasticNet alpha1 + physics,5.857927247362307,2.3610272473623066
+dav75u3.txt,"Davey 1975, Spec. 3",davey_1975,0.4341,ElasticNet alpha1 + physics,5.866536972302368,5.432436972302368
+graf01C5.txt,"Graff, 2001, C5",graff_2001,14.4632,ElasticNet alpha1 + physics,5.634398407490431,-8.82880159250957
+graf01C6.txt,"graff,2001,C6",graff_2001,11.6463,ElasticNet alpha1 + physics,5.634398407490431,-6.011901592509569
+graf01C7.txt,"graff,2001,c7",graff_2001,12.5242,ElasticNet alpha1 + physics,5.634398407490431,-6.88980159250957
+graf01C8.txt,"graff,2001,c8",graff_2001,11.5102,ElasticNet alpha1 + physics,5.634398407490431,-5.875801592509569
+j2spbaa1.txt,BRI No. 2 (Japan) spbaa1,bri_na,8.8402,ElasticNet alpha1 + physics,9.576183418605709,0.7359834186057093
+j3ws21bs.txt,BRI No. 3 (Japan) ws21bs,bri_na,16.6097,ElasticNet alpha1 + physics,11.862861499938031,-4.746838500061969
+j3ws22bs.txt,BRI No. 3 (Japan) ws22bs,bri_na,7.8497,ElasticNet alpha1 + physics,6.300151199085569,-1.5495488009144314
+j3ws25bs.txt,BRI No. 3 (Japan) ws25bs,bri_na,1.08,ElasticNet alpha1 + physics,10.037744760806026,8.957744760806026
+j3ws26bs.txt,BRI No. 3 (Japan) ws26bs,bri_na,5.9486,ElasticNet alpha1 + physics,5.987175794383994,0.038575794383993944
+j3ws27bs.txt,BRI No. 3 (Japan) ws27bs,bri_na,16.7139,ElasticNet alpha1 + physics,9.58351664910079,-7.1303833508992085
+mcdanielS1-2.txt,"McDaniel 1997, S1-2",mcdaniel_1997,2.9972,ElasticNet alpha1 + physics,5.562756967470393,2.565556967470393
+mcdanielS1.txt,"McDaniel 1997, S1",mcdaniel_1997,4.4521,ElasticNet alpha1 + physics,5.553042608103001,1.1009426081030016
+sod01C1.txt,"Soderstrom, 2001,C1",soderstrom_2001,9.0167,ElasticNet alpha1 + physics,5.588505489970196,-3.4281945100298046
+sod01C2.txt,"Soderstrom, 2001,C2",soderstrom_2001,11.9756,ElasticNet alpha1 + physics,5.572146778956951,-6.403453221043049
+sod01C3.txt,"Soderstrom, 2001,C3",soderstrom_2001,12.896,ElasticNet alpha1 + physics,5.562594875648727,-7.333405124351274
+sod01C4.txt,"Soderstrom, 2001,C4",soderstrom_2001,1.5418,ElasticNet alpha1 + physics,5.815005271116111,4.273205271116111
+wong90u1.txt,"Wong et al. 1990, Spec. 1",wong_1990,4.7725,ElasticNet alpha1 + physics,6.684558174290037,1.9120581742900367
+wong90u2.txt,"Wong et al. 1990, Spec. 2",wong_1990,1.6482,ElasticNet alpha1 + physics,5.923011867455288,4.274811867455288
+wong90u3.txt,"Wong et al. 1990, Spec. 3",wong_1990,3.7362,ElasticNet alpha1 + physics,7.338483220022561,3.602283220022561
+10013015.txt,"Paultre, Legeron,  July-August 2000 test 10013015",paultre_2000,6.6068,DecisionTree-3 + all,6.836119999999999,0.22931999999999952
+10013025.txt,"Paultre, Legeron,  July-August 2000 test 10013025",paultre_2000,5.2756,DecisionTree-3 + all,6.836119999999999,1.5605199999999995
+10013040.txt,"Paultre, Legeron,  July-August 2000 test 10013040",paultre_2000,2.7538,DecisionTree-3 + all,6.836119999999999,4.082319999999999
+1005540.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1005540",paultre_2001,6.2914,DecisionTree-3 + all,3.9707736842105263,-2.320626315789474
+1006025.txt,"Paultre, Legeron,  July-August 2000 test 1006025",paultre_2000,3.4031,DecisionTree-3 + all,6.836119999999999,3.4330199999999995
+1006040.txt,"Paultre, Legeron,  July-August 2000 test 1006040",paultre_2000,3.221,DecisionTree-3 + all,6.836119999999999,3.6151199999999992
+1006052.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1006052",paultre_2001,4.0013,DecisionTree-3 + all,3.9707736842105263,-0.03052631578947329
+1206040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1206040",paultre_2001,6.4793,DecisionTree-3 + all,3.9707736842105263,-2.508526315789474
+806040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 806040",paultre_2001,9.5589,DecisionTree-3 + all,3.9707736842105263,-5.588126315789474
+ang81u3.txt,Ang et al. 1981 Specimen 3,ang_1981,4.7163,DecisionTree-3 + all,3.251720588235295,-1.4645794117647055
+ang81u4.txt,Ang et al. 1981 Specimen 4,ang_1981,7.8981,DecisionTree-3 + all,3.251720588235295,-4.6463794117647055
+at75n10.txt,"Atalay and Penzien, 1975, Spec. 10",atalay_1975,3.2199,DecisionTree-3 + all,4.297979487179487,1.0780794871794868
+at75n11.txt,"Atalay and Penzien, 1975, Spec. 11",atalay_1975,1.8967,DecisionTree-3 + all,4.297979487179487,2.4012794871794867
+at75n9.txt,"Atalay and Penzien, 1975, Spec. 9",atalay_1975,4.4825,DecisionTree-3 + all,4.297979487179487,-0.18452051282051318
+gill79s1.txt,Gill et al. 1979 Specimen 1,gill_1979,6.6101,DecisionTree-3 + all,4.199249999999999,-2.410850000000001
+gill79s2.txt,Gill et al. 1979 Specimen 2,gill_1979,4.9364,DecisionTree-3 + all,4.199249999999999,-0.7371500000000006
+gill79s3.txt,Gill et al. 1979 Specimen 3,gill_1979,3.0561,DecisionTree-3 + all,4.199249999999999,1.1431499999999994
+gill79s4.txt,Gill et al. 1979 Specimen 4,gill_1979,3.0462,DecisionTree-3 + all,4.199249999999999,1.1530499999999995
+Pujol_10-2-2S.txt,"Pujol 2002, No. 10-2-2.25S",pujol_2002,0.5161,DecisionTree-3 + all,3.5786029411764715,3.0625029411764713
+Pujol_10-3-1.5N.txt,"Pujol 2002, No. 10-3-1.5N",pujol_2002,0.9843,DecisionTree-3 + all,3.5786029411764715,2.5943029411764718
+zho1007.txt,"Zhou et al. 1985, Specimen 1007",zhou_1985,1.9223,DecisionTree-3 + all,5.74355,3.82125
+zho1309.txt,"Zhou et al. 1985, Specimen 1309",zhou_1985,0.9235,DecisionTree-3 + all,5.74355,4.82005
+zho806.txt,"Zhou et al. 1985, specimen 806",zhou_1985,1.9837,DecisionTree-3 + all,5.74355,3.75985
+ang85u10.txt,"Ang et al. 1985, Spec. 10",ang_1985,1.4253,DecisionTree-3 + all,8.116666666666667,6.691366666666667
+ang85u12.txt,"Ang et al. 1985, Spec. 12",ang_1985,2.0377,DecisionTree-3 + all,8.116666666666667,6.078966666666667
+ang85u13.txt,"Ang et al. 1985, Spec. 13",ang_1985,3.7603,DecisionTree-3 + all,8.116666666666667,4.356366666666667
+ang85u16.txt,"Ang et al. 1985, Spec. 16",ang_1985,4.6589,DecisionTree-3 + all,8.116666666666667,3.457766666666667
+ang85u2.txt,"Ang et al. 1985, Spec. 2",ang_1985,5.3532,DecisionTree-3 + all,3.2831099999999998,-2.0700900000000004
+ang85u20.txt,"Ang et al. 1985, Spec. 20",ang_1985,2.3935,DecisionTree-3 + all,3.2831099999999998,0.8896099999999998
+ang85u22.txt,"Ang et al. 1985, Spec. 22",ang_1985,4.6791,DecisionTree-3 + all,3.2831099999999998,-1.3959900000000003
+ang85u24.txt,"Ang et al. 1985, Spec. 24",ang_1985,6.4697,DecisionTree-3 + all,5.3345199999999995,-1.13518
+ang85u25.txt,"Ang et al. 1985, Spec. 25",ang_1985,4.2234,DecisionTree-3 + all,3.2831099999999998,-0.9402900000000001
+ang85u4.txt,"Ang et al. 1985, Spec. 4",ang_1985,2.2485,DecisionTree-3 + all,5.3345199999999995,3.0860199999999995
+ang85u6.txt,"Ang et al. 1985, Spec. 6",ang_1985,0.4787,DecisionTree-3 + all,5.3345199999999995,4.85582
+ang85u8.txt,"Ang et al. 1985, Spec. 8",ang_1985,2.5503,DecisionTree-3 + all,8.116666666666667,5.566366666666667
+ang85u9.txt,"Ang et al. 1985, Spec. 9",ang_1985,3.699,DecisionTree-3 + all,8.116666666666667,4.417666666666667
+arak1.txt,"Arakawa et al. 1987, Spec. 1",arakawa_1987,5.2306,DecisionTree-3 + all,7.156533333333333,1.925933333333333
+arak10.txt,Arakawa et al. 1987 No.10,arakawa_1987,7.149,DecisionTree-3 + all,3.314968571428572,-3.834031428571428
+arak11.txt,"Arakawa et al. 1987, Spec. 11",arakawa_1987,2.2033,DecisionTree-3 + all,7.156533333333333,4.953233333333333
+arak12.txt,"Arakawa et al. 1987, Spec. 12",arakawa_1987,8.6562,DecisionTree-3 + all,7.156533333333333,-1.4996666666666671
+arak13.txt,"Arakawa et al. 1987, Spec. 13",arakawa_1987,11.0001,DecisionTree-3 + all,7.156533333333333,-3.843566666666667
+arak14.txt,"Arakawa et al. 1987, Spec. 14",arakawa_1987,10.625,DecisionTree-3 + all,7.156533333333333,-3.468466666666667
+arak2.txt,"Arakawa et al. 1987, Spec. 2",arakawa_1987,5.3967,DecisionTree-3 + all,7.156533333333333,1.759833333333333
+arak20.txt,"Arakawa et al. 1988, Spec. 20",arakawa_1988,5.2029,DecisionTree-3 + all,7.365519999999999,2.1626199999999995
+arak21.txt,"Arakawa et al. 1988, Spec. 21",arakawa_1988,5.6119,DecisionTree-3 + all,7.442844444444445,1.8309444444444445
+arak22.txt,"Arakawa et al. 1988, Spec. 22",arakawa_1988,8.0491,DecisionTree-3 + all,7.442844444444445,-0.6062555555555544
+arak23.txt,"Arakawa et al. 1988, Spec. 23",arakawa_1988,7.5684,DecisionTree-3 + all,7.442844444444445,-0.12555555555555475
+arak24.txt,"Arakawa et al. 1988, Spec. 24",arakawa_1988,8.5626,DecisionTree-3 + all,7.442844444444445,-1.119755555555555
+arak25.txt,"Arakawa et al. 1988, Spec. 25",arakawa_1988,7.0713,DecisionTree-3 + all,7.442844444444445,0.3715444444444449
+arak26.txt,"Arakawa et al. 1988, Spec. 26",arakawa_1988,7.7145,DecisionTree-3 + all,7.442844444444445,-0.2716555555555553
+arak27.txt,"Arakawa et al. 1988, Spec. 27",arakawa_1988,6.9074,DecisionTree-3 + all,7.442844444444445,0.5354444444444448
+arak28.txt,"Arakawa et al. 1988, Spec. 28",arakawa_1988,7.7207,DecisionTree-3 + all,7.442844444444445,-0.2778555555555551
+arak3.txt,"Arakawa et al. 1987, Spec. 3",arakawa_1987,6.3437,DecisionTree-3 + all,7.156533333333333,0.8128333333333329
+arak4.txt,"Arakawa et al. 1987, Spec. 4",arakawa_1987,7.6452,DecisionTree-3 + all,7.156533333333333,-0.488666666666667
+arak6.txt,"Arakawa et al. 1987, Spec. 6",arakawa_1987,10.1765,DecisionTree-3 + all,7.156533333333333,-3.019966666666668
+arak8.txt,"Arakawa et al. 1987, Spec. 8",arakawa_1987,11.3334,DecisionTree-3 + all,7.156533333333333,-4.176866666666666
+arak9.txt,"Arakawa et al. 1987, Spec. 9",arakawa_1987,10.3333,DecisionTree-3 + all,7.156533333333333,-3.1767666666666665
+dav75u1.txt,"Davey 1975, Spec. 1",davey_1975,3.3047,DecisionTree-3 + all,4.358579487179485,1.053879487179485
+dav75u2.txt,"Davey 1975, Spec. 2",davey_1975,3.4969,DecisionTree-3 + all,4.358579487179485,0.8616794871794848
+dav75u3.txt,"Davey 1975, Spec. 3",davey_1975,0.4341,DecisionTree-3 + all,4.358579487179485,3.924479487179485
+graf01C5.txt,"Graff, 2001, C5",graff_2001,14.4632,DecisionTree-3 + all,3.0693428571428574,-11.393857142857144
+graf01C6.txt,"graff,2001,C6",graff_2001,11.6463,DecisionTree-3 + all,3.0693428571428574,-8.576957142857143
+graf01C7.txt,"graff,2001,c7",graff_2001,12.5242,DecisionTree-3 + all,3.0693428571428574,-9.454857142857144
+graf01C8.txt,"graff,2001,c8",graff_2001,11.5102,DecisionTree-3 + all,3.0693428571428574,-8.440857142857142
+j2spbaa1.txt,BRI No. 2 (Japan) spbaa1,bri_na,8.8402,DecisionTree-3 + all,8.151425,-0.6887749999999997
+j3ws21bs.txt,BRI No. 3 (Japan) ws21bs,bri_na,16.6097,DecisionTree-3 + all,8.151425,-8.458275
+j3ws22bs.txt,BRI No. 3 (Japan) ws22bs,bri_na,7.8497,DecisionTree-3 + all,8.151425,0.30172499999999935
+j3ws25bs.txt,BRI No. 3 (Japan) ws25bs,bri_na,1.08,DecisionTree-3 + all,8.151425,7.071425
+j3ws26bs.txt,BRI No. 3 (Japan) ws26bs,bri_na,5.9486,DecisionTree-3 + all,8.151425,2.202825
+j3ws27bs.txt,BRI No. 3 (Japan) ws27bs,bri_na,16.7139,DecisionTree-3 + all,8.151425,-8.562475
+mcdanielS1-2.txt,"McDaniel 1997, S1-2",mcdaniel_1997,2.9972,DecisionTree-3 + all,4.244274999999999,1.2470749999999993
+mcdanielS1.txt,"McDaniel 1997, S1",mcdaniel_1997,4.4521,DecisionTree-3 + all,4.244274999999999,-0.2078250000000006
+sod01C1.txt,"Soderstrom, 2001,C1",soderstrom_2001,9.0167,DecisionTree-3 + all,11.6734625,2.6567624999999992
+sod01C2.txt,"Soderstrom, 2001,C2",soderstrom_2001,11.9756,DecisionTree-3 + all,11.6734625,-0.3021375000000006
+sod01C3.txt,"Soderstrom, 2001,C3",soderstrom_2001,12.896,DecisionTree-3 + all,11.6734625,-1.2225375000000014
+sod01C4.txt,"Soderstrom, 2001,C4",soderstrom_2001,1.5418,DecisionTree-3 + all,11.6734625,10.1316625
+wong90u1.txt,"Wong et al. 1990, Spec. 1",wong_1990,4.7725,DecisionTree-3 + all,7.451599999999999,2.679099999999999
+wong90u2.txt,"Wong et al. 1990, Spec. 2",wong_1990,1.6482,DecisionTree-3 + all,4.283676923076922,2.635476923076922
+wong90u3.txt,"Wong et al. 1990, Spec. 3",wong_1990,3.7362,DecisionTree-3 + all,10.33714,6.60094
+10013015.txt,"Paultre, Legeron,  July-August 2000 test 10013015",paultre_2000,6.6068,HistGBDT base,6.144606530337335,-0.4621934696626644
+10013025.txt,"Paultre, Legeron,  July-August 2000 test 10013025",paultre_2000,5.2756,HistGBDT base,5.448972913528196,0.17337291352819584
+10013040.txt,"Paultre, Legeron,  July-August 2000 test 10013040",paultre_2000,2.7538,HistGBDT base,6.144606530337335,3.3908065303373354
+1005540.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1005540",paultre_2001,6.2914,HistGBDT base,4.164989111084042,-2.1264108889159585
+1006025.txt,"Paultre, Legeron,  July-August 2000 test 1006025",paultre_2000,3.4031,HistGBDT base,5.448972913528196,2.045872913528196
+1006040.txt,"Paultre, Legeron,  July-August 2000 test 1006040",paultre_2000,3.221,HistGBDT base,6.144606530337335,2.9236065303373353
+1006052.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1006052",paultre_2001,4.0013,HistGBDT base,4.164989111084042,0.16368911108404216
+1206040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1206040",paultre_2001,6.4793,HistGBDT base,4.164989111084042,-2.3143108889159585
+806040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 806040",paultre_2001,9.5589,HistGBDT base,4.164989111084042,-5.393910888915958
+ang81u3.txt,Ang et al. 1981 Specimen 3,ang_1981,4.7163,HistGBDT base,0.7655585676854413,-3.950741432314559
+ang81u4.txt,Ang et al. 1981 Specimen 4,ang_1981,7.8981,HistGBDT base,0.7655585676854413,-7.132541432314559
+at75n10.txt,"Atalay and Penzien, 1975, Spec. 10",atalay_1975,3.2199,HistGBDT base,4.541222590326425,1.3213225903264254
+at75n11.txt,"Atalay and Penzien, 1975, Spec. 11",atalay_1975,1.8967,HistGBDT base,5.085039806551628,3.188339806551628
+at75n9.txt,"Atalay and Penzien, 1975, Spec. 9",atalay_1975,4.4825,HistGBDT base,4.541222590326425,0.05872259032642546
+gill79s1.txt,Gill et al. 1979 Specimen 1,gill_1979,6.6101,HistGBDT base,3.002857081297509,-3.6072429187024913
+gill79s2.txt,Gill et al. 1979 Specimen 2,gill_1979,4.9364,HistGBDT base,6.060699944387882,1.1242999443878823
+gill79s3.txt,Gill et al. 1979 Specimen 3,gill_1979,3.0561,HistGBDT base,5.380442325103357,2.3243423251033573
+gill79s4.txt,Gill et al. 1979 Specimen 4,gill_1979,3.0462,HistGBDT base,5.380442325103357,2.3342423251033573
+Pujol_10-2-2S.txt,"Pujol 2002, No. 10-2-2.25S",pujol_2002,0.5161,HistGBDT base,3.2672601612379095,2.7511601612379097
+Pujol_10-3-1.5N.txt,"Pujol 2002, No. 10-3-1.5N",pujol_2002,0.9843,HistGBDT base,3.2672601612379095,2.2829601612379093
+zho1007.txt,"Zhou et al. 1985, Specimen 1007",zhou_1985,1.9223,HistGBDT base,5.379332373765137,3.457032373765137
+zho1309.txt,"Zhou et al. 1985, Specimen 1309",zhou_1985,0.9235,HistGBDT base,5.481686732615284,4.558186732615284
+zho806.txt,"Zhou et al. 1985, specimen 806",zhou_1985,1.9837,HistGBDT base,5.481686732615284,3.497986732615284
+ang85u10.txt,"Ang et al. 1985, Spec. 10",ang_1985,1.4253,HistGBDT base,8.12690004439907,6.70160004439907
+ang85u12.txt,"Ang et al. 1985, Spec. 12",ang_1985,2.0377,HistGBDT base,8.146002457917172,6.108302457917172
+ang85u13.txt,"Ang et al. 1985, Spec. 13",ang_1985,3.7603,HistGBDT base,5.620648505284079,1.8603485052840787
+ang85u16.txt,"Ang et al. 1985, Spec. 16",ang_1985,4.6589,HistGBDT base,3.4312785155449634,-1.2276214844550366
+ang85u2.txt,"Ang et al. 1985, Spec. 2",ang_1985,5.3532,HistGBDT base,2.835781928692592,-2.517418071307408
+ang85u20.txt,"Ang et al. 1985, Spec. 20",ang_1985,2.3935,HistGBDT base,0.8743930547785067,-1.5191069452214934
+ang85u22.txt,"Ang et al. 1985, Spec. 22",ang_1985,4.6791,HistGBDT base,2.477999629835899,-2.201100370164101
+ang85u24.txt,"Ang et al. 1985, Spec. 24",ang_1985,6.4697,HistGBDT base,3.1503128117101244,-3.319387188289875
+ang85u25.txt,"Ang et al. 1985, Spec. 25",ang_1985,4.2234,HistGBDT base,1.093581227701422,-3.1298187722985777
+ang85u4.txt,"Ang et al. 1985, Spec. 4",ang_1985,2.2485,HistGBDT base,3.578524348607625,1.3300243486076249
+ang85u6.txt,"Ang et al. 1985, Spec. 6",ang_1985,0.4787,HistGBDT base,3.578524348607625,3.099824348607625
+ang85u8.txt,"Ang et al. 1985, Spec. 8",ang_1985,2.5503,HistGBDT base,8.066726904417646,5.516426904417646
+ang85u9.txt,"Ang et al. 1985, Spec. 9",ang_1985,3.699,HistGBDT base,8.066726904417646,4.367726904417646
+arak1.txt,"Arakawa et al. 1987, Spec. 1",arakawa_1987,5.2306,HistGBDT base,3.3881021319359377,-1.8424978680640622
+arak10.txt,Arakawa et al. 1987 No.10,arakawa_1987,7.149,HistGBDT base,6.549406229685391,-0.599593770314609
+arak11.txt,"Arakawa et al. 1987, Spec. 11",arakawa_1987,2.2033,HistGBDT base,3.4362261058896015,1.2329261058896015
+arak12.txt,"Arakawa et al. 1987, Spec. 12",arakawa_1987,8.6562,HistGBDT base,3.862016281929156,-4.794183718070844
+arak13.txt,"Arakawa et al. 1987, Spec. 13",arakawa_1987,11.0001,HistGBDT base,7.023320379678609,-3.976779620321391
+arak14.txt,"Arakawa et al. 1987, Spec. 14",arakawa_1987,10.625,HistGBDT base,7.023320379678609,-3.6016796203213914
+arak2.txt,"Arakawa et al. 1987, Spec. 2",arakawa_1987,5.3967,HistGBDT base,6.549406229685391,1.152706229685391
+arak20.txt,"Arakawa et al. 1988, Spec. 20",arakawa_1988,5.2029,HistGBDT base,9.951750742644645,4.748850742644645
+arak21.txt,"Arakawa et al. 1988, Spec. 21",arakawa_1988,5.6119,HistGBDT base,7.088807940623656,1.476907940623656
+arak22.txt,"Arakawa et al. 1988, Spec. 22",arakawa_1988,8.0491,HistGBDT base,6.986428087823936,-1.0626719121760635
+arak23.txt,"Arakawa et al. 1988, Spec. 23",arakawa_1988,7.5684,HistGBDT base,7.475389374971528,-0.09301062502847124
+arak24.txt,"Arakawa et al. 1988, Spec. 24",arakawa_1988,8.5626,HistGBDT base,6.384790533270363,-2.177809466729637
+arak25.txt,"Arakawa et al. 1988, Spec. 25",arakawa_1988,7.0713,HistGBDT base,6.478825978771019,-0.5924740212289805
+arak26.txt,"Arakawa et al. 1988, Spec. 26",arakawa_1988,7.7145,HistGBDT base,6.58120583157074,-1.1332941684292601
+arak27.txt,"Arakawa et al. 1988, Spec. 27",arakawa_1988,6.9074,HistGBDT base,6.478825978771019,-0.4285740212289806
+arak28.txt,"Arakawa et al. 1988, Spec. 28",arakawa_1988,7.7207,HistGBDT base,6.710807138689088,-1.0098928613109122
+arak3.txt,"Arakawa et al. 1987, Spec. 3",arakawa_1987,6.3437,HistGBDT base,2.4137466460205275,-3.9299533539794727
+arak4.txt,"Arakawa et al. 1987, Spec. 4",arakawa_1987,7.6452,HistGBDT base,3.3881021319359377,-4.257097868064062
+arak6.txt,"Arakawa et al. 1987, Spec. 6",arakawa_1987,10.1765,HistGBDT base,6.549406229685391,-3.6270937703146098
+arak8.txt,"Arakawa et al. 1987, Spec. 8",arakawa_1987,11.3334,HistGBDT base,6.549406229685391,-4.783993770314608
+arak9.txt,"Arakawa et al. 1987, Spec. 9",arakawa_1987,10.3333,HistGBDT base,6.549406229685391,-3.7838937703146085
+dav75u1.txt,"Davey 1975, Spec. 1",davey_1975,3.3047,HistGBDT base,6.49997118320079,3.19527118320079
+dav75u2.txt,"Davey 1975, Spec. 2",davey_1975,3.4969,HistGBDT base,6.49997118320079,3.00307118320079
+dav75u3.txt,"Davey 1975, Spec. 3",davey_1975,0.4341,HistGBDT base,6.49997118320079,6.06587118320079
+graf01C5.txt,"Graff, 2001, C5",graff_2001,14.4632,HistGBDT base,5.111665809626662,-9.35153419037334
+graf01C6.txt,"graff,2001,C6",graff_2001,11.6463,HistGBDT base,5.111665809626662,-6.534634190373338
+graf01C7.txt,"graff,2001,c7",graff_2001,12.5242,HistGBDT base,5.111665809626662,-7.412534190373338
+graf01C8.txt,"graff,2001,c8",graff_2001,11.5102,HistGBDT base,5.111665809626662,-6.398534190373337
+j2spbaa1.txt,BRI No. 2 (Japan) spbaa1,bri_na,8.8402,HistGBDT base,5.183885352366426,-3.6563146476335735
+j3ws21bs.txt,BRI No. 3 (Japan) ws21bs,bri_na,16.6097,HistGBDT base,5.135056148863436,-11.474643851136564
+j3ws22bs.txt,BRI No. 3 (Japan) ws22bs,bri_na,7.8497,HistGBDT base,7.337721342679016,-0.5119786573209844
+j3ws25bs.txt,BRI No. 3 (Japan) ws25bs,bri_na,1.08,HistGBDT base,5.183885352366426,4.103885352366426
+j3ws26bs.txt,BRI No. 3 (Japan) ws26bs,bri_na,5.9486,HistGBDT base,7.386550546182006,1.4379505461820061
+j3ws27bs.txt,BRI No. 3 (Japan) ws27bs,bri_na,16.7139,HistGBDT base,7.943057790776715,-8.770842209223284
+mcdanielS1-2.txt,"McDaniel 1997, S1-2",mcdaniel_1997,2.9972,HistGBDT base,3.754114401919398,0.7569144019193983
+mcdanielS1.txt,"McDaniel 1997, S1",mcdaniel_1997,4.4521,HistGBDT base,3.754114401919398,-0.6979855980806016
+sod01C1.txt,"Soderstrom, 2001,C1",soderstrom_2001,9.0167,HistGBDT base,8.53097350962915,-0.48572649037084936
+sod01C2.txt,"Soderstrom, 2001,C2",soderstrom_2001,11.9756,HistGBDT base,8.53097350962915,-3.4446264903708492
+sod01C3.txt,"Soderstrom, 2001,C3",soderstrom_2001,12.896,HistGBDT base,8.53097350962915,-4.36502649037085
+sod01C4.txt,"Soderstrom, 2001,C4",soderstrom_2001,1.5418,HistGBDT base,10.987859401874195,9.446059401874194
+wong90u1.txt,"Wong et al. 1990, Spec. 1",wong_1990,4.7725,HistGBDT base,6.153745451734022,1.3812454517340225
+wong90u2.txt,"Wong et al. 1990, Spec. 2",wong_1990,1.6482,HistGBDT base,4.087554912178734,2.439354912178734
+wong90u3.txt,"Wong et al. 1990, Spec. 3",wong_1990,3.7362,HistGBDT base,6.746546964623068,3.010346964623068
+10013015.txt,"Paultre, Legeron,  July-August 2000 test 10013015",paultre_2000,6.6068,HistGBDT +physics L2=10,7.192496563466085,0.5856965634660849
+10013025.txt,"Paultre, Legeron,  July-August 2000 test 10013025",paultre_2000,5.2756,HistGBDT +physics L2=10,6.105434813857722,0.8298348138577225
+10013040.txt,"Paultre, Legeron,  July-August 2000 test 10013040",paultre_2000,2.7538,HistGBDT +physics L2=10,6.085569802170248,3.331769802170248
+1005540.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1005540",paultre_2001,6.2914,HistGBDT +physics L2=10,2.8865546064720604,-3.40484539352794
+1006025.txt,"Paultre, Legeron,  July-August 2000 test 1006025",paultre_2000,3.4031,HistGBDT +physics L2=10,5.821373943790272,2.4182739437902723
+1006040.txt,"Paultre, Legeron,  July-August 2000 test 1006040",paultre_2000,3.221,HistGBDT +physics L2=10,6.085569802170248,2.864569802170248
+1006052.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1006052",paultre_2001,4.0013,HistGBDT +physics L2=10,2.8865546064720604,-1.1147453935279392
+1206040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1206040",paultre_2001,6.4793,HistGBDT +physics L2=10,2.8865546064720604,-3.59274539352794
+806040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 806040",paultre_2001,9.5589,HistGBDT +physics L2=10,2.8865546064720604,-6.672345393527939
+ang81u3.txt,Ang et al. 1981 Specimen 3,ang_1981,4.7163,HistGBDT +physics L2=10,2.8138396711381897,-1.9024603288618107
+ang81u4.txt,Ang et al. 1981 Specimen 4,ang_1981,7.8981,HistGBDT +physics L2=10,4.298764472897016,-3.5993355271029843
+at75n10.txt,"Atalay and Penzien, 1975, Spec. 10",atalay_1975,3.2199,HistGBDT +physics L2=10,3.183380954418037,-0.03651904558196284
+at75n11.txt,"Atalay and Penzien, 1975, Spec. 11",atalay_1975,1.8967,HistGBDT +physics L2=10,2.5425527460868413,0.6458527460868413
+at75n9.txt,"Atalay and Penzien, 1975, Spec. 9",atalay_1975,4.4825,HistGBDT +physics L2=10,3.895841837626049,-0.5866581623739511
+gill79s1.txt,Gill et al. 1979 Specimen 1,gill_1979,6.6101,HistGBDT +physics L2=10,5.484179409626637,-1.1259205903733633
+gill79s2.txt,Gill et al. 1979 Specimen 2,gill_1979,4.9364,HistGBDT +physics L2=10,5.904097033571352,0.9676970335713522
+gill79s3.txt,Gill et al. 1979 Specimen 3,gill_1979,3.0561,HistGBDT +physics L2=10,3.761185683328152,0.7050856833281522
+gill79s4.txt,Gill et al. 1979 Specimen 4,gill_1979,3.0462,HistGBDT +physics L2=10,3.787259989111205,0.7410599891112053
+Pujol_10-2-2S.txt,"Pujol 2002, No. 10-2-2.25S",pujol_2002,0.5161,HistGBDT +physics L2=10,3.1417476726118343,2.6256476726118345
+Pujol_10-3-1.5N.txt,"Pujol 2002, No. 10-3-1.5N",pujol_2002,0.9843,HistGBDT +physics L2=10,3.1417476726118343,2.157447672611834
+zho1007.txt,"Zhou et al. 1985, Specimen 1007",zhou_1985,1.9223,HistGBDT +physics L2=10,5.184513357362047,3.2622133573620475
+zho1309.txt,"Zhou et al. 1985, Specimen 1309",zhou_1985,0.9235,HistGBDT +physics L2=10,5.184513357362047,4.261013357362048
+zho806.txt,"Zhou et al. 1985, specimen 806",zhou_1985,1.9837,HistGBDT +physics L2=10,5.184513357362047,3.2008133573620476
+ang85u10.txt,"Ang et al. 1985, Spec. 10",ang_1985,1.4253,HistGBDT +physics L2=10,5.710467687873403,4.285167687873403
+ang85u12.txt,"Ang et al. 1985, Spec. 12",ang_1985,2.0377,HistGBDT +physics L2=10,3.8183387179551205,1.7806387179551204
+ang85u13.txt,"Ang et al. 1985, Spec. 13",ang_1985,3.7603,HistGBDT +physics L2=10,4.306436557235227,0.5461365572352266
+ang85u16.txt,"Ang et al. 1985, Spec. 16",ang_1985,4.6589,HistGBDT +physics L2=10,4.163195889222277,-0.4957041107777229
+ang85u2.txt,"Ang et al. 1985, Spec. 2",ang_1985,5.3532,HistGBDT +physics L2=10,1.9806053403475394,-3.372594659652461
+ang85u20.txt,"Ang et al. 1985, Spec. 20",ang_1985,2.3935,HistGBDT +physics L2=10,2.04166402921315,-0.3518359707868499
+ang85u22.txt,"Ang et al. 1985, Spec. 22",ang_1985,4.6791,HistGBDT +physics L2=10,1.6034699495687441,-3.075630050431256
+ang85u24.txt,"Ang et al. 1985, Spec. 24",ang_1985,6.4697,HistGBDT +physics L2=10,4.265770075762782,-2.203929924237218
+ang85u25.txt,"Ang et al. 1985, Spec. 25",ang_1985,4.2234,HistGBDT +physics L2=10,1.401625157002159,-2.821774842997841
+ang85u4.txt,"Ang et al. 1985, Spec. 4",ang_1985,2.2485,HistGBDT +physics L2=10,3.892570274269417,1.644070274269417
+ang85u6.txt,"Ang et al. 1985, Spec. 6",ang_1985,0.4787,HistGBDT +physics L2=10,3.699339750105681,3.220639750105681
+ang85u8.txt,"Ang et al. 1985, Spec. 8",ang_1985,2.5503,HistGBDT +physics L2=10,5.2465635253656915,2.6962635253656915
+ang85u9.txt,"Ang et al. 1985, Spec. 9",ang_1985,3.699,HistGBDT +physics L2=10,5.297996995670746,1.5989969956707464
+arak1.txt,"Arakawa et al. 1987, Spec. 1",arakawa_1987,5.2306,HistGBDT +physics L2=10,3.9719625558623317,-1.2586374441376682
+arak10.txt,Arakawa et al. 1987 No.10,arakawa_1987,7.149,HistGBDT +physics L2=10,5.8500564015635845,-1.2989435984364155
+arak11.txt,"Arakawa et al. 1987, Spec. 11",arakawa_1987,2.2033,HistGBDT +physics L2=10,5.609415922577779,3.406115922577779
+arak12.txt,"Arakawa et al. 1987, Spec. 12",arakawa_1987,8.6562,HistGBDT +physics L2=10,5.624113199368006,-3.032086800631994
+arak13.txt,"Arakawa et al. 1987, Spec. 13",arakawa_1987,11.0001,HistGBDT +physics L2=10,7.248064638015808,-3.752035361984192
+arak14.txt,"Arakawa et al. 1987, Spec. 14",arakawa_1987,10.625,HistGBDT +physics L2=10,7.938511759018371,-2.686488240981629
+arak2.txt,"Arakawa et al. 1987, Spec. 2",arakawa_1987,5.3967,HistGBDT +physics L2=10,5.4903445008320535,0.09364450083205345
+arak20.txt,"Arakawa et al. 1988, Spec. 20",arakawa_1988,5.2029,HistGBDT +physics L2=10,9.840492416472868,4.637592416472868
+arak21.txt,"Arakawa et al. 1988, Spec. 21",arakawa_1988,5.6119,HistGBDT +physics L2=10,7.49676789811087,1.88486789811087
+arak22.txt,"Arakawa et al. 1988, Spec. 22",arakawa_1988,8.0491,HistGBDT +physics L2=10,7.80059489185215,-0.24850510814784954
+arak23.txt,"Arakawa et al. 1988, Spec. 23",arakawa_1988,7.5684,HistGBDT +physics L2=10,7.6850095003645,0.11660950036450046
+arak24.txt,"Arakawa et al. 1988, Spec. 24",arakawa_1988,8.5626,HistGBDT +physics L2=10,7.5426748184578996,-1.0199251815421002
+arak25.txt,"Arakawa et al. 1988, Spec. 25",arakawa_1988,7.0713,HistGBDT +physics L2=10,7.737642557730486,0.666342557730486
+arak26.txt,"Arakawa et al. 1988, Spec. 26",arakawa_1988,7.7145,HistGBDT +physics L2=10,7.514348964853941,-0.20015103514605936
+arak27.txt,"Arakawa et al. 1988, Spec. 27",arakawa_1988,6.9074,HistGBDT +physics L2=10,7.280006811699127,0.3726068116991268
+arak28.txt,"Arakawa et al. 1988, Spec. 28",arakawa_1988,7.7207,HistGBDT +physics L2=10,7.543443775719755,-0.1772562242802449
+arak3.txt,"Arakawa et al. 1987, Spec. 3",arakawa_1987,6.3437,HistGBDT +physics L2=10,4.2216754602121815,-2.1220245397878186
+arak4.txt,"Arakawa et al. 1987, Spec. 4",arakawa_1987,7.6452,HistGBDT +physics L2=10,4.244853786547539,-3.400346213452461
+arak6.txt,"Arakawa et al. 1987, Spec. 6",arakawa_1987,10.1765,HistGBDT +physics L2=10,5.580789686937976,-4.595710313062025
+arak8.txt,"Arakawa et al. 1987, Spec. 8",arakawa_1987,11.3334,HistGBDT +physics L2=10,6.137537707973661,-5.195862292026338
+arak9.txt,"Arakawa et al. 1987, Spec. 9",arakawa_1987,10.3333,HistGBDT +physics L2=10,5.580789686937976,-4.752510313062023
+dav75u1.txt,"Davey 1975, Spec. 1",davey_1975,3.3047,HistGBDT +physics L2=10,3.926804020793363,0.6221040207933632
+dav75u2.txt,"Davey 1975, Spec. 2",davey_1975,3.4969,HistGBDT +physics L2=10,3.926804020793363,0.4299040207933631
+dav75u3.txt,"Davey 1975, Spec. 3",davey_1975,0.4341,HistGBDT +physics L2=10,3.926804020793363,3.4927040207933633
+graf01C5.txt,"Graff, 2001, C5",graff_2001,14.4632,HistGBDT +physics L2=10,4.996413714512291,-9.46678628548771
+graf01C6.txt,"graff,2001,C6",graff_2001,11.6463,HistGBDT +physics L2=10,4.996413714512291,-6.649886285487709
+graf01C7.txt,"graff,2001,c7",graff_2001,12.5242,HistGBDT +physics L2=10,4.996413714512291,-7.52778628548771
+graf01C8.txt,"graff,2001,c8",graff_2001,11.5102,HistGBDT +physics L2=10,4.996413714512291,-6.513786285487709
+j2spbaa1.txt,BRI No. 2 (Japan) spbaa1,bri_na,8.8402,HistGBDT +physics L2=10,7.84583864237041,-0.9943613576295895
+j3ws21bs.txt,BRI No. 3 (Japan) ws21bs,bri_na,16.6097,HistGBDT +physics L2=10,7.961662050568111,-8.648037949431888
+j3ws22bs.txt,BRI No. 3 (Japan) ws22bs,bri_na,7.8497,HistGBDT +physics L2=10,5.12357745065723,-2.7261225493427705
+j3ws25bs.txt,BRI No. 3 (Japan) ws25bs,bri_na,1.08,HistGBDT +physics L2=10,9.275342149313436,8.195342149313436
+j3ws26bs.txt,BRI No. 3 (Japan) ws26bs,bri_na,5.9486,HistGBDT +physics L2=10,6.478992010393629,0.530392010393629
+j3ws27bs.txt,BRI No. 3 (Japan) ws27bs,bri_na,16.7139,HistGBDT +physics L2=10,7.7486747426680065,-8.965225257331992
+mcdanielS1-2.txt,"McDaniel 1997, S1-2",mcdaniel_1997,2.9972,HistGBDT +physics L2=10,3.1013791804955195,0.10417918049551966
+mcdanielS1.txt,"McDaniel 1997, S1",mcdaniel_1997,4.4521,HistGBDT +physics L2=10,3.2937556590631827,-1.158344340936817
+sod01C1.txt,"Soderstrom, 2001,C1",soderstrom_2001,9.0167,HistGBDT +physics L2=10,9.680389375231226,0.6636893752312254
+sod01C2.txt,"Soderstrom, 2001,C2",soderstrom_2001,11.9756,HistGBDT +physics L2=10,9.680389375231226,-2.2952106247687745
+sod01C3.txt,"Soderstrom, 2001,C3",soderstrom_2001,12.896,HistGBDT +physics L2=10,10.996601428630061,-1.8993985713699395
+sod01C4.txt,"Soderstrom, 2001,C4",soderstrom_2001,1.5418,HistGBDT +physics L2=10,12.36891276989728,10.82711276989728
+wong90u1.txt,"Wong et al. 1990, Spec. 1",wong_1990,4.7725,HistGBDT +physics L2=10,7.2721582558013536,2.4996582558013536
+wong90u2.txt,"Wong et al. 1990, Spec. 2",wong_1990,1.6482,HistGBDT +physics L2=10,4.679474164332803,3.031274164332803
+wong90u3.txt,"Wong et al. 1990, Spec. 3",wong_1990,3.7362,HistGBDT +physics L2=10,10.314472603839539,6.5782726038395385

@@ -3,7 +3,7 @@
 Source-aware machine learning diagnostics for RC column displacement ductility prediction.
 
 This repository accompanies the manuscript:  
-**"Source-aware validation reveals campaign leakage and fragile transfer in machine-learning prediction of reinforced-concrete column ductility"**
+**"Source-domain transfer of machine-learning ductility models for RC columns under cyclic loading"**
 
 ## Overview
 
@@ -125,8 +125,8 @@ See `requirements.txt` for the complete list with locked versions.
 If you use this code or dataset in your research, please cite:
 
 ```
-Ren, L. Source-aware validation reveals campaign leakage and fragile transfer
-in machine-learning prediction of reinforced-concrete column ductility. (2026).
+Ren, L. Source-domain transfer of machine-learning ductility models for RC
+columns under cyclic loading. (2026).
 ```
 
 ## License
@@ -143,3 +143,24 @@ Email: renlijian@imut.edu.cn
 ## Data availability
 
 The processed RC column dataset is included in `data/processed/rc_ml_dataset.csv`. The full PEER Structural Performance Database is publicly available at: https://nisee.berkeley.edu/spd/
+
+## R05 source-domain transfer update
+
+R05 reframes the repository around experimental campaigns as mechanical source domains. It adds:
+
+- `scripts/run_r05_source_domain_transfer.py`
+- `results/r05_campaign_domain_atlas.csv`
+- `results/r05_campaign_feature_icc.csv`
+- `results/r05_logo_global_metrics.csv`
+- `results/r05_logo_campaign_transfer_map.csv`
+- `results/r05_logo_pairwise_source_bootstrap.csv`
+- `results/r05_source_count_learning_curve.csv`
+- `results/r05_source_count_learning_curve_summary.csv`
+- `results/r05_feature_taxonomy.csv`
+- `figures/R05_campaign_domain_atlas.*`
+- `figures/R05_logo_transfer_map.*`
+- `figures/R05_source_count_learning_curve.*`
+- `figures/R05_feature_taxonomy.*`
+- `FIGURE_PROVENANCE_AUDIT_R05.md`
+
+Headline R05 result: strict leave-one-campaign-out transfer remains fragile. `Lasso alpha1 + all` gives the best LOGO point estimate by R2 (R2 = 0.182, MAE = 2.825), with source-level paired bootstrap showing relative improvement over dummy (Delta R2 = +0.290 [0.143, 0.415]; Delta MAE = -0.416 [-0.774, -0.125]). This is evidence for a bounded low-capacity transfer signal, not deployment-grade ductility prediction.
