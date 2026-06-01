@@ -13,8 +13,9 @@ Machine learning models trained on pooled structural engineering datasets often 
 
 - **Random K-fold CV inflates R² by ΔR² ≈ 0.395** compared to source-aware grouped CV for HistGBDT
 - **Campaign hierarchy is substantial** (ICC(1) ≈ 0.501), so specimen-level random splits are not a valid transfer test
+- **Campaign hierarchy also appears in key predictors**: R03 feature ICCs show strong source-domain structure for shear-span ratio, concrete strength, reinforcement ratios and axial-load ratio
 - **Low-complexity and regularized models partly mitigate transfer failure**, but group-bootstrap intervals still cross zero for absolute positive R²
-- Empirical formulas are retained as **out-of-domain stress-test baselines** until calibration-domain checks are completed
+- Empirical formulas are retained as **bounded full-pool stress-test baselines** until original calibration-domain and input-definition checks are completed
 
 ## Repository structure
 
@@ -35,12 +36,16 @@ Machine learning models trained on pooled structural engineering datasets often 
 │   ├── 04_figure_style.py               # Shared plot settings and color schemes
 │   ├── 05_plot_figures.py               # All manuscript figures
 │   ├── 06_build_reproducibility.py      # Reproducibility package builder
-│   └── run_r02_method_hardening.py      # R02 baselines, LOGO, bootstrap, stability
+│   ├── run_r02_method_hardening.py      # R02 baselines, LOGO, bootstrap, stability
+│   ├── run_r03_campaign_structure_audit.py # R03 campaign/source-domain ICC analysis
+│   └── run_r03_empirical_formula_audit.py  # R03 real-data formula stress-test scaffold
 ├── results/
 │   ├── r02_method_hardening_performance.csv
 │   ├── r02_group_bootstrap_r2_ci.csv
 │   ├── r02_group_bootstrap_delta_ci.csv
-│   └── r02_lasso_feature_stability.csv
+│   ├── r02_lasso_feature_stability.csv
+│   ├── r03_feature_campaign_icc.csv
+│   └── r03_empirical_formula_stress_test_metrics.csv
 └── figures/                      # Generated manuscript figures (PNG + PDF)
 ```
 
@@ -72,6 +77,8 @@ python 01_merge_rc_for_ml.py     # Merge with specimen properties
 python 02_run_physics_constrained_ml.py  # Main ML analysis
 python 03_run_extended_analyses.py       # Supplementary diagnostics
 python run_r02_method_hardening.py       # R02 leakage-safe baselines and figures
+python run_r03_campaign_structure_audit.py # R03 source-domain feature ICCs
+python run_r03_empirical_formula_audit.py  # R03 formula stress-test scaffold
 python 05_plot_figures.py                 # Generate all figures
 ```
 
@@ -79,7 +86,11 @@ python 05_plot_figures.py                 # Generate all figures
 
 The analysis requires access to the PEER Structural Performance Database (SPD). If you have the processed dataset (`data/processed/rc_ml_dataset.csv`), you can skip directly to Step 02.
 
-The processed dataset contains 79 RC column specimens from 16 experimental campaigns with 12 base features and 8 physics-derived features.
+The processed dataset contains 79 valid-group RC column specimens from 16 experimental campaigns with 12 base features and 8 physics-derived features. The raw PEER SPD files are not redistributed in this repository.
+
+## Figure provenance
+
+Only figures generated from repository source data and scripts should be used as scientific evidence. Conceptual schematics must be labelled as such. R03 added real-data campaign-structure and empirical-formula stress-test figures; earlier mock/synthetic figure sketches should not be treated as submission evidence.
 
 ## Dependencies
 
