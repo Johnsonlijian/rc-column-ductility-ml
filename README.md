@@ -1,9 +1,9 @@
 # rc-column-ductility-ml
 
-Source-aware machine learning for RC column displacement ductility prediction with physics constraints.
+Source-aware machine learning diagnostics for RC column displacement ductility prediction.
 
 This repository accompanies the manuscript:  
-**"Physics-constrained machine learning resolves the generalization failure of cross-campaign ductility prediction in reinforced concrete columns"**
+**"Source-aware validation reveals campaign leakage and fragile transfer in machine-learning prediction of reinforced-concrete column ductility"**
 
 ## Overview
 
@@ -11,10 +11,10 @@ Machine learning models trained on pooled structural engineering datasets often 
 
 ### Key findings
 
-- **Random K-fold CV inflates R² by ΔR² = 0.395** compared to source-aware (grouped) CV
-- **Only LASSO with physics-derived features achieves positive cross-group R²** (+0.150)
-- All established empirical formulas (Panagiotakos-Fardis, Elwood-Moehle, Haselton, ACI 318) fail under source-aware evaluation
-- **Sparsity, not model complexity, enables cross-campaign generalization**
+- **Random K-fold CV inflates R² by ΔR² ≈ 0.395** compared to source-aware grouped CV for HistGBDT
+- **Campaign hierarchy is substantial** (ICC(1) ≈ 0.501), so specimen-level random splits are not a valid transfer test
+- **Low-complexity and regularized models partly mitigate transfer failure**, but group-bootstrap intervals still cross zero for absolute positive R²
+- Empirical formulas are retained as **out-of-domain stress-test baselines** until calibration-domain checks are completed
 
 ## Repository structure
 
@@ -34,11 +34,13 @@ Machine learning models trained on pooled structural engineering datasets often 
 │   ├── 03_run_extended_analyses.py      # Supplementary diagnostics (LOGO, ICC, bootstrap)
 │   ├── 04_figure_style.py               # Shared plot settings and color schemes
 │   ├── 05_plot_figures.py               # All manuscript figures
-│   └── 06_build_reproducibility.py      # Reproducibility package builder
+│   ├── 06_build_reproducibility.py      # Reproducibility package builder
+│   └── run_r02_method_hardening.py      # R02 baselines, LOGO, bootstrap, stability
 ├── results/
-│   ├── model_comparison.csv      # Model performance summary
-│   ├── bootstrap_results.json    # Bootstrap stability analysis
-│   └── feature_importance.csv    # Physics feature contributions
+│   ├── r02_method_hardening_performance.csv
+│   ├── r02_group_bootstrap_r2_ci.csv
+│   ├── r02_group_bootstrap_delta_ci.csv
+│   └── r02_lasso_feature_stability.csv
 └── figures/                      # Generated manuscript figures (PNG + PDF)
 ```
 
@@ -69,6 +71,7 @@ python 00_extract_peer_spd.py    # Extract data from PEER SPD
 python 01_merge_rc_for_ml.py     # Merge with specimen properties
 python 02_run_physics_constrained_ml.py  # Main ML analysis
 python 03_run_extended_analyses.py       # Supplementary diagnostics
+python run_r02_method_hardening.py       # R02 leakage-safe baselines and figures
 python 05_plot_figures.py                 # Generate all figures
 ```
 
@@ -94,8 +97,8 @@ See `requirements.txt` for the complete list with locked versions.
 If you use this code or dataset in your research, please cite:
 
 ```
-Ren, L. Physics-constrained machine learning resolves the generalization failure
-of cross-campaign ductility prediction in reinforced concrete columns. (2026).
+Ren, L. Source-aware validation reveals campaign leakage and fragile transfer
+in machine-learning prediction of reinforced-concrete column ductility. (2026).
 ```
 
 ## License

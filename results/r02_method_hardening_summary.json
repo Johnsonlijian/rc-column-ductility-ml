@@ -1,0 +1,55 @@
+{
+  "n_specimens": 79,
+  "n_source_groups": 16,
+  "headline": {
+    "lasso_grouped_R2": 0.029181912417430622,
+    "lasso_grouped_RMSE": 3.715295443793683,
+    "best_grouped_models": [
+      {
+        "model": "Lasso alpha1 + all",
+        "R2": 0.18069193573514852,
+        "RMSE": 3.413092355945076,
+        "MAE": 2.8332774518902446
+      },
+      {
+        "model": "DecisionTree-3 + all",
+        "R2": 0.11399374620048808,
+        "RMSE": 3.549300898675741,
+        "MAE": 2.8017101885135514
+      },
+      {
+        "model": "ElasticNetCV + physics",
+        "R2": 0.06835601723673124,
+        "RMSE": 3.639564472593308,
+        "MAE": 2.9994130568423816
+      },
+      {
+        "model": "HistGBDT +physics L2=10",
+        "R2": 0.0675625431675363,
+        "RMSE": 3.6411140373662767,
+        "MAE": 2.813422580278819
+      },
+      {
+        "model": "Lasso alpha1 + physics",
+        "R2": 0.03239602479432191,
+        "RMSE": 3.709140182950544,
+        "MAE": 3.044126467409395
+      }
+    ]
+  },
+  "files": {
+    "performance": "results/r02_method_hardening_performance.csv",
+    "fold_metrics": "results/r02_method_hardening_fold_metrics.csv",
+    "group_bootstrap_r2_ci": "results/r02_group_bootstrap_r2_ci.csv",
+    "group_bootstrap_delta_ci": "results/r02_group_bootstrap_delta_ci.csv",
+    "feature_stability": "results/r02_lasso_feature_stability.csv",
+    "learning_curve": "results/r02_learning_curve_by_campaign.csv",
+    "figures": [
+      "upgraded_figures/R02_grouped_R2_forest.pdf",
+      "upgraded_figures/R02_delta_R2_forest.pdf",
+      "upgraded_figures/R02_lasso_feature_stability.pdf",
+      "upgraded_figures/R02_group_learning_curve.pdf"
+    ]
+  },
+  "interpretation_boundary": "These are leakage-safe supplementary diagnostics on the current 79 labelled specimens. They support relative model comparison and small-n diagnosis, not deployment-grade external validity."
+}
