@@ -1,0 +1,7 @@
+﻿observable_layer,coverage,permitted_interpretation,claim_boundary
+Official PEER failure code,83/83,Specimen-level coarse flexure/shear/flexure-shear stratification.,Broad official class only; not a complete damage chronology or criterion definition.
+PEER XML damage block,83/83,"Access to recorded crushing, spalling, bar instability/fracture and axial-capacity-loss fields.","Zero values are database values, not proof of physical absence of damage."
+Positive XML damage-event values,16/83,Sparse post-test event observations for diagnostic stratification.,Post-test descriptors; cannot be used as deployable pre-test inputs.
+Force-displacement link,83/83,Traceability from metadata row to cyclic response record.,Link availability is not the same as full protocol text or a uniform yield/failure definition.
+XML comments,47/83,"Partial notes on boundary condition, loading, geometry or report-specific caveats.",Uneven free text; absence of comments is not absence of mechanism.
+Explicit cyclic protocol / degradation criterion,partial / not uniformly encoded,Defines what future extraction from original reports must recover.,Not inferred from XML; remains a formal original-report extraction task.

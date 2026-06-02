@@ -1,0 +1,6 @@
+﻿model,fit,marginal_R2,conditional_R2,source_share_total,source_share_random_residual,interpretation_boundary
+Null random-source intercept,converged,0.000,0.508,0.508,0.508,Random source intercept only.
+Mechanical-core + random source,converged,0.205,0.528,0.324,0.407,Pre-test mechanical descriptors plus random source intercept.
+Mechanical core + official failure code,converged,0.224,0.525,0.301,0.388,Diagnostic only: official failure code is post-outcome information.
+Mechanical core + XML damage flags,converged,0.289,0.536,0.247,0.347,Diagnostic only: damage observations are post-test and unevenly reported.
+Mechanical core + observability score,converged,0.231,0.521,0.291,0.378,"Database-design diagnostic: observability is source metadata, not specimen mechanics."

@@ -3,7 +3,7 @@
 Source-aware machine learning diagnostics for RC column displacement ductility prediction.
 
 This repository accompanies the manuscript:  
-**"Source-domain transfer of machine-learning ductility models for RC columns under cyclic loading"**
+**"RC column ductility transfer across cyclic-test campaigns: a mechanical source-domain validation study"**
 
 ## Overview
 
@@ -21,6 +21,7 @@ Machine learning models trained on pooled structural engineering datasets often 
 - **R10 official PEER failure-mode labels** are provided for all 83 valid expanded targets: 43 flexure, 25 shear and 15 flexure-shear
 - **R11 PEER XML metadata audit** extracts damage-event fields and loading-context metadata for all 83 valid expanded targets; full textual cyclic protocols and explicit degradation criteria remain outside the accessible XML fields
 - **R17 hard-increment diagnostics** show that 36 target-repair candidates require a target-rule change, mixed-effect models retain substantial campaign source effects, and four boundary-extension rows are probes rather than external validation
+- **R18 evidence-compression tables** make the claim boundary explicit: the primary 79/16 transfer chain, 83/20 audit, mechanism observability, target consistency, mixed-effect hierarchy and source-design probes support different levels of inference
 
 ## Repository structure
 
@@ -101,6 +102,7 @@ python run_r10_r40_r41_official_expansion_failure_labels.py # R10 official expan
 python run_r11_peer_xml_damage_protocol_labels.py # R11 PEER XML damage/protocol metadata
 python run_r12_r15_mechanism_observability_diagnostics.py # R12-R16 mechanism observability
 python run_r17_eesd_hard_increment.py # R17 target audit, source design, hierarchy and boundary probes
+python run_r18_eesd_structure_evidence_compression.py # R18 evidence hierarchy and Results compression
 python 05_plot_figures.py                 # Generate all figures
 ```
 
@@ -142,8 +144,8 @@ See `requirements.txt` for the complete list with locked versions.
 If you use this code or dataset in your research, please cite:
 
 ```
-Ren, L. Source-domain transfer of machine-learning ductility models for RC
-columns under cyclic loading. (2026).
+Ren, L. RC column ductility transfer across cyclic-test campaigns: a
+mechanical source-domain validation study. (2026).
 ```
 
 ## License
@@ -269,3 +271,16 @@ R17 adds target-repair, source-design, hierarchy and boundary-probe checks for t
 - `figures/R17_EESD_hard_increment_hierarchy_design_probe.*`
 
 The key result is deliberately conservative. All 36 target-repair candidates require a target-definition change and are not admitted under the current positive-backbone rule. Across source-selection runs, the remaining mechanical coverage gap has only a weak-to-moderate positive association with MAE (Spearman rho = 0.235 under campaign-balanced fitting and 0.301 under specimen weighting). In the mechanical-core mixed model, fixed effects give marginal R2 = 0.205 while fixed plus random source effects give conditional R2 = 0.528, confirming substantial campaign hierarchy. The four official boundary-extension singletons are evaluated as probes; their MAE is worse than the dummy baseline under the campaign-balanced sparse model, so they document boundaries rather than external predictive skill.
+
+## R18 evidence hierarchy and structure compression
+
+R18 adds manuscript-facing evidence hierarchy and claim-boundary tables without adding new samples, targets, models or synthetic data:
+
+- `scripts/run_r18_eesd_structure_evidence_compression.py`
+- `results/r18_evidence_hierarchy_claim_boundary.csv`
+- `results/r18_mechanism_observability_maintext.csv`
+- `results/r18_hierarchical_source_effect_maintext.csv`
+- `results/r18_validation_unit_literature_matrix_maintext.csv`
+- `results/r18_results_structure_map.csv`
+
+The central R18 interpretation is that RC-column ductility transfer across cyclic-test campaigns is bounded by mechanical source coverage, mechanism observability and target-definition consistency. The R18 tables separate the primary 79/16 transfer evidence from the 83/20 official-property audit, mechanism-observability audit, target-repair boundary, mixed-effect hierarchy and source-design/boundary-probe diagnostics.
