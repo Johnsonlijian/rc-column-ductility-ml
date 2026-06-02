@@ -90,6 +90,8 @@ python run_r03_empirical_formula_audit.py  # R03 formula stress-test scaffold
 python run_r04_reference_audit.py          # R04 reference/source metadata gate
 python run_r04_formula_domain_audit.py     # R04 formula-domain fairness gate
 python run_r04_realdata_figures.py         # R04 real-data replacement figures
+python run_r05_source_domain_transfer.py   # R05 LOGO source-domain transfer
+python run_r08_eesd_transfer_risk_increment.py # R08 transfer-risk and coverage diagnostics
 python 05_plot_figures.py                 # Generate all figures
 ```
 
@@ -164,3 +166,21 @@ R05 reframes the repository around experimental campaigns as mechanical source d
 - `FIGURE_PROVENANCE_AUDIT_R05.md`
 
 Headline R05 result: strict leave-one-campaign-out transfer remains fragile. `Lasso alpha1 + all` gives the best LOGO point estimate by R2 (R2 = 0.182, MAE = 2.825), with source-level paired bootstrap showing relative improvement over dummy (Delta R2 = +0.290 [0.143, 0.415]; Delta MAE = -0.416 [-0.774, -0.125]). This is evidence for a bounded low-capacity transfer signal, not deployment-grade ductility prediction.
+
+## R08 EESD transfer-risk increment
+
+R08 adds mechanics-aware transfer-risk and database-design diagnostics for the EESD-oriented manuscript version:
+
+- `scripts/run_r08_eesd_transfer_risk_increment.py`
+- `results/r08_mechanical_domain_distance.csv`
+- `results/r08_distance_error_correlations.csv`
+- `results/r08_mechanical_regime_proxy_by_campaign.csv`
+- `results/r08_regime_proxy_transfer_summary.csv`
+- `results/r08_coverage_source_selection_raw.csv`
+- `results/r08_coverage_source_selection_summary.csv`
+- `results/r08_candidate_extension_pool_audit.csv`
+- `figures/R08_mechanical_domain_distance_transfer_risk.*`
+- `figures/R08_failure_regime_proxy_transfer.*`
+- `figures/R08_coverage_aware_source_selection.*`
+
+The primary R08 analysis is filtered to the same 79-specimen, 16-campaign evidence chain as the LOGO manuscript results. Four additional single-specimen processed source groups are recorded as candidate extensions only. Mechanical-domain distance is treated as a diagnostic map rather than a deterministic error predictor; coverage-aware source selection is used to support future database-design guidance, not to claim deployment-grade ductility prediction.

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or derived dataset, please cite the accompanying manuscript."
+title: "Source-domain transfer of machine-learning ductility models for RC columns under cyclic loading"
+authors:
+  - family-names: Ren
+    given-names: Lijian
+    orcid: "https://orcid.org/0000-0003-1629-4368"
+year: 2026
+license: MIT
+repository-code: "https://github.com/Johnsonlijian/rc-column-ductility-ml"
+keywords:
+  - reinforced concrete columns
+  - displacement ductility
+  - source-domain transfer
+  - grouped cross-validation
+  - earthquake engineering

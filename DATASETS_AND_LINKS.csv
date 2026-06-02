@@ -1,0 +1,7 @@
+resource_name,resource_type,access_url,local_path,redistribution_status,notes
+PEER Structural Performance Database,external_database,https://nisee.berkeley.edu/spd/,,"not redistributed","Original third-party database; users should obtain raw files from the source."
+Processed RC-column model-ready table,derived_dataset,,data/processed/rc_ml_dataset.csv,"redistributed as derived table","Contains derived model-ready fields and source identifiers used by scripts."
+Reference metadata bank,derived_metadata,,VERIFIED_REFERENCES_R04_CLEAN.md,"redistributed","Metadata-authenticated reference list used for manuscript drafting."
+R05 source-domain transfer outputs,derived_results,,results/r05_*,"redistributed","LOGO transfer, campaign atlas, source-count and feature-taxonomy outputs."
+R08 transfer-risk outputs,derived_results,,results/r08_*,"redistributed","Mechanical-domain distance, regime-proxy and coverage-aware source-selection outputs."
+Generated manuscript figures,derived_figures,,figures/,"redistributed","Figures generated from repository source data and scripts."
