@@ -1,0 +1,7 @@
+damage_field,label,n_valid_flagged,coverage_flagged,median_event_displacement_mm
+crushing,Concrete crushing,13,0.1566265060240964,19.0
+spalling,Significant spalling,12,0.14457831325301204,20.0
+buckling,Long-bar buckling,9,0.10843373493975904,50.0
+longBarFracture,Long-bar fracture,3,0.03614457831325301,55.9
+spiralFracture,Spiral fracture,2,0.024096385542168676,47.95
+lossAxial,Loss of axial load capacity,1,0.012048192771084338,40.0

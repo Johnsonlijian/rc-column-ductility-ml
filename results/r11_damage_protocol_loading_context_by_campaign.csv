@@ -1,0 +1,21 @@
+source_group,xml_configuration,xml_pd_code,n_valid
+ang_1981,Double Ended,Shear provided,2
+ang_1985,Cantilever with Flexible Base,Shear provided,13
+arakawa_1982,Double Cantilever,Feff provided,1
+arakawa_1987,Double Cantilever,Feff provided,12
+arakawa_1988,Double Cantilever,Feff provided,9
+atalay_1975,Double Ended,Shear provided,3
+bri_na,Double Cantilever,Shear provided,6
+chai_1991,Cantilever,P Ram rotation decreases V,1
+davey_1975,Cantilever with Hammer Head,Feff provided,3
+gill_1979,Double Ended,Shear provided,4
+graff_2001,Cantilever,Shear provided,4
+imai_1986,Double Cantilever,Not defined in report,1
+mcdaniel_1997,Cantilever,Shear provided,2
+nist_na,Cantilever,Shear provided,1
+paultre_2000,Cantilever,P Ram rotation decreases V,5
+paultre_2001,Cantilever,Feff provided,4
+pujol_2002,Double Cantilever,Shear provided,2
+soderstrom_2001,Cantilever,Shear provided,4
+wong_1990,Cantilever,Shear provided,3
+zhou_1985,Double Cantilever,Feff provided,3

@@ -1,0 +1,14 @@
+comment_tag,n_valid,examples
+flexible_support_or_base,14,"flexible support; Flexible base; Flexible base, axial load lowered after m=1.5; Flexible base, axial load=0; Flexible base, axial load=0, no spiral reinf."
+fy_assumed_or_unmeasured,8,PSC pile-wharf connection. fy not measured for spiral.; fy not measured for spiral. Assumed to be 60 ksi.
+square_section_note,6,"Possible joint rotation, confined with welded wire hoops, square; square cross-section, L/D = 1; square cross-section"
+psc_pile_wharf_connection,6,PSC pile-wharf connection. fy not measured for spiral.
+axial_load_modified,3,"Flexible base, axial load lowered after m=1.5; Axial load reduced after failure"
+eccentric_vertical_load_or_pier_cap,3,"Specimen had pier cap,eccentric vertical load"
+no_spiral_reinforcement,3,"Flexible base, axial load=0, no spiral reinf.; no spiral reinforcement"
+verify_geometry_or_pd,2,"verify P-d, L, Lmeas, Ltop"
+cover_scaled_or_unknown,2,cover scaled from drawing; Retrofitted columns were tested also. Unknown concrete cover
+curvature_instrumentation_note,1,curvature instrumentation added additional ductility to column
+possible_joint_rotation,1,"Possible joint rotation, confined with welded wire hoops, square"
+not_tested_to_failure,0,
+splitting_bond_failure_comment,0,

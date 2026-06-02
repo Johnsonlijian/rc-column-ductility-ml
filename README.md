@@ -19,6 +19,7 @@ Machine learning models trained on pooled structural engineering datasets often 
 - **R04 reference audit passes metadata authenticity** for the 48-entry source bank, while final manuscript use still requires claim-by-claim citation insertion
 - **R10 official-property expansion audit** identifies 83 valid ductility targets across 20 source domains, including four single-specimen boundary-extension domains; the primary 79/16 LOGO evidence chain remains the main claim basis
 - **R10 official PEER failure-mode labels** are provided for all 83 valid expanded targets: 43 flexure, 25 shear and 15 flexure-shear
+- **R11 PEER XML metadata audit** extracts damage-event fields and loading-context metadata for all 83 valid expanded targets; full textual cyclic protocols and explicit degradation criteria remain outside the accessible XML fields
 
 ## Repository structure
 
@@ -96,6 +97,7 @@ python run_r05_source_domain_transfer.py   # R05 LOGO source-domain transfer
 python run_r08_eesd_transfer_risk_increment.py # R08 transfer-risk and coverage diagnostics
 python run_r09_domain_aware_baselines.py   # R09 campaign-balanced Lasso/Ridge baselines
 python run_r10_r40_r41_official_expansion_failure_labels.py # R10 official expansion and failure labels
+python run_r11_peer_xml_damage_protocol_labels.py # R11 PEER XML damage/protocol metadata
 python 05_plot_figures.py                 # Generate all figures
 ```
 
@@ -106,6 +108,8 @@ The analysis requires access to the PEER Structural Performance Database (SPD). 
 The processed dataset contains 79 valid-group RC column specimens from 16 experimental campaigns with 12 base features and 8 physics-derived features. The raw PEER SPD files are not redistributed in this repository.
 
 R10 adds a derived official-property expansion audit (`data/processed/rc_ml_dataset_expanded_official_r10.csv`) and an official failure-mode label table (`data/processed/failure_mode_labels_r10.csv`). The raw PEER/NISEE property files used for the audit are not redistributed; obtain them from the PEER SPD download page before rerunning the R10 script from raw official files.
+
+R11 adds derived XML metadata labels (`data/processed/damage_protocol_labels_r11.csv` and `data/processed/damage_protocol_labels_valid83_r11.csv`). The script can fetch PEER/NISEE XML detail records from the official display endpoint, but raw XML detail files are not redistributed in this repository.
 
 ## Figure provenance
 
@@ -214,3 +218,15 @@ R10 completes the previously deferred data-expansion and failure-mode-labelling 
 - `figures/R10_R40_R41_official_expansion_failure_labels.*`
 
 The audit loads PEER/NISEE official rectangular and spiral property tables, merges them with local hysteresis-derived ductility targets, and extracts official failure codes. It identifies 83 valid targets across 20 source domains, four boundary-extension singleton domains, and 36 property-matched rows that remain target-repair candidates. The expanded 83/20 LOGO robustness check remains modest (best pooled R2 = 0.147), so the primary manuscript claim stays bounded: the expansion strengthens provenance and mechanism labelling, but does not solve source-domain transfer.
+
+## R11 PEER XML damage/protocol metadata
+
+R11 adds a finer metadata audit using PEER/NISEE XML detail records:
+
+- `scripts/run_r11_peer_xml_damage_protocol_labels.py`
+- `data/processed/damage_protocol_labels_r11.csv`
+- `data/processed/damage_protocol_labels_valid83_r11.csv`
+- `results/r11_damage_protocol_*.csv`
+- `figures/R11_PEER_XML_damage_protocol_audit.*`
+
+For the 83 valid expanded targets, XML detail records, damage blocks and force-displacement data links are available for all specimens. Positive damage-event values occur in 16 specimens. XML provides test configuration and P-D code, but not full textual cyclic loading protocols or explicit degradation criteria for every specimen; those fields are therefore reported as evidence boundaries rather than inferred.

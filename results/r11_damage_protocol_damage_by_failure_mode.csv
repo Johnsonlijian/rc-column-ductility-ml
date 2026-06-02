@@ -1,0 +1,4 @@
+official_failure_mode,n,any_damage,concrete_damage,long_bar_instability,transverse_fracture,axial_capacity_loss
+flexure,43,16,15,9,2,1
+flexure-shear,15,0,0,0,0,0
+shear,25,0,0,0,0,0
