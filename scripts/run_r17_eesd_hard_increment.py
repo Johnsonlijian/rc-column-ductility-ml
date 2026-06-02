@@ -1050,6 +1050,18 @@ def plot_r17(
     pdat = r29_predictions[r29_predictions["weighting"] == "campaign_balanced"].copy()
     modes = sorted(pdat["official_failure_mode"].unique())
     mode_colors = {"flexure": PALETTE["blue"], "shear": PALETTE["red"], "flexure-shear": PALETTE["gold"]}
+    lo = float(min(pdat["ductility_estimate"].min(), pdat["prediction"].min())) - 0.5
+    hi = float(max(pdat["ductility_estimate"].max(), pdat["prediction"].max())) + 0.5
+    ax_d.fill_between(
+        [lo, hi],
+        [lo, hi],
+        [hi, hi],
+        color=PALETTE["red"],
+        alpha=0.08,
+        lw=0,
+        label="Non-conservative overprediction",
+        zorder=0,
+    )
     for mode in modes:
         sub = pdat[pdat["official_failure_mode"] == mode]
         ax_d.scatter(
@@ -1070,9 +1082,16 @@ def plot_r17(
                 fontsize=5.8,
                 color=PALETTE["muted"],
             )
-    lo = float(min(pdat["ductility_estimate"].min(), pdat["prediction"].min())) - 0.5
-    hi = float(max(pdat["ductility_estimate"].max(), pdat["prediction"].max())) + 0.5
     ax_d.plot([lo, hi], [lo, hi], color=PALETTE["line"], lw=1.0, ls="--")
+    ax_d.text(
+        lo + 0.15 * (hi - lo),
+        hi - 0.12 * (hi - lo),
+        "Predicted > observed",
+        fontsize=6,
+        color=PALETTE["red"],
+        ha="left",
+        va="top",
+    )
     ax_d.set_xlim(lo, hi)
     ax_d.set_ylim(lo, hi)
     ax_d.set_xlabel("Observed ductility")
