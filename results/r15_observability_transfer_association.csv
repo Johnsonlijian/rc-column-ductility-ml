@@ -1,0 +1,13 @@
+x,y,spearman_rho_descriptive,n_campaigns,interpretation_boundary
+mechanism_observability_score,MAE,0.22189387809901814,20,Descriptive only; not a causal test or deployable screening rule.
+mechanism_observability_score,R2,-0.10943558601505377,16,Descriptive only; not a causal test or deployable screening rule.
+mechanism_observability_score,bias,0.17075105117656783,20,Descriptive only; not a causal test or deployable screening rule.
+positive_damage_rate,MAE,0.012481208753051233,20,Descriptive only; not a causal test or deployable screening rule.
+positive_damage_rate,R2,0.22013523666789583,16,Descriptive only; not a causal test or deployable screening rule.
+positive_damage_rate,bias,0.31559627847000976,20,Descriptive only; not a causal test or deployable screening rule.
+comment_rate,MAE,0.2592576864779552,20,Descriptive only; not a causal test or deployable screening rule.
+comment_rate,R2,-0.32915580771366315,16,Descriptive only; not a causal test or deployable screening rule.
+comment_rate,bias,-0.14551883047472325,20,Descriptive only; not a causal test or deployable screening rule.
+transfer_risk_index,MAE,0.08823529411764705,16,Descriptive only; not a causal test or deployable screening rule.
+transfer_risk_index,R2,0.0,16,Descriptive only; not a causal test or deployable screening rule.
+transfer_risk_index,bias,-0.17352941176470588,16,Descriptive only; not a causal test or deployable screening rule.

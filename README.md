@@ -230,3 +230,17 @@ R11 adds a finer metadata audit using PEER/NISEE XML detail records:
 - `figures/R11_PEER_XML_damage_protocol_audit.*`
 
 For the 83 valid expanded targets, XML detail records, damage blocks and force-displacement data links are available for all specimens. Positive damage-event values occur in 16 specimens. XML provides test configuration and P-D code, but not full textual cyclic loading protocols or explicit degradation criteria for every specimen; those fields are therefore reported as evidence boundaries rather than inferred.
+
+## R12-R15 mechanism-observability diagnostics
+
+R12-R15 convert the official failure-code and XML metadata into a main-text mechanism audit, diagnostic upper-bound tests and a source-design rule:
+
+- `scripts/run_r12_r15_mechanism_observability_diagnostics.py`
+- `results/r12_mechanism_metadata_maintext_table.csv`
+- `results/r14_mechanism_label_upper_bound_*.csv`
+- `results/r15_mechanism_observability_by_campaign.csv`
+- `results/r15_observability_transfer_association.csv`
+- `results/r16_validation_unit_literature_matrix_v2.csv`
+- `figures/R12_R15_mechanism_observability_diagnostic.*`
+
+The key result is intentionally bounded. With campaign-balanced LOGO, pre-test-only Lasso gives R2 = 0.052 and MAE = 2.923 on the 83/20 audit set. Adding official failure code alone is unchanged; adding XML damage flags or all mechanism labels gives R2 = 0.063 but MAE = 2.969, and source-level bootstrap intervals cross no-effect. Failure code and damage fields are therefore treated as post-test audit/context metadata, not deployable predictors.

@@ -10,4 +10,8 @@ R10 official failure-mode label table,derived_dataset,,data/processed/failure_mo
 R11 PEER XML damage/protocol labels,derived_dataset,,data/processed/damage_protocol_labels_r11.csv,"redistributed as derived table","Derived labels from PEER XML detail records; raw XML files are not redistributed."
 R11 PEER XML valid-target labels,derived_dataset,,data/processed/damage_protocol_labels_valid83_r11.csv,"redistributed as derived table","Valid 83-target subset with XML damage-event and loading-context metadata."
 R11 PEER XML damage/protocol outputs,derived_results,,results/r11_damage_protocol_*,"redistributed","Metadata coverage, damage-event distribution, loading context, comment tags and damage-flag transfer-error summaries."
+R12 mechanism metadata table,derived_results,,results/r12_mechanism_metadata_maintext_table.csv,"redistributed","Main-text source table summarizing mechanism metadata layers and boundaries."
+R14 mechanism-label upper-bound diagnostics,derived_results,,results/r14_mechanism_label_upper_bound_*,"redistributed","Diagnostic-only LOGO outputs comparing pre-test features with post-test failure/damage labels."
+R15 mechanism observability outputs,derived_results,,results/r15_*,"redistributed","Campaign-level mechanism-observability scores and descriptive associations with transfer error."
+R16 validation-unit literature matrix v2,derived_metadata,,results/r16_validation_unit_literature_matrix_v2.csv,"redistributed","Conservative literature-positioning matrix; article-level validation-protocol coding remains a final audit item."
 Generated manuscript figures,derived_figures,,figures/,"redistributed","Figures generated from repository source data and scripts."
