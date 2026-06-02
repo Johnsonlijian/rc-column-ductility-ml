@@ -92,6 +92,7 @@ python run_r04_formula_domain_audit.py     # R04 formula-domain fairness gate
 python run_r04_realdata_figures.py         # R04 real-data replacement figures
 python run_r05_source_domain_transfer.py   # R05 LOGO source-domain transfer
 python run_r08_eesd_transfer_risk_increment.py # R08 transfer-risk and coverage diagnostics
+python run_r09_domain_aware_baselines.py   # R09 campaign-balanced Lasso/Ridge baselines
 python 05_plot_figures.py                 # Generate all figures
 ```
 
@@ -184,3 +185,15 @@ R08 adds mechanics-aware transfer-risk and database-design diagnostics for the E
 - `figures/R08_coverage_aware_source_selection.*`
 
 The primary R08 analysis is filtered to the same 79-specimen, 16-campaign evidence chain as the LOGO manuscript results. Four additional single-specimen processed source groups are recorded as candidate extensions only. Mechanical-domain distance is treated as a diagnostic map rather than a deterministic error predictor; coverage-aware source selection is used to support future database-design guidance, not to claim deployment-grade ductility prediction.
+
+## R09 domain-aware baseline check
+
+R09 adds a minimal source-weighting baseline:
+
+- `scripts/run_r09_domain_aware_baselines.py`
+- `results/r09_domain_balanced_oof_predictions.csv`
+- `results/r09_domain_balanced_campaign_metrics.csv`
+- `results/r09_domain_balanced_global_metrics.csv`
+- `results/r09_domain_balanced_deltas.csv`
+
+Campaign-balanced Lasso modestly improves LOGO point estimates relative to specimen-weighted Lasso, while campaign-balanced Ridge worsens. The intended interpretation is bounded: equal source weighting can help a sparse learner slightly, but source weighting alone does not solve source-domain transfer.

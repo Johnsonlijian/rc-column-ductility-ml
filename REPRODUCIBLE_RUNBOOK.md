@@ -33,6 +33,7 @@ python scripts/run_r04_formula_domain_audit.py
 python scripts/run_r04_realdata_figures.py
 python scripts/run_r05_source_domain_transfer.py
 python scripts/run_r08_eesd_transfer_risk_increment.py
+python scripts/run_r09_domain_aware_baselines.py
 ```
 
 ## Key outputs
@@ -43,6 +44,7 @@ python scripts/run_r08_eesd_transfer_risk_increment.py
 - R08 regime-proxy summary: `results/r08_regime_proxy_transfer_summary.csv`
 - R08 coverage-aware source selection: `results/r08_coverage_source_selection_summary.csv`
 - R08 figures: `figures/R08_*`
+- R09 campaign-balanced baseline: `results/r09_domain_balanced_global_metrics.csv`
 
 ## Evidence boundaries
 
