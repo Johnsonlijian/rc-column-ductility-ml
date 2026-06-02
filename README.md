@@ -20,6 +20,7 @@ Machine learning models trained on pooled structural engineering datasets often 
 - **R10 official-property expansion audit** identifies 83 valid ductility targets across 20 source domains, including four single-specimen boundary-extension domains; the primary 79/16 LOGO evidence chain remains the main claim basis
 - **R10 official PEER failure-mode labels** are provided for all 83 valid expanded targets: 43 flexure, 25 shear and 15 flexure-shear
 - **R11 PEER XML metadata audit** extracts damage-event fields and loading-context metadata for all 83 valid expanded targets; full textual cyclic protocols and explicit degradation criteria remain outside the accessible XML fields
+- **R17 hard-increment diagnostics** show that 36 target-repair candidates require a target-rule change, mixed-effect models retain substantial campaign source effects, and four boundary-extension rows are probes rather than external validation
 
 ## Repository structure
 
@@ -98,6 +99,8 @@ python run_r08_eesd_transfer_risk_increment.py # R08 transfer-risk and coverage 
 python run_r09_domain_aware_baselines.py   # R09 campaign-balanced Lasso/Ridge baselines
 python run_r10_r40_r41_official_expansion_failure_labels.py # R10 official expansion and failure labels
 python run_r11_peer_xml_damage_protocol_labels.py # R11 PEER XML damage/protocol metadata
+python run_r12_r15_mechanism_observability_diagnostics.py # R12-R16 mechanism observability
+python run_r17_eesd_hard_increment.py # R17 target audit, source design, hierarchy and boundary probes
 python 05_plot_figures.py                 # Generate all figures
 ```
 
@@ -106,6 +109,8 @@ python 05_plot_figures.py                 # Generate all figures
 The analysis requires access to the PEER Structural Performance Database (SPD). If you have the processed dataset (`data/processed/rc_ml_dataset.csv`), you can skip directly to Step 02.
 
 The processed dataset contains 79 valid-group RC column specimens from 16 experimental campaigns with 12 base features and 8 physics-derived features. The raw PEER SPD files are not redistributed in this repository.
+
+The derived hysteresis feature table `data/features/rc_hysteresis_features_yield70.csv` is redistributed because later audits need the precomputed local backbone, peak and energy features without redistributing raw force-displacement histories.
 
 R10 adds a derived official-property expansion audit (`data/processed/rc_ml_dataset_expanded_official_r10.csv`) and an official failure-mode label table (`data/processed/failure_mode_labels_r10.csv`). The raw PEER/NISEE property files used for the audit are not redistributed; obtain them from the PEER SPD download page before rerunning the R10 script from raw official files.
 
@@ -244,3 +249,22 @@ R12-R15 convert the official failure-code and XML metadata into a main-text mech
 - `figures/R12_R15_mechanism_observability_diagnostic.*`
 
 The key result is intentionally bounded. With campaign-balanced LOGO, pre-test-only Lasso gives R2 = 0.052 and MAE = 2.923 on the 83/20 audit set. Adding official failure code alone is unchanged; adding XML damage flags or all mechanism labels gives R2 = 0.063 but MAE = 2.969, and source-level bootstrap intervals cross no-effect. Failure code and damage fields are therefore treated as post-test audit/context metadata, not deployable predictors.
+
+## R17 EESD hard-increment diagnostics
+
+R17 adds target-repair, source-design, hierarchy and boundary-probe checks for the EESD-oriented manuscript version:
+
+- `scripts/run_r17_eesd_hard_increment.py`
+- `data/features/rc_hysteresis_features_yield70.csv`
+- `results/r23_target_repair_candidates_audit.csv`
+- `results/r23_target_repair_summary.csv`
+- `results/r26_joint_coverage_observability_source_selection_raw.csv`
+- `results/r26_joint_coverage_observability_source_selection_summary.csv`
+- `results/r17_top_r26_campaign_balanced_strategies.csv`
+- `results/r28_hierarchical_source_effect_models.csv`
+- `results/r28_hierarchical_source_random_effects.csv`
+- `results/r29_boundary_external_like_probe_predictions.csv`
+- `results/r29_boundary_external_like_probe_summary.csv`
+- `figures/R17_EESD_hard_increment_hierarchy_design_probe.*`
+
+The key result is deliberately conservative. All 36 target-repair candidates require a target-definition change and are not admitted under the current positive-backbone rule. In the mechanical-core mixed model, fixed effects give marginal R2 = 0.205 while fixed plus random source effects give conditional R2 = 0.528, confirming substantial campaign hierarchy. The four official boundary-extension singletons are evaluated as probes; their MAE is worse than the dummy baseline under the campaign-balanced sparse model, so they document boundaries rather than external predictive skill.

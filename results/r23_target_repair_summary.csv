@@ -1,0 +1,2 @@
+r23_repair_class,r23_missing_target_reason,n,source_domains,failure_modes,median_n_data_points,median_signed_peak_ratio,admissible_now
+B_trace_usable_rule_change_required,terminal_positive_force_peak_has_nonpositive_displacement,36,ang_1985;atalay_1975;mcdaniel_1997;nist_na;paultre_2000;paultre_2001;pujol_2002,flexure;flexure-shear;shear,1523.0,0.9961193279194445,0

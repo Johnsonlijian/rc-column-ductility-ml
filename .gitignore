@@ -17,6 +17,12 @@ data/raw/
 results/*.png
 results/*.pdf
 
+# Internal project/process materials generated during local runs
+rounds/
+logs/
+R*_REPORT*.md
+upgraded_figures/
+
 # OS files
 .DS_Store
 Thumbs.db

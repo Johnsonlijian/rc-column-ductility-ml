@@ -46,6 +46,7 @@ python scripts/run_r09_domain_aware_baselines.py
 python scripts/run_r10_r40_r41_official_expansion_failure_labels.py
 python scripts/run_r11_peer_xml_damage_protocol_labels.py
 python scripts/run_r12_r15_mechanism_observability_diagnostics.py
+python scripts/run_r17_eesd_hard_increment.py
 ```
 
 ## Key outputs
@@ -63,6 +64,7 @@ python scripts/run_r12_r15_mechanism_observability_diagnostics.py
 - R14 mechanism-label diagnostic upper-bound: `results/r14_mechanism_label_upper_bound_*`
 - R15 mechanism observability: `results/r15_mechanism_observability_by_campaign.csv`, `results/r15_observability_transfer_association.csv`, `figures/R12_R15_mechanism_observability_diagnostic.*`
 - R16 validation-unit literature matrix v2: `results/r16_validation_unit_literature_matrix_v2.csv`
+- R17 target repair, hierarchy and boundary probes: `results/r23_target_repair_*`, `results/r26_joint_coverage_observability_*`, `results/r28_hierarchical_source_*`, `results/r29_boundary_external_like_probe_*`, `figures/R17_EESD_hard_increment_hierarchy_design_probe.*`
 
 ## Evidence boundaries
 
@@ -72,5 +74,8 @@ python scripts/run_r12_r15_mechanism_observability_diagnostics.py
 - R11 extracts PEER XML damage-event values and loading-context fields, but full textual cyclic protocols and formal degradation criteria are not inferred from missing XML fields.
 - R12-R15 use failure code and XML damage fields as diagnostic/post-test metadata only. They are not deployable pre-test predictors.
 - R16 is a conservative literature-positioning matrix. Strong article-by-article statements about validation protocol require a final full-text methods audit.
+- R17 target-repair candidates are not admitted into the main target table when they require a signed-envelope or cycle-level target-definition change.
+- R17 mixed-effect models are descriptive source-hierarchy diagnostics, not causal source-effect estimates.
+- R17 boundary-extension rows are single-specimen probes, not a stable external-validation set.
 - Empirical-formula outputs are supplementary stress tests until calibration-domain and input-definition matching is completed.
 - Generated scientific figures are produced from real project data and scripts; AI-generated images are not used as scientific evidence.
