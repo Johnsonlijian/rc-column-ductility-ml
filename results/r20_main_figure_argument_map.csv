@@ -1,0 +1,8 @@
+figure,argument_job,claim_supported,review_risk,caption_guard
+Fig. 1,Establish campaigns as mechanical source domains.,Ductility target and governing predictors are campaign-structured.,Low; avoid treating PCA as mechanism proof.,"Source-domain atlas, not causal map."
+Fig. 2,Show LOGO transfer pattern and campaign-specific errors.,Sparse model preserves limited model-relative signal but errors are campaign-dependent.,Medium; point estimate can be overread.,Pair with Table 3 source intervals.
+Fig. 3,Diagnose mechanical distance and source-space sparsity.,Distance locates sparse domains but does not deterministically predict error.,Medium; distance may be mistaken for a prediction rule.,Diagnostic only.
+Fig. 4,Map proxy regimes back to mechanics.,Transfer error is not uniform across mechanical regions.,Medium; proxy labels may be mistaken for observed failure modes.,"Proxy, non-causal, not observed failure classification."
+Fig. 5,Show that source diversity must be designed.,Coverage-aware selection can reduce MAE but does not solve transfer.,Medium; heuristic can be overclaimed.,"Design diagnostic, not optimization solution."
+Fig. 6,Separate pre-test engineering descriptors from source-risk carriers.,Mechanically meaningful variables can also encode source identity.,Low-to-medium; feature taxonomy is interpretive.,Pre-test descriptors only; post-test metadata elsewhere.
+Fig. 7,"Synthesize target boundary, hierarchy, source design and unsafe boundary probes.",Expansion must be rule-consistent and boundary extrapolation can be non-conservative.,High; boundary probes may be mistaken for external validation.,Shaded region marks non-conservative overprediction; not external validation.
