@@ -1,0 +1,16 @@
+item,type,source_file,file_status,pixel_dimensions,manuscript_job,keep_status,required_fix_or_note
+Fig. 1,figure,upgraded_figures/R05_campaign_domain_atlas.png,missing,,Mechanism/source-domain atlas,Core,Keep as opening evidence
+Fig. 2,figure,upgraded_figures/R05_logo_transfer_map.png,missing,,LOGO transfer map and campaign error structure,Core,Keep as main model evidence
+Fig. 3,figure,upgraded_figures/R08_mechanical_domain_distance_transfer_risk.png,missing,,Mechanical distance as diagnostic transfer risk,Diagnostic,Caption must avoid deterministic predictor wording
+Fig. 4,figure,upgraded_figures/R08_failure_regime_proxy_transfer.png,missing,,Proxy-regime error localization,Diagnostic,Caption must state proxy labels are not observed failure modes
+Fig. 5,figure,upgraded_figures/R08_coverage_aware_source_selection.png,missing,,Coverage-aware source design,Core,Keep; include clipped-tail/source-data note
+Fig. 6,figure,upgraded_figures/R05_feature_taxonomy.png,missing,,Pre-test feature taxonomy and source-risk carriers,Core/diagnostic,Caption must separate pre-test descriptors from post-test metadata
+Fig. 7,figure,upgraded_figures/R17_EESD_hard_increment_hierarchy_design_probe.png,missing,,"Target boundary, source hierarchy and boundary probes",Core,Caption must warn that boundary probes are not external validation
+Table 1,table,UPGRADED_MANUSCRIPT_DRAFT.md,embedded,,Evidence hierarchy and claim boundary,Keep,Retains claim discipline across evidence layers
+Table 2,table,UPGRADED_MANUSCRIPT_DRAFT.md,embedded,,Random vs grouped validation contrast,Keep,Directly supports source-aware validation problem
+Table 3,table,UPGRADED_MANUSCRIPT_DRAFT.md,embedded,,LOGO model metrics with source uncertainty,Keep,R19 adds R2 and MAE source-level intervals
+Table 4,table,UPGRADED_MANUSCRIPT_DRAFT.md,embedded,,Source-count learning curve,Keep,Supports source diversity not just specimen count
+Table 5,table,UPGRADED_MANUSCRIPT_DRAFT.md,embedded,,Mechanism metadata observability,Keep,R19 adds temporal availability column
+Table 6,table,UPGRADED_MANUSCRIPT_DRAFT.md,embedded,,Mixed-effect hierarchy diagnostic,Keep,Supports unresolved source effects after mechanics
+Table 7,table,UPGRADED_MANUSCRIPT_DRAFT.md,embedded,,83/20 source-design uncertainty,Keep,R19 adds R2/MAE 5-95% ranges
+Table 8,table,UPGRADED_MANUSCRIPT_DRAFT.md,embedded,,Family-level validation-unit literature matrix,Keep,Must remain conservative until full article-level coding

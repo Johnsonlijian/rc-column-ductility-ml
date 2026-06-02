@@ -1,0 +1,37 @@
+scope,source_group,n_valid_targets,role
+primary_79_chain,ang_1981,2,primary transfer source
+primary_79_chain,ang_1985,13,primary transfer source
+primary_79_chain,arakawa_1987,12,primary transfer source
+primary_79_chain,arakawa_1988,9,primary transfer source
+primary_79_chain,atalay_1975,3,primary transfer source
+primary_79_chain,bri_na,6,primary transfer source
+primary_79_chain,davey_1975,3,primary transfer source
+primary_79_chain,gill_1979,4,primary transfer source
+primary_79_chain,graff_2001,4,primary transfer source
+primary_79_chain,mcdaniel_1997,2,primary transfer source
+primary_79_chain,paultre_2000,5,primary transfer source
+primary_79_chain,paultre_2001,4,primary transfer source
+primary_79_chain,pujol_2002,2,primary transfer source
+primary_79_chain,soderstrom_2001,4,primary transfer source
+primary_79_chain,wong_1990,3,primary transfer source
+primary_79_chain,zhou_1985,3,primary transfer source
+official_83_20_audit,ang_1981,2,primary_79_chain
+official_83_20_audit,ang_1985,13,primary_79_chain
+official_83_20_audit,arakawa_1982,1,official_boundary_extension
+official_83_20_audit,arakawa_1987,12,primary_79_chain
+official_83_20_audit,arakawa_1988,9,primary_79_chain
+official_83_20_audit,atalay_1975,3,primary_79_chain
+official_83_20_audit,bri_na,6,primary_79_chain
+official_83_20_audit,chai_1991,1,official_boundary_extension
+official_83_20_audit,davey_1975,3,primary_79_chain
+official_83_20_audit,gill_1979,4,primary_79_chain
+official_83_20_audit,graff_2001,4,primary_79_chain
+official_83_20_audit,imai_1986,1,official_boundary_extension
+official_83_20_audit,mcdaniel_1997,2,primary_79_chain
+official_83_20_audit,nist_na,1,official_boundary_extension
+official_83_20_audit,paultre_2000,5,primary_79_chain
+official_83_20_audit,paultre_2001,4,primary_79_chain
+official_83_20_audit,pujol_2002,2,primary_79_chain
+official_83_20_audit,soderstrom_2001,4,primary_79_chain
+official_83_20_audit,wong_1990,3,primary_79_chain
+official_83_20_audit,zhou_1985,3,primary_79_chain

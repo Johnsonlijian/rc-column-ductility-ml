@@ -1,0 +1,3 @@
+scope,n_sources,n_targets,min_targets_per_source,median_targets_per_source,max_targets_per_source,n_single_specimen_sources
+official_83_20_audit,20,83,1,3.0,13,4
+primary_79_chain,16,79,2,4.0,13,0

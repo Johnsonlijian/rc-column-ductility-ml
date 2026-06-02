@@ -1,0 +1,9 @@
+Selected source domains,Selection strategy,Draws,Median R2,R2 5-95% range,Median MAE,MAE 5-95% range,Median coverage gap,Median selected observability
+6,Max-min mechanical coverage,20,+0.068,"[-1.307, +0.194]",2.750,"[2.534, 3.765]",4.270,0.821
+6,Random sources,198,-0.231,"[-2.210, +0.172]",3.329,"[2.620, 4.925]",5.067,0.849
+14,Max-min mechanical coverage,20,+0.083,"[-0.019, +0.083]",2.314,"[2.314, 2.798]",2.099,0.840
+14,Random sources,200,-0.097,"[-1.510, +0.230]",2.965,"[2.025, 4.413]",3.483,0.845
+14,"Joint coverage-observability, lambda = 0.50",20,-0.386,"[-0.935, +0.054]",2.961,"[2.541, 3.464]",2.209,0.864
+16,Max-min mechanical coverage,20,+0.071,"[-0.064, +0.071]",2.333,"[2.333, 2.916]",1.526,0.860
+16,Random sources,197,-0.223,"[-2.123, +0.304]",2.857,"[1.878, 4.859]",2.815,0.847
+16,"Joint coverage-observability, lambda = 0.50",20,-0.171,"[-0.690, +0.031]",2.780,"[2.520, 3.228]",1.526,0.859
