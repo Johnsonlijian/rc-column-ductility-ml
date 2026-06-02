@@ -1,0 +1,7 @@
+official_failure_mode,section_type_props,n_valid_targets
+flexure,rectangular,21
+flexure,spiral,22
+flexure-shear,rectangular,3
+flexure-shear,spiral,12
+shear,rectangular,1
+shear,spiral,24

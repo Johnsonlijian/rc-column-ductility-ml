@@ -4,4 +4,7 @@ Processed RC-column model-ready table,derived_dataset,,data/processed/rc_ml_data
 Reference metadata bank,derived_metadata,,VERIFIED_REFERENCES_R04_CLEAN.md,"redistributed","Metadata-authenticated reference list used for manuscript drafting."
 R05 source-domain transfer outputs,derived_results,,results/r05_*,"redistributed","LOGO transfer, campaign atlas, source-count and feature-taxonomy outputs."
 R08 transfer-risk outputs,derived_results,,results/r08_*,"redistributed","Mechanical-domain distance, regime-proxy and coverage-aware source-selection outputs."
+R10 official expansion and failure-mode outputs,derived_results,,results/r10_r40_r41_*,"redistributed","Derived official-property expansion audit, expanded LOGO metrics and PEER failure-code summaries; raw PEER property tables are not redistributed."
+R10 expanded official-derived dataset,derived_dataset,,data/processed/rc_ml_dataset_expanded_official_r10.csv,"redistributed as derived table","Contains property-matched derived fields and local ductility targets for 83/20 robustness audit."
+R10 official failure-mode label table,derived_dataset,,data/processed/failure_mode_labels_r10.csv,"redistributed as derived table","Official PEER failure-code labels mapped to flexure/shear/flexure-shear; coarse labels only."
 Generated manuscript figures,derived_figures,,figures/,"redistributed","Figures generated from repository source data and scripts."

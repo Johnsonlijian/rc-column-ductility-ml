@@ -24,6 +24,11 @@ pip install -r requirements.txt
 
 Run from the repository root:
 
+For R10, place the PEER/NISEE official `rectangular_properties.txt` and
+`spiral_properties.txt` files under `data/external/peer_spd_official/` before
+rerunning the script from raw official tables. These raw third-party files are
+not included in the public repository.
+
 ```bash
 python scripts/run_r02_method_hardening.py
 python scripts/run_r03_campaign_structure_audit.py
@@ -34,6 +39,7 @@ python scripts/run_r04_realdata_figures.py
 python scripts/run_r05_source_domain_transfer.py
 python scripts/run_r08_eesd_transfer_risk_increment.py
 python scripts/run_r09_domain_aware_baselines.py
+python scripts/run_r10_r40_r41_official_expansion_failure_labels.py
 ```
 
 ## Key outputs
@@ -45,10 +51,12 @@ python scripts/run_r09_domain_aware_baselines.py
 - R08 coverage-aware source selection: `results/r08_coverage_source_selection_summary.csv`
 - R08 figures: `figures/R08_*`
 - R09 campaign-balanced baseline: `results/r09_domain_balanced_global_metrics.csv`
+- R10 official-property expansion and failure labels: `data/processed/rc_ml_dataset_expanded_official_r10.csv`, `data/processed/failure_mode_labels_r10.csv`, `results/r10_r40_r41_*`, `figures/R10_R40_R41_official_expansion_failure_labels.*`
 
 ## Evidence boundaries
 
 - The primary manuscript evidence uses 79 specimens and 16 experimental campaigns.
-- Four single-specimen processed source groups are recorded as candidate extensions only in `results/r08_candidate_extension_pool_audit.csv`.
+- R10 promotes four single-specimen processed source groups to official boundary-extension rows after PEER/NISEE property-table matching, but they remain outside the primary 79/16 LOGO claim because each added source domain has only one valid target.
+- Official PEER failure-code labels are coarse flexure/shear/flexure-shear classes, not full damage-observation records.
 - Empirical-formula outputs are supplementary stress tests until calibration-domain and input-definition matching is completed.
 - Generated scientific figures are produced from real project data and scripts; AI-generated images are not used as scientific evidence.
