@@ -17,6 +17,7 @@ R16 validation-unit literature matrix v2,derived_metadata,,results/r16_validatio
 Derived hysteresis feature table,derived_dataset,,data/features/rc_hysteresis_features_yield70.csv,"redistributed as derived table","Precomputed backbone/peak/energy features used for target-repair auditing; raw force-displacement histories are not redistributed."
 R17 target-repair audit outputs,derived_results,,results/r23_target_repair_*,"redistributed","Target-repair candidates classified by whether the current ductility target rule can recover them."
 R17 source-design outputs,derived_results,,results/r26_joint_coverage_observability_*,"redistributed","Random, mechanical-coverage, observability-first and joint source-selection diagnostics."
+R17 coverage-error association output,derived_results,,results/r26_coverage_observability_error_association.csv,"redistributed","Spearman association checks between coverage/observability diagnostics and transfer errors across R26 source-selection runs."
 R17 hierarchy model outputs,derived_results,,results/r28_hierarchical_source_*,"redistributed","Mixed-effect source-hierarchy diagnostics."
 R17 boundary probe outputs,derived_results,,results/r29_boundary_external_like_probe_*,"redistributed","Four official boundary-extension singletons evaluated as external-like probes, not stable LOGO folds."
 Generated manuscript figures,derived_figures,,figures/,"redistributed","Figures generated from repository source data and scripts."

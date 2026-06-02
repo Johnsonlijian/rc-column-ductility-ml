@@ -64,7 +64,7 @@ python scripts/run_r17_eesd_hard_increment.py
 - R14 mechanism-label diagnostic upper-bound: `results/r14_mechanism_label_upper_bound_*`
 - R15 mechanism observability: `results/r15_mechanism_observability_by_campaign.csv`, `results/r15_observability_transfer_association.csv`, `figures/R12_R15_mechanism_observability_diagnostic.*`
 - R16 validation-unit literature matrix v2: `results/r16_validation_unit_literature_matrix_v2.csv`
-- R17 target repair, hierarchy and boundary probes: `results/r23_target_repair_*`, `results/r26_joint_coverage_observability_*`, `results/r28_hierarchical_source_*`, `results/r29_boundary_external_like_probe_*`, `figures/R17_EESD_hard_increment_hierarchy_design_probe.*`
+- R17 target repair, hierarchy and boundary probes: `results/r23_target_repair_*`, `results/r26_joint_coverage_observability_*`, `results/r26_coverage_observability_error_association.csv`, `results/r28_hierarchical_source_*`, `results/r29_boundary_external_like_probe_*`, `figures/R17_EESD_hard_increment_hierarchy_design_probe.*`
 
 ## Evidence boundaries
 

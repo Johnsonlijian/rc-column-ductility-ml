@@ -260,6 +260,7 @@ R17 adds target-repair, source-design, hierarchy and boundary-probe checks for t
 - `results/r23_target_repair_summary.csv`
 - `results/r26_joint_coverage_observability_source_selection_raw.csv`
 - `results/r26_joint_coverage_observability_source_selection_summary.csv`
+- `results/r26_coverage_observability_error_association.csv`
 - `results/r17_top_r26_campaign_balanced_strategies.csv`
 - `results/r28_hierarchical_source_effect_models.csv`
 - `results/r28_hierarchical_source_random_effects.csv`
@@ -267,4 +268,4 @@ R17 adds target-repair, source-design, hierarchy and boundary-probe checks for t
 - `results/r29_boundary_external_like_probe_summary.csv`
 - `figures/R17_EESD_hard_increment_hierarchy_design_probe.*`
 
-The key result is deliberately conservative. All 36 target-repair candidates require a target-definition change and are not admitted under the current positive-backbone rule. In the mechanical-core mixed model, fixed effects give marginal R2 = 0.205 while fixed plus random source effects give conditional R2 = 0.528, confirming substantial campaign hierarchy. The four official boundary-extension singletons are evaluated as probes; their MAE is worse than the dummy baseline under the campaign-balanced sparse model, so they document boundaries rather than external predictive skill.
+The key result is deliberately conservative. All 36 target-repair candidates require a target-definition change and are not admitted under the current positive-backbone rule. Across source-selection runs, the remaining mechanical coverage gap has only a weak-to-moderate positive association with MAE (Spearman rho = 0.235 under campaign-balanced fitting and 0.301 under specimen weighting). In the mechanical-core mixed model, fixed effects give marginal R2 = 0.205 while fixed plus random source effects give conditional R2 = 0.528, confirming substantial campaign hierarchy. The four official boundary-extension singletons are evaluated as probes; their MAE is worse than the dummy baseline under the campaign-balanced sparse model, so they document boundaries rather than external predictive skill.

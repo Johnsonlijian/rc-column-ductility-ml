@@ -34,6 +34,7 @@ from sklearn.linear_model import Lasso
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
+from scipy.stats import spearmanr
 
 
 PROJECT_DIR = Path(__file__).resolve().parents[1]
@@ -600,6 +601,41 @@ def r26_joint_source_design(df: pd.DataFrame, atlas: pd.DataFrame) -> tuple[pd.D
     return raw, summary
 
 
+def r26_coverage_error_association(raw: pd.DataFrame) -> pd.DataFrame:
+    rows = []
+    comparisons = [
+        ("coverage_max_nn_distance", "mae"),
+        ("coverage_max_nn_distance", "r2"),
+        ("selected_observability_mean", "mae"),
+        ("selected_observability_mean", "r2"),
+    ]
+    for weighting in sorted(raw["weighting"].dropna().unique()):
+        sub_weight = raw[raw["weighting"].eq(weighting)].copy()
+        grouped: list[tuple[str, pd.DataFrame]] = [("all_strategies", sub_weight)]
+        grouped.extend((str(k), v.copy()) for k, v in sub_weight.groupby("strategy"))
+        for strategy, sub in grouped:
+            for x_col, y_col in comparisons:
+                data = sub[[x_col, y_col]].apply(pd.to_numeric, errors="coerce").dropna()
+                if len(data) > 3:
+                    rho, p_value = spearmanr(data[x_col], data[y_col])
+                else:
+                    rho, p_value = np.nan, np.nan
+                rows.append(
+                    {
+                        "weighting": weighting,
+                        "strategy": strategy,
+                        "x": x_col,
+                        "y": y_col,
+                        "n": int(len(data)),
+                        "spearman_rho": float(rho) if np.isfinite(rho) else np.nan,
+                        "p_value": float(p_value) if np.isfinite(p_value) else np.nan,
+                    }
+                )
+    out = pd.DataFrame(rows)
+    out.to_csv(OUT_RESULTS / "r26_coverage_observability_error_association.csv", index=False)
+    return out
+
+
 def build_exog(df: pd.DataFrame, predictors: list[str], categorical: list[str] | None = None) -> pd.DataFrame:
     categorical = categorical or []
     parts = []
@@ -1093,6 +1129,7 @@ def write_round_files(
     r23_audit: pd.DataFrame,
     r23_summary: pd.DataFrame,
     r26_summary: pd.DataFrame,
+    r26_assoc: pd.DataFrame,
     r28_metrics: pd.DataFrame,
     r29_summary: pd.DataFrame,
 ) -> None:
@@ -1100,6 +1137,18 @@ def write_round_files(
     r23_admit = int(r23_audit["admit_to_main_analysis_now"].sum())
     r28_main = r28_metrics[r28_metrics["model"].eq("M1_mechanical_core_random_source")].iloc[0]
     r29_cb = r29_summary[r29_summary["weighting"].eq("campaign_balanced")].iloc[0]
+    r26_cb_cov = r26_assoc[
+        r26_assoc["weighting"].eq("campaign_balanced")
+        & r26_assoc["strategy"].eq("all_strategies")
+        & r26_assoc["x"].eq("coverage_max_nn_distance")
+        & r26_assoc["y"].eq("mae")
+    ].iloc[0]
+    r26_sw_cov = r26_assoc[
+        r26_assoc["weighting"].eq("specimen_weighted")
+        & r26_assoc["strategy"].eq("all_strategies")
+        & r26_assoc["x"].eq("coverage_max_nn_distance")
+        & r26_assoc["y"].eq("mae")
+    ].iloc[0]
     top_r26 = best_rows_for_report(r26_summary)
     top_r26_path = OUT_RESULTS / "r17_top_r26_campaign_balanced_strategies.csv"
     top_r26.to_csv(top_r26_path, index=False)
@@ -1146,6 +1195,13 @@ Full outputs:
 
 - `results/r26_joint_coverage_observability_source_selection_raw.csv`
 - `results/r26_joint_coverage_observability_source_selection_summary.csv`
+- `results/r26_coverage_observability_error_association.csv`
+
+Across all source-selection runs, the remaining mechanical coverage gap has a
+weak-to-moderate positive rank association with MAE: campaign-balanced
+rho={r26_cb_cov['spearman_rho']:.3f} and specimen-weighted
+rho={r26_sw_cov['spearman_rho']:.3f}. This supports using coverage as a design
+diagnostic, not as a deterministic error predictor.
 
 ## R28 hierarchical source-effect model
 
@@ -1270,10 +1326,11 @@ def main() -> None:
     atlas = campaign_atlas(df)
     r23_audit, r23_summary = r23_target_repair_audit()
     r26_raw, r26_summary = r26_joint_source_design(df, atlas)
+    r26_assoc = r26_coverage_error_association(r26_raw)
     r28_metrics, r28_random = r28_hierarchical_source_effects(df)
     r29_predictions, r29_summary = r29_boundary_external_like_probe(df)
     plot_r17(r23_audit, r26_summary, r28_metrics, r29_predictions)
-    write_round_files(r23_audit, r23_summary, r26_summary, r28_metrics, r29_summary)
+    write_round_files(r23_audit, r23_summary, r26_summary, r26_assoc, r28_metrics, r29_summary)
 
     print("R17 EESD hard increment complete.")
     print(f"R23 audit rows: {len(r23_audit)}")
@@ -1282,6 +1339,7 @@ def main() -> None:
         r23_audit["r23_repair_class"].value_counts().to_dict(),
     )
     print("R26 rows:", len(r26_raw), "summary rows:", len(r26_summary))
+    print("R26 association rows:", len(r26_assoc))
     print("R28 models:", r28_metrics[["model", "fit_status"]].to_dict(orient="records"))
     print("R29 summary:", r29_summary.to_dict(orient="records"))
 
