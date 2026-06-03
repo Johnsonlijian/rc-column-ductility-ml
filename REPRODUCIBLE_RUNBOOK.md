@@ -51,6 +51,8 @@ python scripts/run_r12_r15_mechanism_observability_diagnostics.py
 python scripts/run_r17_eesd_hard_increment.py
 python scripts/run_r18_eesd_structure_evidence_compression.py
 python scripts/create_r20_fig7_evidence_bound_expansion.py
+python scripts/run_r30_verified_public_campaign_expansion.py
+python scripts/run_r31_submission_ready_expansion_figure.py
 ```
 
 The script names retain historical analysis identifiers for reproducibility. They should be interpreted as analysis modules.
@@ -70,11 +72,13 @@ The script names retain historical analysis identifiers for reproducibility. The
 | Validation-unit literature positioning | `results/r16_validation_unit_literature_matrix_v2.csv` |
 | Target repair, source hierarchy and boundary probes | `results/r23_target_repair_*`, `results/r28_hierarchical_source_*`, `results/r29_boundary_external_like_probe_*` |
 | Evidence-ceiling figure | `figures/Fig7_Evidence_Ceiling_redesign.*` |
+| Verified public-data expansion | `data/processed/rc_ml_dataset_r30_verified_public_expansion_*.csv`, `results/r30_verified_public_expansion_*`, `figures/R31_verified_public_campaign_expansion_submission_ready.*` |
 
 ## Evidence Boundaries
 
 - The primary manuscript evidence uses 79 specimens and 16 experimental campaigns.
 - The official-property expansion identifies 83 valid targets across 20 source domains but includes four single-specimen boundary-extension domains; it is robustness and boundary evidence rather than the headline transfer chain.
+- The verified public-data expansion uses public PEER/NISEE links, parsed local specimen files and target-rule screening to form a 111-specimen / 19-robust-source chain. It is a robustness and coverage check, not an external validation set or deployment-grade predictor.
 - Official PEER failure-code labels are coarse flexure/shear/flexure-shear classes, not full damage-observation records.
 - PEER XML damage-event values and loading-context fields improve traceability, but full textual cyclic protocols and formal degradation criteria are not inferred from missing XML fields.
 - Failure code and XML damage fields are diagnostic/post-test metadata only. They are not deployable pre-test predictors.
@@ -83,4 +87,3 @@ The script names retain historical analysis identifiers for reproducibility. The
 - Boundary-extension rows are single-specimen probes, not a stable external-validation set.
 - Empirical-formula outputs are supplementary stress tests until calibration-domain and input-definition matching is completed.
 - Generated scientific figures are produced from real project data and scripts. AI-generated images are not used as scientific evidence.
-

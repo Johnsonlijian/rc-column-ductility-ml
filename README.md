@@ -10,12 +10,13 @@ The repository provides derived data tables, source identifiers, analysis script
 
 Machine-learning models trained on pooled structural-engineering databases can appear accurate when specimens from the same experimental campaign are split across training and testing folds. This project treats each cyclic-test campaign as a mechanical source domain and evaluates whether displacement-ductility mappings transfer to previously unseen campaigns.
 
-The primary evidence chain contains 79 PEER-derived specimens from 16 experimental campaigns. Supplementary audits use official PEER/NISEE property fields, coarse failure-mode labels, XML damage metadata, target-repair checks, source-effect hierarchy models and boundary probes. These supplementary audits are used for provenance, mechanism observability and database-design interpretation; they do not replace the primary 79/16 transfer chain.
+The primary evidence chain contains 79 PEER-derived specimens from 16 experimental campaigns. Supplementary audits use official PEER/NISEE property fields, coarse failure-mode labels, XML damage metadata, target-repair checks, source-effect hierarchy models and boundary probes. A verified public-data expansion adds a robustness chain with 111 specimens across 19 campaign-level source domains after public PEER/NISEE link tracing and target-rule screening. These supplementary audits and expansion checks are used for provenance, mechanism observability, robustness and database-design interpretation; they do not replace the primary 79/16 transfer chain.
 
 ## Main Evidence Boundaries
 
 - The headline transfer analysis is the 79-specimen / 16-campaign chain.
 - The 83-target / 20-source official-property audit is robustness and boundary evidence.
+- The verified public-data expansion reaches 111 specimens / 19 robust source domains and is treated as a bounded robustness check, not a new claim of deployable prediction.
 - Failure-code and XML damage fields are post-test audit metadata, not deployable pre-test predictors.
 - Target-repair candidates are not added to the main analysis when they require a changed target rule.
 - Empirical-formula outputs are out-of-domain stress-test surrogates until calibration domains and input definitions are matched specimen by specimen.
@@ -75,6 +76,8 @@ python scripts/run_r11_peer_xml_damage_protocol_labels.py
 python scripts/run_r12_r15_mechanism_observability_diagnostics.py
 python scripts/run_r17_eesd_hard_increment.py
 python scripts/create_r20_fig7_evidence_bound_expansion.py
+python scripts/run_r30_verified_public_campaign_expansion.py
+python scripts/run_r31_submission_ready_expansion_figure.py
 ```
 
 The script names retain historical analysis identifiers for reproducibility. They should be interpreted as reproducible analysis modules, not as manuscript sections.
@@ -104,4 +107,3 @@ MIT License. See `LICENSE` for details.
 Lijian Ren  
 School of Civil Engineering, Inner Mongolia University of Technology  
 ORCID: [0000-0003-1629-4368](https://orcid.org/0000-0003-1629-4368)
-

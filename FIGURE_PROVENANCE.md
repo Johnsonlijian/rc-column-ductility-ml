@@ -15,6 +15,7 @@ Submission-facing scientific figures in this repository must be generated from r
 | Coverage-aware source selection | Source-selection experiments and coverage-gap summaries | Supports database-design interpretation |
 | Engineering feature taxonomy | Feature definitions and campaign ICC values | Links engineering descriptors to source-structured transfer risk |
 | Evidence-ceiling synthesis | Target-repair audit, hierarchy models, source-selection outputs and boundary probes | Summarizes target-definition, source-effect and boundary-probe limits |
+| Verified public-data expansion | Public PEER/NISEE link registry, parsed local specimen files, verified target-rule screening and LOGO outputs | Tests whether real public campaign expansion strengthens robustness while preserving the bounded transfer claim |
 
 ## Boundary Statements
 
@@ -22,5 +23,5 @@ Submission-facing scientific figures in this repository must be generated from r
 - Figures reporting mechanical-regime proxies do not establish causal failure-mode rankings.
 - Post-test failure and XML damage metadata are audit/context metadata and are not deployable pre-test predictors.
 - Boundary-extension rows are single-specimen probes and should not be presented as a stable external-validation set.
+- The R31 verified public-data expansion figure is a robustness synthesis for the 111/19 derived chain; it should not be read as independent external validation.
 - Source data and scripts are included in the reproducibility repository for traceability.
-

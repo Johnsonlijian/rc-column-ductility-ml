@@ -1,0 +1,6 @@
+dataset,n_rows,n_sources,n_single_specimen_sources
+R26 target-valid audit chain,83,20,4
+R26 robust LOGO baseline,79,16,0
+R30 target-valid verified public expansion,115,23,4
+R30 robust LOGO analysis set,111,19,0
+New verified public rows added,32,3,0

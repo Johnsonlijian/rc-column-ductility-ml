@@ -1,0 +1,73 @@
+official_no,filename,xml_name,public_data_url,download_status,n_data_points,ductility_estimate
+27,ara82102.txt,"Arakawa et al. 1982, No. 102",http://depts.washington.edu/columdat/rectcol/txfiles/ara82102.txt,ok,1597,7.31218891075356
+38,imai86.txt,"Imai and Yamamoto 1986, No. 1",http://depts.washington.edu/columdat/rectcol/txfiles/imai86.txt,ok,301,0.7129795456687718
+39,zho10408.txt,"Zhou et al. 1987, No. 104-08",http://depts.washington.edu/columdat/rectcol/txfiles/zho10408.txt,ok,935,2.1472100184237988
+40,zho11408.txt,"Zhou et al. 1987, No. 114-08",http://depts.washington.edu/columdat/rectcol/txfiles/zho11408.txt,ok,568,2.527947254477465
+41,zho12408.txt,"Zhou et al. 1987, No. 124-08",http://depts.washington.edu/columdat/rectcol/txfiles/zho12408.txt,ok,767,4.650302785627776
+42,zho20408.txt,"Zhou et al. 1987, No. 204-08",http://depts.washington.edu/columdat/rectcol/txfiles/zho20408.txt,ok,365,3.7060808575398663
+43,zho21408.txt,"Zhou et al. 1987, No. 214-08",http://depts.washington.edu/columdat/rectcol/txfiles/zho21408.txt,ok,495,1.9368637256652974
+44,zho22309.txt,"Zhou et al. 1987, No. 223-09",http://depts.washington.edu/columdat/rectcol/txfiles/zho22309.txt,ok,665,1.533197655486812
+45,zho30207.txt,"Zhou et al. 1987, No. 302-07",http://depts.washington.edu/columdat/rectcol/txfiles/zho30207.txt,ok,617,2.178170194277202
+46,zho31207.txt,"Zhou et al. 1987, No. 312-07",http://depts.washington.edu/columdat/rectcol/txfiles/zho31207.txt,ok,737,2.861933573635427
+47,zho32207.txt,"Zhou et al. 1987, No. 322-07",http://depts.washington.edu/columdat/rectcol/txfiles/zho32207.txt,ok,794,3.2800346892869725
+74,ws033ae.txt,"Wight and Sozen 1973, No. 40.033a(East)",http://depts.washington.edu/columdat/rectcol/txfiles/ws033ae.txt,ok,349,0.9098243948742287
+75,ws033aw.txt,"Wight and Sozen 1973, No. 40.033a(West)",http://depts.washington.edu/columdat/rectcol/txfiles/ws033aw.txt,ok,345,0.9437489207390779
+76,ws048e.txt,"Wight and Sozen 1973, No. 40.048(East)",http://depts.washington.edu/columdat/rectcol/txfiles/ws048e.txt,ok,1317,4.315913452263704
+77,ws048w.txt,"Wight and Sozen 1973, No. 40.048(West)",http://depts.washington.edu/columdat/rectcol/txfiles/ws048w.txt,ok,1231,4.301484652518445
+78,ws033e.txt,"Wight and Sozen 1973, No. 40.033(East)",http://depts.washington.edu/columdat/rectcol/txfiles/ws033e.txt,ok,699,3.02754576150702
+79,ws033w.txt,"Wight and Sozen 1973, No. 40.033(West)",http://depts.washington.edu/columdat/rectcol/txfiles/ws033w.txt,ok,956,2.1537689359372147
+80,ws25033e.txt,"Wight and Sozen 1973, No. 25.033(East)",http://depts.washington.edu/columdat/rectcol/txfiles/ws25033e.txt,ok,1158,2.3725858570677087
+81,ws25033w.txt,"Wight and Sozen 1973, No. 25.033(West)",http://depts.washington.edu/columdat/rectcol/txfiles/ws25033w.txt,ok,933,2.036766851473592
+82,ws067e.txt,"Wight and Sozen 1973, No. 40.067(East)",http://depts.washington.edu/columdat/rectcol/txfiles/ws067e.txt,ok,1218,0.9825090052646163
+83,ws067w.txt,"Wight and Sozen 1973, No. 40.067(West)",http://depts.washington.edu/columdat/rectcol/txfiles/ws067w.txt,ok,1149,1.2094760733875543
+84,ws147e.txt,"Wight and Sozen 1973, No. 40.147(East)",http://depts.washington.edu/columdat/rectcol/txfiles/ws147e.txt,ok,693,0.9753180215455945
+85,ws147w.txt,"Wight and Sozen 1973, No. 40.147(West)",http://depts.washington.edu/columdat/rectcol/txfiles/ws147w.txt,ok,521,0.994747160877446
+86,ws092e.txt,"Wight and Sozen 1973, No. 40.092(East)",http://depts.washington.edu/columdat/rectcol/txfiles/ws092e.txt,ok,431,0.9867403526951048
+87,ws092w.txt,"Wight and Sozen 1973, No. 40.092(West)",http://depts.washington.edu/columdat/rectcol/txfiles/ws092w.txt,ok,449,1.0
+97,at75n12.txt,"Atalay and Penzien 1975, No. 12",http://depts.washington.edu/columdat/rectcol/txfiles/at75n12.txt,ok,1442,
+187,moc11.txt,"Mo and Wang 2000,C1-1",http://depts.washington.edu/columdat/rectcol/txfiles/moc11.txt,ok,1163,7.392871384313365
+188,moc12.txt,"Mo and Wang 2000,C1-2",http://depts.washington.edu/columdat/rectcol/txfiles/moc12.txt,ok,674,6.624497022372445
+189,moc13.txt,"Mo and Wang 2000,C1-3",http://depts.washington.edu/columdat/rectcol/txfiles/moc13.txt,ok,737,6.228707301644677
+190,moc21.txt,"Mo and Wang 2000,C2-1",http://depts.washington.edu/columdat/rectcol/txfiles/moc21.txt,ok,738,8.533179527654665
+191,moc22.txt,"Mo and Wang 2000,C2-2",http://depts.washington.edu/columdat/rectcol/txfiles/moc22.txt,ok,738,7.212439364741844
+192,moc23.txt,"Mo and Wang 2000,C2-3",http://depts.washington.edu/columdat/rectcol/txfiles/moc23.txt,ok,779,6.5411798975868525
+193,moc31.txt,"Mo and Wang 2000,C3-1",http://depts.washington.edu/columdat/rectcol/txfiles/moc31.txt,ok,716,7.7873984484759635
+194,moc32.txt,"Mo and Wang 2000,C3-2",http://depts.washington.edu/columdat/rectcol/txfiles/moc32.txt,ok,697,6.22491568296796
+195,moc33.txt,"Mo and Wang 2000,C3-3",http://depts.washington.edu/columdat/rectcol/txfiles/moc33.txt,ok,779,6.291536382426202
+215,1006015.txt,"Paultre and Legeron, 2000, No. 1006015",http://depts.washington.edu/columdat/rectcol/txfiles/1006015.txt,ok,875,
+224,1008040.txt,"Paultre et al., 2001, No. 1008040",http://depts.washington.edu/columdat/rectcol/txfiles/1008040.txt,ok,2551,
+225,1005552.txt,"Paultre et al., 2001, No. 1005552",http://depts.washington.edu/columdat/rectcol/txfiles/1005552.txt,ok,1648,
+227,Pujol_10-2-3N.txt,"Pujol 2002, No. 10-2-3N",http://depts.washington.edu/columdat/rectcol/txfiles/Pujol_10-2-3N.txt,ok,12495,
+228,Pujol_10-2-3S.txt,"Pujol 2002, No. 10-2-3S",http://depts.washington.edu/columdat/rectcol/txfiles/Pujol_10-2-3S.txt,ok,12495,
+230,Pujol_10-3-1.5S.txt,"Pujol 2002, No. 10-3-1.5S",http://depts.washington.edu/columdat/rectcol/txfiles/Pujol_10-3-1.5S.txt,ok,20547,
+231,Pujol_10-3-3N.txt,"Pujol 2002, No. 10-3-3N",http://depts.washington.edu/columdat/rectcol/txfiles/Pujol_10-3-3N.txt,ok,10400,
+232,Pujol_10-3-3S.txt,"Pujol 2002, No. 10-3-3S",http://depts.washington.edu/columdat/rectcol/txfiles/Pujol_10-3-3S.txt,ok,10400,
+233,Pujol_10-3-2N.txt,"Pujol 2002, No. 10-3-2.25N",http://depts.washington.edu/columdat/rectcol/txfiles/Pujol_10-3-2N.txt,ok,24380,
+234,Pujol_10-3-2S.txt,"Pujol 2002, No. 10-3-2.25S",http://depts.washington.edu/columdat/rectcol/txfiles/Pujol_10-3-2S.txt,ok,24380,
+237,Pujol_20-3-3N.txt,"Pujol 2002, No. 20-3-3N",http://depts.washington.edu/columdat/rectcol/txfiles/Pujol_20-3-3N.txt,ok,12980,
+238,Pujol_20-3-3S.txt,"Pujol 2002, No. 20-3-3S",http://depts.washington.edu/columdat/rectcol/txfiles/Pujol_20-3-3S.txt,ok,12980,
+239,Pujol_10-2-2N.txt,"Pujol 2002, No. 10-2-2.25N",http://depts.washington.edu/columdat/rectcol/txfiles/Pujol_10-2-2N.txt,ok,28376,
+241,Pujol_10-1-2N.txt,"Pujol 2002, No. 10-1-2.25N",http://depts.washington.edu/columdat/rectcol/txfiles/Pujol_10-1-2N.txt,ok,32190,
+242,Pujol_10-1-2S.txt,"Pujol 2002, No. 10-1-2.25S",http://depts.washington.edu/columdat/rectcol/txfiles/Pujol_10-1-2S.txt,ok,32190,
+267,ang85u1.txt,"Ang et al. 1985, No. 1",http://depts.washington.edu/columdat/circol/txfiles/ang85u1.txt,ok,1079,
+269,ang85u3.txt,"Ang et al. 1985, No. 3",http://depts.washington.edu/columdat/circol/txfiles/ang85u3.txt,ok,583,
+271,ang85u5.txt,"Ang et al. 1985, No. 5",http://depts.washington.edu/columdat/circol/txfiles/ang85u5.txt,ok,1071,
+273,ang85u7.txt,"Ang et al. 1985, No. 7",http://depts.washington.edu/columdat/circol/txfiles/ang85u7.txt,ok,1127,
+277,ang85u11.txt,"Ang et al. 1985, No. 11",http://depts.washington.edu/columdat/circol/txfiles/ang85u11.txt,ok,666,
+280,ang85u14.txt,"Ang et al. 1985, No. 14",http://depts.washington.edu/columdat/circol/txfiles/ang85u14.txt,ok,926,
+281,ang85u15.txt,"Ang et al. 1985, No. 15",http://depts.washington.edu/columdat/circol/txfiles/ang85u15.txt,ok,1471,
+283,ang85u17.txt,"Ang et al. 1985, No. 17",http://depts.washington.edu/columdat/circol/txfiles/ang85u17.txt,ok,1575,
+284,ang85u18.txt,"Ang et al. 1985, No. 18",http://depts.washington.edu/columdat/circol/txfiles/ang85u18.txt,ok,1136,
+285,ang85u19.txt,"Ang et al. 1985, No. 19",http://depts.washington.edu/columdat/circol/txfiles/ang85u19.txt,ok,968,
+287,ang85u21.txt,"Ang et al. 1985, No. 21",http://depts.washington.edu/columdat/circol/txfiles/ang85u21.txt,ok,259,
+289,ang85u23.txt,"Ang et al. 1985, No. 23",http://depts.washington.edu/columdat/circol/txfiles/ang85u23.txt,ok,1297,
+306,flexfs.txt,"NIST, Full Scale Flexure",http://depts.washington.edu/columdat/circol/txfiles/flexfs.txt,ok,2894,
+307,shearfs.txt,"NIST, Full Scale Shear",http://depts.washington.edu/columdat/circol/txfiles/shearfs.txt,ok,2109,
+308,modeln1.txt,"NIST, Model N1",http://depts.washington.edu/columdat/circol/txfiles/modeln1.txt,ok,549,
+309,modeln2.txt,"NIST, Model N2",http://depts.washington.edu/columdat/circol/txfiles/modeln2.txt,ok,551,0.1749871621306195
+310,modeln3.txt,"NIST, Model N3",http://depts.washington.edu/columdat/circol/txfiles/modeln3.txt,ok,1270,
+311,modeln4.txt,"NIST, Model N4",http://depts.washington.edu/columdat/circol/txfiles/modeln4.txt,ok,681,
+312,modeln5.txt,"NIST, Model N5",http://depts.washington.edu/columdat/circol/txfiles/modeln5.txt,ok,714,
+313,modeln6.txt,"NIST, Model N6",http://depts.washington.edu/columdat/circol/txfiles/modeln6.txt,ok,1105,
+394,chait3.txt,"Chai, Priestley, and Seible 1991, Test 3",http://depts.washington.edu/columdat/circol/txfiles/chait3.txt,ok,1126,6.022222222222223
+416,mcdanielS2.txt,"McDaniel, 1997, S2",http://depts.washington.edu/columdat/circol/txfiles/mcdanielS2.txt,ok,3143,

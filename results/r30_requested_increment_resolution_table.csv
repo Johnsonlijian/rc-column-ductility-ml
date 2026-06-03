@@ -1,0 +1,9 @@
+requested_item,mapped_source_groups,status,n_rows_in_R30_all,n_new_rows_added,n_public_reparsed_rows,n_valid_public_targets,failure_modes,note
+A1_imai_1986,imai_1986,checked_no_new_companion_with_valid_target_beyond_existing_rows,1,0,1,1,shear,
+A1_arakawa_1982,arakawa_1982,checked_no_new_companion_with_valid_target_beyond_existing_rows,1,0,1,1,flexure,
+A1_chai_1991,chai_1991,checked_no_new_companion_with_valid_target_beyond_existing_rows,1,0,1,1,flexure,
+A1_nist_na,nist_na,checked_no_new_companion_with_valid_target_beyond_existing_rows,1,0,8,1,flexure,
+B_wight_sozen_1973,wight_1973,verified_and_available,14,14,14,14,flexure-shear; shear,
+B_mo_wang_2000,mo_2000,verified_and_available,9,9,9,9,flexure,
+B_thompson_wallace_1994,thompson_1994,blocked_no_PEER_official_property_or_xml_link_found,0,0,0,0,,
+B_zhou_1987_bonus,zhou_1987,verified_and_available,9,9,9,9,flexure; flexure-shear; shear,

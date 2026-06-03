@@ -1,0 +1,889 @@
+filename,specimen_ref,source_group,section_type,official_failure_mode,failure_label_confidence,model,weighting,ductility_estimate,prediction,residual,abs_error
+ang81u3.txt,Ang et al. 1981 Specimen 3,ang_1981,rectangular,,,Dummy mean,specimen_weighted,4.7163,5.201608212906018,-0.485308212906018,0.485308212906018
+ang81u4.txt,Ang et al. 1981 Specimen 4,ang_1981,rectangular,,,Dummy mean,specimen_weighted,7.8981,5.201608212906018,2.696491787093982,2.696491787093982
+ang85u10.txt,"Ang et al. 1985, Spec. 10",ang_1985,spiral,,,Dummy mean,specimen_weighted,1.4253,5.465429542926081,-4.040129542926081,4.040129542926081
+ang85u12.txt,"Ang et al. 1985, Spec. 12",ang_1985,spiral,,,Dummy mean,specimen_weighted,2.0377,5.465429542926081,-3.4277295429260812,3.4277295429260812
+ang85u13.txt,"Ang et al. 1985, Spec. 13",ang_1985,spiral,,,Dummy mean,specimen_weighted,3.7603,5.465429542926081,-1.7051295429260813,1.7051295429260813
+ang85u16.txt,"Ang et al. 1985, Spec. 16",ang_1985,spiral,,,Dummy mean,specimen_weighted,4.6589,5.465429542926081,-0.8065295429260813,0.8065295429260813
+ang85u2.txt,"Ang et al. 1985, Spec. 2",ang_1985,spiral,,,Dummy mean,specimen_weighted,5.3532,5.465429542926081,-0.11222954292608112,0.11222954292608112
+ang85u20.txt,"Ang et al. 1985, Spec. 20",ang_1985,spiral,,,Dummy mean,specimen_weighted,2.3935,5.465429542926081,-3.0719295429260813,3.0719295429260813
+ang85u22.txt,"Ang et al. 1985, Spec. 22",ang_1985,spiral,,,Dummy mean,specimen_weighted,4.6791,5.465429542926081,-0.7863295429260813,0.7863295429260813
+ang85u24.txt,"Ang et al. 1985, Spec. 24",ang_1985,spiral,,,Dummy mean,specimen_weighted,6.4697,5.465429542926081,1.0042704570739183,1.0042704570739183
+ang85u25.txt,"Ang et al. 1985, Spec. 25",ang_1985,spiral,,,Dummy mean,specimen_weighted,4.2234,5.465429542926081,-1.2420295429260815,1.2420295429260815
+ang85u4.txt,"Ang et al. 1985, Spec. 4",ang_1985,spiral,,,Dummy mean,specimen_weighted,2.2485,5.465429542926081,-3.2169295429260814,3.2169295429260814
+ang85u6.txt,"Ang et al. 1985, Spec. 6",ang_1985,spiral,,,Dummy mean,specimen_weighted,0.4787,5.465429542926081,-4.986729542926081,4.986729542926081
+ang85u8.txt,"Ang et al. 1985, Spec. 8",ang_1985,spiral,,,Dummy mean,specimen_weighted,2.5503,5.465429542926081,-2.9151295429260813,2.9151295429260813
+ang85u9.txt,"Ang et al. 1985, Spec. 9",ang_1985,spiral,,,Dummy mean,specimen_weighted,3.699,5.465429542926081,-1.7664295429260815,1.7664295429260815
+arak1.txt,"Arakawa et al. 1987, Spec. 1",arakawa_1987,spiral,,,Dummy mean,specimen_weighted,5.2306,4.883805002088444,0.3467949979115561,0.3467949979115561
+arak10.txt,Arakawa et al. 1987 No.10,arakawa_1987,spiral,,,Dummy mean,specimen_weighted,7.149,4.883805002088444,2.265194997911556,2.265194997911556
+arak11.txt,"Arakawa et al. 1987, Spec. 11",arakawa_1987,spiral,,,Dummy mean,specimen_weighted,2.2033,4.883805002088444,-2.6805050020884438,2.6805050020884438
+arak12.txt,"Arakawa et al. 1987, Spec. 12",arakawa_1987,spiral,,,Dummy mean,specimen_weighted,8.6562,4.883805002088444,3.7723949979115563,3.7723949979115563
+arak13.txt,"Arakawa et al. 1987, Spec. 13",arakawa_1987,spiral,,,Dummy mean,specimen_weighted,11.0001,4.883805002088444,6.116294997911556,6.116294997911556
+arak14.txt,"Arakawa et al. 1987, Spec. 14",arakawa_1987,spiral,,,Dummy mean,specimen_weighted,10.625,4.883805002088444,5.741194997911556,5.741194997911556
+arak2.txt,"Arakawa et al. 1987, Spec. 2",arakawa_1987,spiral,,,Dummy mean,specimen_weighted,5.3967,4.883805002088444,0.5128949979115562,0.5128949979115562
+arak3.txt,"Arakawa et al. 1987, Spec. 3",arakawa_1987,spiral,,,Dummy mean,specimen_weighted,6.3437,4.883805002088444,1.4598949979115563,1.4598949979115563
+arak4.txt,"Arakawa et al. 1987, Spec. 4",arakawa_1987,spiral,,,Dummy mean,specimen_weighted,7.6452,4.883805002088444,2.761394997911556,2.761394997911556
+arak6.txt,"Arakawa et al. 1987, Spec. 6",arakawa_1987,spiral,,,Dummy mean,specimen_weighted,10.1765,4.883805002088444,5.292694997911557,5.292694997911557
+arak8.txt,"Arakawa et al. 1987, Spec. 8",arakawa_1987,spiral,,,Dummy mean,specimen_weighted,11.3334,4.883805002088444,6.449594997911555,6.449594997911555
+arak9.txt,"Arakawa et al. 1987, Spec. 9",arakawa_1987,spiral,,,Dummy mean,specimen_weighted,10.3333,4.883805002088444,5.449494997911556,5.449494997911556
+arak20.txt,"Arakawa et al. 1988, Spec. 20",arakawa_1988,spiral,,,Dummy mean,specimen_weighted,5.2029,5.050793090262314,0.15210690973768592,0.15210690973768592
+arak21.txt,"Arakawa et al. 1988, Spec. 21",arakawa_1988,spiral,,,Dummy mean,specimen_weighted,5.6119,5.050793090262314,0.5611069097376866,0.5611069097376866
+arak22.txt,"Arakawa et al. 1988, Spec. 22",arakawa_1988,spiral,,,Dummy mean,specimen_weighted,8.0491,5.050793090262314,2.9983069097376855,2.9983069097376855
+arak23.txt,"Arakawa et al. 1988, Spec. 23",arakawa_1988,spiral,,,Dummy mean,specimen_weighted,7.5684,5.050793090262314,2.517606909737686,2.517606909737686
+arak24.txt,"Arakawa et al. 1988, Spec. 24",arakawa_1988,spiral,,,Dummy mean,specimen_weighted,8.5626,5.050793090262314,3.511806909737686,3.511806909737686
+arak25.txt,"Arakawa et al. 1988, Spec. 25",arakawa_1988,spiral,,,Dummy mean,specimen_weighted,7.0713,5.050793090262314,2.020506909737686,2.020506909737686
+arak26.txt,"Arakawa et al. 1988, Spec. 26",arakawa_1988,spiral,,,Dummy mean,specimen_weighted,7.7145,5.050793090262314,2.6637069097376864,2.6637069097376864
+arak27.txt,"Arakawa et al. 1988, Spec. 27",arakawa_1988,spiral,,,Dummy mean,specimen_weighted,6.9074,5.050793090262314,1.8566069097376863,1.8566069097376863
+arak28.txt,"Arakawa et al. 1988, Spec. 28",arakawa_1988,spiral,,,Dummy mean,specimen_weighted,7.7207,5.050793090262314,2.669906909737686,2.669906909737686
+at75n10.txt,"Atalay and Penzien, 1975, Spec. 10",atalay_1975,rectangular,,,Dummy mean,specimen_weighted,3.2199,5.277690696358852,-2.057790696358852,2.057790696358852
+at75n11.txt,"Atalay and Penzien, 1975, Spec. 11",atalay_1975,rectangular,,,Dummy mean,specimen_weighted,1.8967,5.277690696358852,-3.380990696358852,3.380990696358852
+at75n9.txt,"Atalay and Penzien, 1975, Spec. 9",atalay_1975,rectangular,,,Dummy mean,specimen_weighted,4.4825,5.277690696358852,-0.7951906963588522,0.7951906963588522
+j2spbaa1.txt,BRI No. 2 (Japan) spbaa1,bri_na,spiral,,,Dummy mean,specimen_weighted,8.8402,4.976643763873866,3.8635562361261337,3.8635562361261337
+j3ws21bs.txt,BRI No. 3 (Japan) ws21bs,bri_na,spiral,,,Dummy mean,specimen_weighted,16.6097,4.976643763873866,11.633056236126134,11.633056236126134
+j3ws22bs.txt,BRI No. 3 (Japan) ws22bs,bri_na,spiral,,,Dummy mean,specimen_weighted,7.8497,4.976643763873866,2.8730562361261347,2.8730562361261347
+j3ws25bs.txt,BRI No. 3 (Japan) ws25bs,bri_na,spiral,,,Dummy mean,specimen_weighted,1.08,4.976643763873866,-3.8966437638738656,3.8966437638738656
+j3ws26bs.txt,BRI No. 3 (Japan) ws26bs,bri_na,spiral,,,Dummy mean,specimen_weighted,5.9486,4.976643763873866,0.9719562361261342,0.9719562361261342
+j3ws27bs.txt,BRI No. 3 (Japan) ws27bs,bri_na,spiral,,,Dummy mean,specimen_weighted,16.7139,4.976643763873866,11.737256236126132,11.737256236126132
+dav75u1.txt,"Davey 1975, Spec. 1",davey_1975,spiral,,,Dummy mean,specimen_weighted,3.3047,5.2995740296921845,-1.9948740296921845,1.9948740296921845
+dav75u2.txt,"Davey 1975, Spec. 2",davey_1975,spiral,,,Dummy mean,specimen_weighted,3.4969,5.2995740296921845,-1.8026740296921844,1.8026740296921844
+dav75u3.txt,"Davey 1975, Spec. 3",davey_1975,spiral,,,Dummy mean,specimen_weighted,0.4341,5.2995740296921845,-4.865474029692185,4.865474029692185
+gill79s1.txt,Gill et al. 1979 Specimen 1,gill_1979,rectangular,,,Dummy mean,specimen_weighted,6.6101,5.251784067352859,1.358315932647141,1.358315932647141
+gill79s2.txt,Gill et al. 1979 Specimen 2,gill_1979,rectangular,,,Dummy mean,specimen_weighted,4.9364,5.251784067352859,-0.3153840673528592,0.3153840673528592
+gill79s3.txt,Gill et al. 1979 Specimen 3,gill_1979,rectangular,,,Dummy mean,specimen_weighted,3.0561,5.251784067352859,-2.1956840673528593,2.1956840673528593
+gill79s4.txt,Gill et al. 1979 Specimen 4,gill_1979,rectangular,,,Dummy mean,specimen_weighted,3.0462,5.251784067352859,-2.2055840673528593,2.2055840673528593
+graf01C5.txt,"Graff, 2001, C5",graff_2001,spiral,,,Dummy mean,specimen_weighted,14.4632,4.948091543988373,9.515108456011628,9.515108456011628
+graf01C6.txt,"graff,2001,C6",graff_2001,spiral,,,Dummy mean,specimen_weighted,11.6463,4.948091543988373,6.698208456011627,6.698208456011627
+graf01C7.txt,"graff,2001,c7",graff_2001,spiral,,,Dummy mean,specimen_weighted,12.5242,4.948091543988373,7.576108456011627,7.576108456011627
+graf01C8.txt,"graff,2001,c8",graff_2001,spiral,,,Dummy mean,specimen_weighted,11.5102,4.948091543988373,6.562108456011626,6.562108456011626
+mcdanielS1-2.txt,"McDaniel 1997, S1-2",mcdaniel_1997,spiral,,,Dummy mean,specimen_weighted,2.9972,5.2489944514381275,-2.2517944514381276,2.2517944514381276
+mcdanielS1.txt,"McDaniel 1997, S1",mcdaniel_1997,spiral,,,Dummy mean,specimen_weighted,4.4521,5.2489944514381275,-0.7968944514381278,0.7968944514381278
+moc11.txt,"Mo and Wang, 2000 Test C1-1",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,specimen_weighted,7.392871384313365,5.066205590142861,2.326665794170504,2.326665794170504
+moc12.txt,"Mo and Wang, 2000 Test C1-2",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,specimen_weighted,6.624497022372445,5.066205590142861,1.5582914322295842,1.5582914322295842
+moc13.txt,"Mo and Wang, 2000 Test C1-3",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,specimen_weighted,6.228707301644677,5.066205590142861,1.1625017115018164,1.1625017115018164
+moc21.txt,"Mo and Wang, 2000 Test C2-1",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,specimen_weighted,8.533179527654665,5.066205590142861,3.4669739375118045,3.4669739375118045
+moc22.txt,"Mo and Wang, 2000 Test C2-2",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,specimen_weighted,7.212439364741844,5.066205590142861,2.146233774598983,2.146233774598983
+moc23.txt,"Mo and Wang, 2000 Test C2-3",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,specimen_weighted,6.5411798975868525,5.066205590142861,1.4749743074439916,1.4749743074439916
+moc31.txt,"Mo and Wang, 2000 Test C3-1",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,specimen_weighted,7.7873984484759635,5.066205590142861,2.7211928583331026,2.7211928583331026
+moc32.txt,"Mo and Wang, 2000 Test C3-2",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,specimen_weighted,6.22491568296796,5.066205590142861,1.1587100928250988,1.1587100928250988
+moc33.txt,"Mo and Wang, 2000 Test C3-3",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,specimen_weighted,6.291536382426202,5.066205590142861,1.2253307922833407,1.2253307922833407
+10013015.txt,"Paultre, Legeron,  July-August 2000 test 10013015",paultre_2000,rectangular,,,Dummy mean,specimen_weighted,6.6068,5.267258445346754,1.3395415546532456,1.3395415546532456
+10013025.txt,"Paultre, Legeron,  July-August 2000 test 10013025",paultre_2000,rectangular,,,Dummy mean,specimen_weighted,5.2756,5.267258445346754,0.008341554653245709,0.008341554653245709
+10013040.txt,"Paultre, Legeron,  July-August 2000 test 10013040",paultre_2000,rectangular,,,Dummy mean,specimen_weighted,2.7538,5.267258445346754,-2.513458445346754,2.513458445346754
+1006025.txt,"Paultre, Legeron,  July-August 2000 test 1006025",paultre_2000,rectangular,,,Dummy mean,specimen_weighted,3.4031,5.267258445346754,-1.8641584453467543,1.8641584453467543
+1006040.txt,"Paultre, Legeron,  July-August 2000 test 1006040",paultre_2000,rectangular,,,Dummy mean,specimen_weighted,3.221,5.267258445346754,-2.046258445346754,2.046258445346754
+1005540.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1005540",paultre_2001,rectangular,,,Dummy mean,specimen_weighted,6.2914,5.170642945857533,1.1207570541424676,1.1207570541424676
+1006052.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1006052",paultre_2001,rectangular,,,Dummy mean,specimen_weighted,4.0013,5.170642945857533,-1.169342945857533,1.169342945857533
+1206040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1206040",paultre_2001,rectangular,,,Dummy mean,specimen_weighted,6.4793,5.170642945857533,1.3086570541424676,1.3086570541424676
+806040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 806040",paultre_2001,rectangular,,,Dummy mean,specimen_weighted,9.5589,5.170642945857533,4.388257054142467,4.388257054142467
+Pujol_10-2-2S.txt,"Pujol 2002, No. 10-2-2.25S",pujol_2002,rectangular,,,Dummy mean,specimen_weighted,0.5161,5.303571515658311,-4.787471515658312,4.787471515658312
+Pujol_10-3-1.5N.txt,"Pujol 2002, No. 10-3-1.5N",pujol_2002,rectangular,,,Dummy mean,specimen_weighted,0.9843,5.303571515658311,-4.319271515658311,4.319271515658311
+sod01C1.txt,"Soderstrom, 2001,C1",soderstrom_2001,spiral,,,Dummy mean,specimen_weighted,9.0167,5.085603693521084,3.931096306478916,3.931096306478916
+sod01C2.txt,"Soderstrom, 2001,C2",soderstrom_2001,spiral,,,Dummy mean,specimen_weighted,11.9756,5.085603693521084,6.889996306478916,6.889996306478916
+sod01C3.txt,"Soderstrom, 2001,C3",soderstrom_2001,spiral,,,Dummy mean,specimen_weighted,12.896,5.085603693521084,7.810396306478917,7.810396306478917
+sod01C4.txt,"Soderstrom, 2001,C4",soderstrom_2001,spiral,,,Dummy mean,specimen_weighted,1.5418,5.085603693521084,-3.5438036935210837,3.5438036935210837
+ws033ae.txt,"Wight and Sozen, 1973, spec. WS033AE",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,0.9098243948742287,5.7049408841917995,-4.795116489317571,4.795116489317571
+ws033aw.txt,"Wight and Sozen, 1973, Spec. WS033AW",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,0.9437489207390779,5.7049408841917995,-4.761191963452721,4.761191963452721
+ws048e.txt,"Wight and Sozen, 1973, Spec. WS048E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,4.315913452263704,5.7049408841917995,-1.3890274319280955,1.3890274319280955
+ws048w.txt,"Wight and Sozen, 1973, Spec. WS048W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,4.301484652518445,5.7049408841917995,-1.4034562316733545,1.4034562316733545
+ws033e.txt,"Wight and Soze, 1973, Spec. WS033E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,3.02754576150702,5.7049408841917995,-2.6773951226847794,2.6773951226847794
+ws033w.txt,"Wight and Sozen, 1973, Spec. WS033W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,2.1537689359372147,5.7049408841917995,-3.5511719482545847,3.5511719482545847
+ws25033e.txt,"Wight and Sozen, 1973, Spec. WS25033E",wight_1973,rectangular,shear,A_official_PEER_code,Dummy mean,specimen_weighted,2.3725858570677087,5.7049408841917995,-3.3323550271240907,3.3323550271240907
+ws25033w.txt,"Wight and Sozen, 1973, Spec. WS25033W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,2.036766851473592,5.7049408841917995,-3.6681740327182073,3.6681740327182073
+ws067e.txt,"Wight and Sozen, 1973, Spec. WS067E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,0.9825090052646163,5.7049408841917995,-4.722431878927183,4.722431878927183
+ws067w.txt,"Wight and Sozen, 1973, Spec. WS067W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,1.2094760733875543,5.7049408841917995,-4.495464810804245,4.495464810804245
+ws147e.txt,"Wight and Soze, 1973, Spec. WS147E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,0.9753180215455945,5.7049408841917995,-4.729622862646205,4.729622862646205
+ws147w.txt,"Wight and Sozen, 1973, Spec. WS147W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,0.994747160877446,5.7049408841917995,-4.710193723314354,4.710193723314354
+ws092e.txt,"Wight and Sozen, 1973, Spec. WS092E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,0.9867403526951048,5.7049408841917995,-4.718200531496695,4.718200531496695
+ws092w.txt,"Wight and Sozen, 1973, Spec. WS092W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,1.0,5.7049408841917995,-4.7049408841917995,4.7049408841917995
+wong90u1.txt,"Wong et al. 1990, Spec. 1",wong_1990,spiral,,,Dummy mean,specimen_weighted,4.7725,5.272525881544037,-0.5000258815440368,0.5000258815440368
+wong90u2.txt,"Wong et al. 1990, Spec. 2",wong_1990,spiral,,,Dummy mean,specimen_weighted,1.6482,5.272525881544037,-3.6243258815440367,3.6243258815440367
+wong90u3.txt,"Wong et al. 1990, Spec. 3",wong_1990,spiral,,,Dummy mean,specimen_weighted,3.7362,5.272525881544037,-1.5363258815440366,1.5363258815440366
+zho1007.txt,"Zhou et al. 1985, Specimen 1007",zhou_1985,rectangular,,,Dummy mean,specimen_weighted,1.9223,5.321853659321814,-3.399553659321814,3.399553659321814
+zho1309.txt,"Zhou et al. 1985, Specimen 1309",zhou_1985,rectangular,,,Dummy mean,specimen_weighted,0.9235,5.321853659321814,-4.398353659321814,4.398353659321814
+zho806.txt,"Zhou et al. 1985, specimen 806",zhou_1985,rectangular,,,Dummy mean,specimen_weighted,1.9837,5.321853659321814,-3.338153659321814,3.338153659321814
+zho10408.txt,"Zhou et al. 1987, Specimen 10408",zhou_1987,rectangular,shear,A_official_PEER_code,Dummy mean,specimen_weighted,2.1472100184237988,5.438901514238581,-3.2916914958147823,3.2916914958147823
+zho11408.txt,"Zhou et al. 1987, Specimen 11408",zhou_1987,rectangular,shear,A_official_PEER_code,Dummy mean,specimen_weighted,2.527947254477465,5.438901514238581,-2.910954259761116,2.910954259761116
+zho12408.txt,"Zhou et al. 1987, Specimen 12408",zhou_1987,rectangular,shear,A_official_PEER_code,Dummy mean,specimen_weighted,4.650302785627776,5.438901514238581,-0.7885987286108049,0.7885987286108049
+zho20408.txt,"Zhou et al. 1987, Specimen 20408",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,3.7060808575398663,5.438901514238581,-1.7328206566987148,1.7328206566987148
+zho21408.txt,"Zhou et al. 1987, Specimen 21408",zhou_1987,rectangular,flexure,A_official_PEER_code,Dummy mean,specimen_weighted,1.9368637256652974,5.438901514238581,-3.5020377885732836,3.5020377885732836
+zho22309.txt,"Zhou et al. 1987, Specimen 22309",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,1.533197655486812,5.438901514238581,-3.905703858751769,3.905703858751769
+zho30207.txt,"Zhou et al. 1987, Specimen 30207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,2.178170194277202,5.438901514238581,-3.260731319961379,3.260731319961379
+zho31207.txt,"Zhou et al. 1987, Specimen 31207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,2.861933573635427,5.438901514238581,-2.576967940603154,2.576967940603154
+zho32207.txt,"Zhou et al. 1987, Specimen 32207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,specimen_weighted,3.2800346892869725,5.438901514238581,-2.1588668249516085,2.1588668249516085
+ang81u3.txt,Ang et al. 1981 Specimen 3,ang_1981,rectangular,,,Dummy mean,campaign_balanced,4.7163,5.077144279745617,-0.36084427974561706,0.36084427974561706
+ang81u4.txt,Ang et al. 1981 Specimen 4,ang_1981,rectangular,,,Dummy mean,campaign_balanced,7.8981,5.077144279745617,2.820955720254383,2.820955720254383
+ang85u10.txt,"Ang et al. 1985, Spec. 10",ang_1985,spiral,,,Dummy mean,campaign_balanced,1.4253,5.2396058182071545,-3.8143058182071545,3.8143058182071545
+ang85u12.txt,"Ang et al. 1985, Spec. 12",ang_1985,spiral,,,Dummy mean,campaign_balanced,2.0377,5.2396058182071545,-3.2019058182071545,3.2019058182071545
+ang85u13.txt,"Ang et al. 1985, Spec. 13",ang_1985,spiral,,,Dummy mean,campaign_balanced,3.7603,5.2396058182071545,-1.4793058182071546,1.4793058182071546
+ang85u16.txt,"Ang et al. 1985, Spec. 16",ang_1985,spiral,,,Dummy mean,campaign_balanced,4.6589,5.2396058182071545,-0.5807058182071545,0.5807058182071545
+ang85u2.txt,"Ang et al. 1985, Spec. 2",ang_1985,spiral,,,Dummy mean,campaign_balanced,5.3532,5.2396058182071545,0.11359418179284564,0.11359418179284564
+ang85u20.txt,"Ang et al. 1985, Spec. 20",ang_1985,spiral,,,Dummy mean,campaign_balanced,2.3935,5.2396058182071545,-2.8461058182071546,2.8461058182071546
+ang85u22.txt,"Ang et al. 1985, Spec. 22",ang_1985,spiral,,,Dummy mean,campaign_balanced,4.6791,5.2396058182071545,-0.5605058182071545,0.5605058182071545
+ang85u24.txt,"Ang et al. 1985, Spec. 24",ang_1985,spiral,,,Dummy mean,campaign_balanced,6.4697,5.2396058182071545,1.230094181792845,1.230094181792845
+ang85u25.txt,"Ang et al. 1985, Spec. 25",ang_1985,spiral,,,Dummy mean,campaign_balanced,4.2234,5.2396058182071545,-1.0162058182071547,1.0162058182071547
+ang85u4.txt,"Ang et al. 1985, Spec. 4",ang_1985,spiral,,,Dummy mean,campaign_balanced,2.2485,5.2396058182071545,-2.9911058182071546,2.9911058182071546
+ang85u6.txt,"Ang et al. 1985, Spec. 6",ang_1985,spiral,,,Dummy mean,campaign_balanced,0.4787,5.2396058182071545,-4.760905818207155,4.760905818207155
+ang85u8.txt,"Ang et al. 1985, Spec. 8",ang_1985,spiral,,,Dummy mean,campaign_balanced,2.5503,5.2396058182071545,-2.6893058182071545,2.6893058182071545
+ang85u9.txt,"Ang et al. 1985, Spec. 9",ang_1985,spiral,,,Dummy mean,campaign_balanced,3.699,5.2396058182071545,-1.5406058182071547,1.5406058182071547
+arak1.txt,"Arakawa et al. 1987, Spec. 1",arakawa_1987,spiral,,,Dummy mean,campaign_balanced,5.2306,4.9826692797456165,0.24793072025438345,0.24793072025438345
+arak10.txt,Arakawa et al. 1987 No.10,arakawa_1987,spiral,,,Dummy mean,campaign_balanced,7.149,4.9826692797456165,2.1663307202543836,2.1663307202543836
+arak11.txt,"Arakawa et al. 1987, Spec. 11",arakawa_1987,spiral,,,Dummy mean,campaign_balanced,2.2033,4.9826692797456165,-2.7793692797456164,2.7793692797456164
+arak12.txt,"Arakawa et al. 1987, Spec. 12",arakawa_1987,spiral,,,Dummy mean,campaign_balanced,8.6562,4.9826692797456165,3.6735307202543837,3.6735307202543837
+arak13.txt,"Arakawa et al. 1987, Spec. 13",arakawa_1987,spiral,,,Dummy mean,campaign_balanced,11.0001,4.9826692797456165,6.017430720254383,6.017430720254383
+arak14.txt,"Arakawa et al. 1987, Spec. 14",arakawa_1987,spiral,,,Dummy mean,campaign_balanced,10.625,4.9826692797456165,5.6423307202543835,5.6423307202543835
+arak2.txt,"Arakawa et al. 1987, Spec. 2",arakawa_1987,spiral,,,Dummy mean,campaign_balanced,5.3967,4.9826692797456165,0.4140307202543836,0.4140307202543836
+arak3.txt,"Arakawa et al. 1987, Spec. 3",arakawa_1987,spiral,,,Dummy mean,campaign_balanced,6.3437,4.9826692797456165,1.3610307202543837,1.3610307202543837
+arak4.txt,"Arakawa et al. 1987, Spec. 4",arakawa_1987,spiral,,,Dummy mean,campaign_balanced,7.6452,4.9826692797456165,2.6625307202543835,2.6625307202543835
+arak6.txt,"Arakawa et al. 1987, Spec. 6",arakawa_1987,spiral,,,Dummy mean,campaign_balanced,10.1765,4.9826692797456165,5.193830720254384,5.193830720254384
+arak8.txt,"Arakawa et al. 1987, Spec. 8",arakawa_1987,spiral,,,Dummy mean,campaign_balanced,11.3334,4.9826692797456165,6.350730720254383,6.350730720254383
+arak9.txt,"Arakawa et al. 1987, Spec. 9",arakawa_1987,spiral,,,Dummy mean,campaign_balanced,10.3333,4.9826692797456165,5.350630720254383,5.350630720254383
+arak20.txt,"Arakawa et al. 1988, Spec. 20",arakawa_1988,spiral,,,Dummy mean,campaign_balanced,5.2029,5.029959094560429,0.17294090543957097,0.17294090543957097
+arak21.txt,"Arakawa et al. 1988, Spec. 21",arakawa_1988,spiral,,,Dummy mean,campaign_balanced,5.6119,5.029959094560429,0.5819409054395717,0.5819409054395717
+arak22.txt,"Arakawa et al. 1988, Spec. 22",arakawa_1988,spiral,,,Dummy mean,campaign_balanced,8.0491,5.029959094560429,3.0191409054395706,3.0191409054395706
+arak23.txt,"Arakawa et al. 1988, Spec. 23",arakawa_1988,spiral,,,Dummy mean,campaign_balanced,7.5684,5.029959094560429,2.538440905439571,2.538440905439571
+arak24.txt,"Arakawa et al. 1988, Spec. 24",arakawa_1988,spiral,,,Dummy mean,campaign_balanced,8.5626,5.029959094560429,3.532640905439571,3.532640905439571
+arak25.txt,"Arakawa et al. 1988, Spec. 25",arakawa_1988,spiral,,,Dummy mean,campaign_balanced,7.0713,5.029959094560429,2.0413409054395713,2.0413409054395713
+arak26.txt,"Arakawa et al. 1988, Spec. 26",arakawa_1988,spiral,,,Dummy mean,campaign_balanced,7.7145,5.029959094560429,2.6845409054395715,2.6845409054395715
+arak27.txt,"Arakawa et al. 1988, Spec. 27",arakawa_1988,spiral,,,Dummy mean,campaign_balanced,6.9074,5.029959094560429,1.8774409054395713,1.8774409054395713
+arak28.txt,"Arakawa et al. 1988, Spec. 28",arakawa_1988,spiral,,,Dummy mean,campaign_balanced,7.7207,5.029959094560429,2.6907409054395712,2.6907409054395712
+at75n10.txt,"Atalay and Penzien, 1975, Spec. 10",atalay_1975,rectangular,,,Dummy mean,campaign_balanced,3.2199,5.249783168634503,-2.0298831686345027,2.0298831686345027
+at75n11.txt,"Atalay and Penzien, 1975, Spec. 11",atalay_1975,rectangular,,,Dummy mean,campaign_balanced,1.8967,5.249783168634503,-3.3530831686345026,3.3530831686345026
+at75n9.txt,"Atalay and Penzien, 1975, Spec. 9",atalay_1975,rectangular,,,Dummy mean,campaign_balanced,4.4825,5.249783168634503,-0.7672831686345027,0.7672831686345027
+j2spbaa1.txt,BRI No. 2 (Japan) spbaa1,bri_na,spiral,,,Dummy mean,campaign_balanced,8.8402,4.8993766871530235,3.940823312846976,3.940823312846976
+j3ws21bs.txt,BRI No. 3 (Japan) ws21bs,bri_na,spiral,,,Dummy mean,campaign_balanced,16.6097,4.8993766871530235,11.710323312846977,11.710323312846977
+j3ws22bs.txt,BRI No. 3 (Japan) ws22bs,bri_na,spiral,,,Dummy mean,campaign_balanced,7.8497,4.8993766871530235,2.950323312846977,2.950323312846977
+j3ws25bs.txt,BRI No. 3 (Japan) ws25bs,bri_na,spiral,,,Dummy mean,campaign_balanced,1.08,4.8993766871530235,-3.8193766871530235,3.8193766871530235
+j3ws26bs.txt,BRI No. 3 (Japan) ws26bs,bri_na,spiral,,,Dummy mean,campaign_balanced,5.9486,4.8993766871530235,1.0492233128469763,1.0492233128469763
+j3ws27bs.txt,BRI No. 3 (Japan) ws27bs,bri_na,spiral,,,Dummy mean,campaign_balanced,16.7139,4.8993766871530235,11.814523312846976,11.814523312846976
+dav75u1.txt,"Davey 1975, Spec. 1",davey_1975,spiral,,,Dummy mean,campaign_balanced,3.3047,5.29354983530117,-1.98884983530117,1.98884983530117
+dav75u2.txt,"Davey 1975, Spec. 2",davey_1975,spiral,,,Dummy mean,campaign_balanced,3.4969,5.29354983530117,-1.79664983530117,1.79664983530117
+dav75u3.txt,"Davey 1975, Spec. 3",davey_1975,spiral,,,Dummy mean,campaign_balanced,0.4341,5.29354983530117,-4.85944983530117,4.85944983530117
+gill79s1.txt,Gill et al. 1979 Specimen 1,gill_1979,rectangular,,,Dummy mean,campaign_balanced,6.6101,5.182422057523394,1.4276779424766062,1.4276779424766062
+gill79s2.txt,Gill et al. 1979 Specimen 2,gill_1979,rectangular,,,Dummy mean,campaign_balanced,4.9364,5.182422057523394,-0.246022057523394,0.246022057523394
+gill79s3.txt,Gill et al. 1979 Specimen 3,gill_1979,rectangular,,,Dummy mean,campaign_balanced,3.0561,5.182422057523394,-2.126322057523394,2.126322057523394
+gill79s4.txt,Gill et al. 1979 Specimen 4,gill_1979,rectangular,,,Dummy mean,campaign_balanced,3.0462,5.182422057523394,-2.136222057523394,2.136222057523394
+graf01C5.txt,"Graff, 2001, C5",graff_2001,spiral,,,Dummy mean,campaign_balanced,14.4632,4.731101224190061,9.73209877580994,9.73209877580994
+graf01C6.txt,"graff,2001,C6",graff_2001,spiral,,,Dummy mean,campaign_balanced,11.6463,4.731101224190061,6.915198775809939,6.915198775809939
+graf01C7.txt,"graff,2001,c7",graff_2001,spiral,,,Dummy mean,campaign_balanced,12.5242,4.731101224190061,7.7930987758099395,7.7930987758099395
+graf01C8.txt,"graff,2001,c8",graff_2001,spiral,,,Dummy mean,campaign_balanced,11.5102,4.731101224190061,6.779098775809938,6.779098775809938
+mcdanielS1-2.txt,"McDaniel 1997, S1-2",mcdaniel_1997,spiral,,,Dummy mean,campaign_balanced,2.9972,5.220619279745615,-2.2234192797456154,2.2234192797456154
+mcdanielS1.txt,"McDaniel 1997, S1",mcdaniel_1997,spiral,,,Dummy mean,campaign_balanced,4.4521,5.220619279745615,-0.7685192797456155,0.7685192797456155
+moc11.txt,"Mo and Wang, 2000 Test C1-1",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,campaign_balanced,7.392871384313365,5.0396632611518895,2.353208123161475,2.353208123161475
+moc12.txt,"Mo and Wang, 2000 Test C1-2",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,campaign_balanced,6.624497022372445,5.0396632611518895,1.5848337612205556,1.5848337612205556
+moc13.txt,"Mo and Wang, 2000 Test C1-3",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,campaign_balanced,6.228707301644677,5.0396632611518895,1.1890440404927878,1.1890440404927878
+moc21.txt,"Mo and Wang, 2000 Test C2-1",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,campaign_balanced,8.533179527654665,5.0396632611518895,3.493516266502776,3.493516266502776
+moc22.txt,"Mo and Wang, 2000 Test C2-2",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,campaign_balanced,7.212439364741844,5.0396632611518895,2.172776103589954,2.172776103589954
+moc23.txt,"Mo and Wang, 2000 Test C2-3",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,campaign_balanced,6.5411798975868525,5.0396632611518895,1.501516636434963,1.501516636434963
+moc31.txt,"Mo and Wang, 2000 Test C3-1",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,campaign_balanced,7.7873984484759635,5.0396632611518895,2.747735187324074,2.747735187324074
+moc32.txt,"Mo and Wang, 2000 Test C3-2",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,campaign_balanced,6.22491568296796,5.0396632611518895,1.1852524218160703,1.1852524218160703
+moc33.txt,"Mo and Wang, 2000 Test C3-3",mo_2000,rectangular,flexure,A_official_PEER_code,Dummy mean,campaign_balanced,6.291536382426202,5.0396632611518895,1.2518731212743122,1.2518731212743122
+10013015.txt,"Paultre, Legeron,  July-August 2000 test 10013015",paultre_2000,rectangular,,,Dummy mean,campaign_balanced,6.6068,5.191318724190062,1.4154812758099382,1.4154812758099382
+10013025.txt,"Paultre, Legeron,  July-August 2000 test 10013025",paultre_2000,rectangular,,,Dummy mean,campaign_balanced,5.2756,5.191318724190062,0.08428127580993827,0.08428127580993827
+10013040.txt,"Paultre, Legeron,  July-August 2000 test 10013040",paultre_2000,rectangular,,,Dummy mean,campaign_balanced,2.7538,5.191318724190062,-2.4375187241900615,2.4375187241900615
+1006025.txt,"Paultre, Legeron,  July-August 2000 test 1006025",paultre_2000,rectangular,,,Dummy mean,campaign_balanced,3.4031,5.191318724190062,-1.7882187241900618,1.7882187241900618
+1006040.txt,"Paultre, Legeron,  July-August 2000 test 1006040",paultre_2000,rectangular,,,Dummy mean,campaign_balanced,3.221,5.191318724190062,-1.9703187241900615,1.9703187241900615
+1005540.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1005540",paultre_2001,rectangular,,,Dummy mean,campaign_balanced,6.2914,5.061837335301172,1.229562664698828,1.229562664698828
+1006052.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1006052",paultre_2001,rectangular,,,Dummy mean,campaign_balanced,4.0013,5.061837335301172,-1.0605373353011727,1.0605373353011727
+1206040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1206040",paultre_2001,rectangular,,,Dummy mean,campaign_balanced,6.4793,5.061837335301172,1.417462664698828,1.417462664698828
+806040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 806040",paultre_2001,rectangular,,,Dummy mean,campaign_balanced,9.5589,5.061837335301172,4.497062664698827,4.497062664698827
+Pujol_10-2-2S.txt,"Pujol 2002, No. 10-2-2.25S",pujol_2002,rectangular,,,Dummy mean,campaign_balanced,0.5161,5.385866501967839,-4.869766501967839,4.869766501967839
+Pujol_10-3-1.5N.txt,"Pujol 2002, No. 10-3-1.5N",pujol_2002,rectangular,,,Dummy mean,campaign_balanced,0.9843,5.385866501967839,-4.401566501967839,4.401566501967839
+sod01C1.txt,"Soderstrom, 2001,C1",soderstrom_2001,spiral,,,Dummy mean,campaign_balanced,9.0167,4.935459557523394,4.081240442476606,4.081240442476606
+sod01C2.txt,"Soderstrom, 2001,C2",soderstrom_2001,spiral,,,Dummy mean,campaign_balanced,11.9756,4.935459557523394,7.040140442476606,7.040140442476606
+sod01C3.txt,"Soderstrom, 2001,C3",soderstrom_2001,spiral,,,Dummy mean,campaign_balanced,12.896,4.935459557523394,7.960540442476606,7.960540442476606
+sod01C4.txt,"Soderstrom, 2001,C4",soderstrom_2001,spiral,,,Dummy mean,campaign_balanced,1.5418,4.935459557523394,-3.393659557523394,3.393659557523394
+ws033ae.txt,"Wight and Sozen, 1973, spec. WS033AE",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,0.9098243948742287,5.323534639110094,-4.413710244235865,4.413710244235865
+ws033aw.txt,"Wight and Sozen, 1973, Spec. WS033AW",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,0.9437489207390779,5.323534639110094,-4.379785718371016,4.379785718371016
+ws048e.txt,"Wight and Sozen, 1973, Spec. WS048E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,4.315913452263704,5.323534639110094,-1.0076211868463902,1.0076211868463902
+ws048w.txt,"Wight and Sozen, 1973, Spec. WS048W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,4.301484652518445,5.323534639110094,-1.0220499865916493,1.0220499865916493
+ws033e.txt,"Wight and Soze, 1973, Spec. WS033E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,3.02754576150702,5.323534639110094,-2.295988877603074,2.295988877603074
+ws033w.txt,"Wight and Sozen, 1973, Spec. WS033W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,2.1537689359372147,5.323534639110094,-3.1697657031728794,3.1697657031728794
+ws25033e.txt,"Wight and Sozen, 1973, Spec. WS25033E",wight_1973,rectangular,shear,A_official_PEER_code,Dummy mean,campaign_balanced,2.3725858570677087,5.323534639110094,-2.9509487820423854,2.9509487820423854
+ws25033w.txt,"Wight and Sozen, 1973, Spec. WS25033W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,2.036766851473592,5.323534639110094,-3.286767787636502,3.286767787636502
+ws067e.txt,"Wight and Sozen, 1973, Spec. WS067E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,0.9825090052646163,5.323534639110094,-4.341025633845478,4.341025633845478
+ws067w.txt,"Wight and Sozen, 1973, Spec. WS067W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,1.2094760733875543,5.323534639110094,-4.11405856572254,4.11405856572254
+ws147e.txt,"Wight and Soze, 1973, Spec. WS147E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,0.9753180215455945,5.323534639110094,-4.3482166175645,4.3482166175645
+ws147w.txt,"Wight and Sozen, 1973, Spec. WS147W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,0.994747160877446,5.323534639110094,-4.328787478232648,4.328787478232648
+ws092e.txt,"Wight and Sozen, 1973, Spec. WS092E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,0.9867403526951048,5.323534639110094,-4.336794286414989,4.336794286414989
+ws092w.txt,"Wight and Sozen, 1973, Spec. WS092W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,1.0,5.323534639110094,-4.323534639110094,4.323534639110094
+wong90u1.txt,"Wong et al. 1990, Spec. 1",wong_1990,spiral,,,Dummy mean,campaign_balanced,4.7725,5.239453539004874,-0.4669535390048738,0.4669535390048738
+wong90u2.txt,"Wong et al. 1990, Spec. 2",wong_1990,spiral,,,Dummy mean,campaign_balanced,1.6482,5.239453539004874,-3.5912535390048737,3.5912535390048737
+wong90u3.txt,"Wong et al. 1990, Spec. 3",wong_1990,spiral,,,Dummy mean,campaign_balanced,3.7362,5.239453539004874,-1.5032535390048736,1.5032535390048736
+zho1007.txt,"Zhou et al. 1985, Specimen 1007",zhou_1985,rectangular,,,Dummy mean,campaign_balanced,1.9223,5.338109094560429,-3.415809094560429,3.415809094560429
+zho1309.txt,"Zhou et al. 1985, Specimen 1309",zhou_1985,rectangular,,,Dummy mean,campaign_balanced,0.9235,5.338109094560429,-4.414609094560429,4.414609094560429
+zho806.txt,"Zhou et al. 1985, specimen 806",zhou_1985,rectangular,,,Dummy mean,campaign_balanced,1.9837,5.338109094560429,-3.3544090945604292,3.3544090945604292
+zho10408.txt,"Zhou et al. 1987, Specimen 10408",zhou_1987,rectangular,shear,A_official_PEER_code,Dummy mean,campaign_balanced,2.1472100184237988,5.274323657804747,-3.1271136393809487,3.1271136393809487
+zho11408.txt,"Zhou et al. 1987, Specimen 11408",zhou_1987,rectangular,shear,A_official_PEER_code,Dummy mean,campaign_balanced,2.527947254477465,5.274323657804747,-2.7463764033272824,2.7463764033272824
+zho12408.txt,"Zhou et al. 1987, Specimen 12408",zhou_1987,rectangular,shear,A_official_PEER_code,Dummy mean,campaign_balanced,4.650302785627776,5.274323657804747,-0.6240208721769713,0.6240208721769713
+zho20408.txt,"Zhou et al. 1987, Specimen 20408",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,3.7060808575398663,5.274323657804747,-1.5682428002648812,1.5682428002648812
+zho21408.txt,"Zhou et al. 1987, Specimen 21408",zhou_1987,rectangular,flexure,A_official_PEER_code,Dummy mean,campaign_balanced,1.9368637256652974,5.274323657804747,-3.33745993213945,3.33745993213945
+zho22309.txt,"Zhou et al. 1987, Specimen 22309",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,1.533197655486812,5.274323657804747,-3.7411260023179356,3.7411260023179356
+zho30207.txt,"Zhou et al. 1987, Specimen 30207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,2.178170194277202,5.274323657804747,-3.0961534635275454,3.0961534635275454
+zho31207.txt,"Zhou et al. 1987, Specimen 31207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,2.861933573635427,5.274323657804747,-2.41239008416932,2.41239008416932
+zho32207.txt,"Zhou et al. 1987, Specimen 32207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Dummy mean,campaign_balanced,3.2800346892869725,5.274323657804747,-1.994288968517775,1.994288968517775
+ang81u3.txt,Ang et al. 1981 Specimen 3,ang_1981,rectangular,,,Lasso alpha1,specimen_weighted,4.7163,4.513417442001392,0.202882557998608,0.202882557998608
+ang81u4.txt,Ang et al. 1981 Specimen 4,ang_1981,rectangular,,,Lasso alpha1,specimen_weighted,7.8981,4.504882778013567,3.3932172219864336,3.3932172219864336
+ang85u10.txt,"Ang et al. 1985, Spec. 10",ang_1985,spiral,,,Lasso alpha1,specimen_weighted,1.4253,6.358381625852606,-4.933081625852606,4.933081625852606
+ang85u12.txt,"Ang et al. 1985, Spec. 12",ang_1985,spiral,,,Lasso alpha1,specimen_weighted,2.0377,6.358381625852606,-4.320681625852606,4.320681625852606
+ang85u13.txt,"Ang et al. 1985, Spec. 13",ang_1985,spiral,,,Lasso alpha1,specimen_weighted,3.7603,6.358381625852606,-2.598081625852606,2.598081625852606
+ang85u16.txt,"Ang et al. 1985, Spec. 16",ang_1985,spiral,,,Lasso alpha1,specimen_weighted,4.6589,5.584611497594516,-0.9257114975945155,0.9257114975945155
+ang85u2.txt,"Ang et al. 1985, Spec. 2",ang_1985,spiral,,,Lasso alpha1,specimen_weighted,5.3532,5.584611497594516,-0.2314114975945154,0.2314114975945154
+ang85u20.txt,"Ang et al. 1985, Spec. 20",ang_1985,spiral,,,Lasso alpha1,specimen_weighted,2.3935,5.387375974705199,-2.993875974705199,2.993875974705199
+ang85u22.txt,"Ang et al. 1985, Spec. 22",ang_1985,spiral,,,Lasso alpha1,specimen_weighted,4.6791,5.4025479380043775,-0.7234479380043775,0.7234479380043775
+ang85u24.txt,"Ang et al. 1985, Spec. 24",ang_1985,spiral,,,Lasso alpha1,specimen_weighted,6.4697,5.97908254337315,0.4906174566268495,0.4906174566268495
+ang85u25.txt,"Ang et al. 1985, Spec. 25",ang_1985,spiral,,,Lasso alpha1,specimen_weighted,4.2234,4.810841369336426,-0.5874413693364264,0.5874413693364264
+ang85u4.txt,"Ang et al. 1985, Spec. 4",ang_1985,spiral,,,Lasso alpha1,specimen_weighted,2.2485,5.584611497594516,-3.3361114975945156,3.3361114975945156
+ang85u6.txt,"Ang et al. 1985, Spec. 6",ang_1985,spiral,,,Lasso alpha1,specimen_weighted,0.4787,5.584611497594516,-5.105911497594516,5.105911497594516
+ang85u8.txt,"Ang et al. 1985, Spec. 8",ang_1985,spiral,,,Lasso alpha1,specimen_weighted,2.5503,6.358381625852606,-3.808081625852606,3.808081625852606
+ang85u9.txt,"Ang et al. 1985, Spec. 9",ang_1985,spiral,,,Lasso alpha1,specimen_weighted,3.699,6.358381625852606,-2.659381625852606,2.659381625852606
+arak1.txt,"Arakawa et al. 1987, Spec. 1",arakawa_1987,spiral,,,Lasso alpha1,specimen_weighted,5.2306,4.8707571204713656,0.35984287952863436,0.35984287952863436
+arak10.txt,Arakawa et al. 1987 No.10,arakawa_1987,spiral,,,Lasso alpha1,specimen_weighted,7.149,5.473198828863164,1.6758011711368361,1.6758011711368361
+arak11.txt,"Arakawa et al. 1987, Spec. 11",arakawa_1987,spiral,,,Lasso alpha1,specimen_weighted,2.2033,4.268315412079568,-2.065015412079568,2.065015412079568
+arak12.txt,"Arakawa et al. 1987, Spec. 12",arakawa_1987,spiral,,,Lasso alpha1,specimen_weighted,8.6562,4.8707571204713656,3.7854428795286346,3.7854428795286346
+arak13.txt,"Arakawa et al. 1987, Spec. 13",arakawa_1987,spiral,,,Lasso alpha1,specimen_weighted,11.0001,5.473198828863164,5.526901171136836,5.526901171136836
+arak14.txt,"Arakawa et al. 1987, Spec. 14",arakawa_1987,spiral,,,Lasso alpha1,specimen_weighted,10.625,5.985915176430651,4.639084823569349,4.639084823569349
+arak2.txt,"Arakawa et al. 1987, Spec. 2",arakawa_1987,spiral,,,Lasso alpha1,specimen_weighted,5.3967,5.473198828863164,-0.07649882886316384,0.07649882886316384
+arak3.txt,"Arakawa et al. 1987, Spec. 3",arakawa_1987,spiral,,,Lasso alpha1,specimen_weighted,6.3437,4.268315412079568,2.075384587920432,2.075384587920432
+arak4.txt,"Arakawa et al. 1987, Spec. 4",arakawa_1987,spiral,,,Lasso alpha1,specimen_weighted,7.6452,4.8707571204713656,2.7744428795286344,2.7744428795286344
+arak6.txt,"Arakawa et al. 1987, Spec. 6",arakawa_1987,spiral,,,Lasso alpha1,specimen_weighted,10.1765,5.473198828863164,4.703301171136837,4.703301171136837
+arak8.txt,"Arakawa et al. 1987, Spec. 8",arakawa_1987,spiral,,,Lasso alpha1,specimen_weighted,11.3334,5.985915176430651,5.347484823569348,5.347484823569348
+arak9.txt,"Arakawa et al. 1987, Spec. 9",arakawa_1987,spiral,,,Lasso alpha1,specimen_weighted,10.3333,5.473198828863164,4.860101171136836,4.860101171136836
+arak20.txt,"Arakawa et al. 1988, Spec. 20",arakawa_1988,spiral,,,Lasso alpha1,specimen_weighted,5.2029,6.270040118723343,-1.0671401187233434,1.0671401187233434
+arak21.txt,"Arakawa et al. 1988, Spec. 21",arakawa_1988,spiral,,,Lasso alpha1,specimen_weighted,5.6119,5.253613965555391,0.3582860344446095,0.3582860344446095
+arak22.txt,"Arakawa et al. 1988, Spec. 22",arakawa_1988,spiral,,,Lasso alpha1,specimen_weighted,8.0491,5.253613965555391,2.7954860344446084,2.7954860344446084
+arak23.txt,"Arakawa et al. 1988, Spec. 23",arakawa_1988,spiral,,,Lasso alpha1,specimen_weighted,7.5684,5.253613965555391,2.3147860344446087,2.3147860344446087
+arak24.txt,"Arakawa et al. 1988, Spec. 24",arakawa_1988,spiral,,,Lasso alpha1,specimen_weighted,8.5626,5.253613965555391,3.308986034444609,3.308986034444609
+arak25.txt,"Arakawa et al. 1988, Spec. 25",arakawa_1988,spiral,,,Lasso alpha1,specimen_weighted,7.0713,5.253613965555391,1.817686034444609,1.817686034444609
+arak26.txt,"Arakawa et al. 1988, Spec. 26",arakawa_1988,spiral,,,Lasso alpha1,specimen_weighted,7.7145,5.253613965555391,2.4608860344446093,2.4608860344446093
+arak27.txt,"Arakawa et al. 1988, Spec. 27",arakawa_1988,spiral,,,Lasso alpha1,specimen_weighted,6.9074,5.253613965555391,1.6537860344446091,1.6537860344446091
+arak28.txt,"Arakawa et al. 1988, Spec. 28",arakawa_1988,spiral,,,Lasso alpha1,specimen_weighted,7.7207,5.253613965555391,2.467086034444609,2.467086034444609
+at75n10.txt,"Atalay and Penzien, 1975, Spec. 10",atalay_1975,rectangular,,,Lasso alpha1,specimen_weighted,3.2199,4.611478841411332,-1.3915788414113317,1.3915788414113317
+at75n11.txt,"Atalay and Penzien, 1975, Spec. 11",atalay_1975,rectangular,,,Lasso alpha1,specimen_weighted,1.8967,4.6196222475773165,-2.7229222475773165,2.7229222475773165
+at75n9.txt,"Atalay and Penzien, 1975, Spec. 9",atalay_1975,rectangular,,,Lasso alpha1,specimen_weighted,4.4825,4.6196222475773165,-0.1371222475773166,0.1371222475773166
+j2spbaa1.txt,BRI No. 2 (Japan) spbaa1,bri_na,spiral,,,Lasso alpha1,specimen_weighted,8.8402,8.39202188154054,0.44817811845945954,0.44817811845945954
+j3ws21bs.txt,BRI No. 3 (Japan) ws21bs,bri_na,spiral,,,Lasso alpha1,specimen_weighted,16.6097,10.378568714271958,6.231131285728042,6.231131285728042
+j3ws22bs.txt,BRI No. 3 (Japan) ws22bs,bri_na,spiral,,,Lasso alpha1,specimen_weighted,7.8497,5.849797613080051,1.999902386919949,1.999902386919949
+j3ws25bs.txt,BRI No. 3 (Japan) ws25bs,bri_na,spiral,,,Lasso alpha1,specimen_weighted,1.08,8.780996086550887,-7.700996086550887,7.700996086550887
+j3ws26bs.txt,BRI No. 3 (Japan) ws26bs,bri_na,spiral,,,Lasso alpha1,specimen_weighted,5.9486,5.488607279856157,0.45999272014384296,0.45999272014384296
+j3ws27bs.txt,BRI No. 3 (Japan) ws27bs,bri_na,spiral,,,Lasso alpha1,specimen_weighted,16.7139,9.183862227454462,7.530037772545537,7.530037772545537
+dav75u1.txt,"Davey 1975, Spec. 1",davey_1975,spiral,,,Lasso alpha1,specimen_weighted,3.3047,5.239517263277668,-1.9348172632776683,1.9348172632776683
+dav75u2.txt,"Davey 1975, Spec. 2",davey_1975,spiral,,,Lasso alpha1,specimen_weighted,3.4969,5.239517263277668,-1.7426172632776682,1.7426172632776682
+dav75u3.txt,"Davey 1975, Spec. 3",davey_1975,spiral,,,Lasso alpha1,specimen_weighted,0.4341,5.239517263277668,-4.805417263277668,4.805417263277668
+gill79s1.txt,Gill et al. 1979 Specimen 1,gill_1979,rectangular,,,Lasso alpha1,specimen_weighted,6.6101,4.558886257317738,2.051213742682262,2.051213742682262
+gill79s2.txt,Gill et al. 1979 Specimen 2,gill_1979,rectangular,,,Lasso alpha1,specimen_weighted,4.9364,4.5700689678885285,0.36633103211147144,0.36633103211147144
+gill79s3.txt,Gill et al. 1979 Specimen 3,gill_1979,rectangular,,,Lasso alpha1,specimen_weighted,3.0561,4.565875451424482,-1.509775451424482,1.509775451424482
+gill79s4.txt,Gill et al. 1979 Specimen 4,gill_1979,rectangular,,,Lasso alpha1,specimen_weighted,3.0462,4.586843033744714,-1.540643033744714,1.540643033744714
+graf01C5.txt,"Graff, 2001, C5",graff_2001,spiral,,,Lasso alpha1,specimen_weighted,14.4632,6.440245922987783,8.022954077012217,8.022954077012217
+graf01C6.txt,"graff,2001,C6",graff_2001,spiral,,,Lasso alpha1,specimen_weighted,11.6463,6.440245922987783,5.206054077012217,5.206054077012217
+graf01C7.txt,"graff,2001,c7",graff_2001,spiral,,,Lasso alpha1,specimen_weighted,12.5242,6.440245922987783,6.083954077012217,6.083954077012217
+graf01C8.txt,"graff,2001,c8",graff_2001,spiral,,,Lasso alpha1,specimen_weighted,11.5102,6.440245922987783,5.069954077012216,5.069954077012216
+mcdanielS1-2.txt,"McDaniel 1997, S1-2",mcdaniel_1997,spiral,,,Lasso alpha1,specimen_weighted,2.9972,4.742624311218387,-1.7454243112183874,1.7454243112183874
+mcdanielS1.txt,"McDaniel 1997, S1",mcdaniel_1997,spiral,,,Lasso alpha1,specimen_weighted,4.4521,4.742624311218387,-0.2905243112183875,0.2905243112183875
+moc11.txt,"Mo and Wang, 2000 Test C1-1",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,specimen_weighted,7.392871384313365,4.087046467478502,3.3058249168348626,3.3058249168348626
+moc12.txt,"Mo and Wang, 2000 Test C1-2",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,specimen_weighted,6.624497022372445,4.087046467478502,2.537450554893943,2.537450554893943
+moc13.txt,"Mo and Wang, 2000 Test C1-3",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,specimen_weighted,6.228707301644677,4.087046467478502,2.141660834166175,2.141660834166175
+moc21.txt,"Mo and Wang, 2000 Test C2-1",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,specimen_weighted,8.533179527654665,4.087046467478502,4.446133060176163,4.446133060176163
+moc22.txt,"Mo and Wang, 2000 Test C2-2",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,specimen_weighted,7.212439364741844,4.087046467478502,3.1253928972633416,3.1253928972633416
+moc23.txt,"Mo and Wang, 2000 Test C2-3",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,specimen_weighted,6.5411798975868525,4.087046467478502,2.4541334301083504,2.4541334301083504
+moc31.txt,"Mo and Wang, 2000 Test C3-1",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,specimen_weighted,7.7873984484759635,4.087046467478502,3.7003519809974614,3.7003519809974614
+moc32.txt,"Mo and Wang, 2000 Test C3-2",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,specimen_weighted,6.22491568296796,4.087046467478502,2.1378692154894576,2.1378692154894576
+moc33.txt,"Mo and Wang, 2000 Test C3-3",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,specimen_weighted,6.291536382426202,4.087046467478502,2.2044899149476995,2.2044899149476995
+10013015.txt,"Paultre, Legeron,  July-August 2000 test 10013015",paultre_2000,rectangular,,,Lasso alpha1,specimen_weighted,6.6068,4.549605646137182,2.057194353862818,2.057194353862818
+10013025.txt,"Paultre, Legeron,  July-August 2000 test 10013025",paultre_2000,rectangular,,,Lasso alpha1,specimen_weighted,5.2756,4.549605646137182,0.7259943538628182,0.7259943538628182
+10013040.txt,"Paultre, Legeron,  July-August 2000 test 10013040",paultre_2000,rectangular,,,Lasso alpha1,specimen_weighted,2.7538,4.549605646137182,-1.7958056461371816,1.7958056461371816
+1006025.txt,"Paultre, Legeron,  July-August 2000 test 1006025",paultre_2000,rectangular,,,Lasso alpha1,specimen_weighted,3.4031,4.549605646137182,-1.1465056461371819,1.1465056461371819
+1006040.txt,"Paultre, Legeron,  July-August 2000 test 1006040",paultre_2000,rectangular,,,Lasso alpha1,specimen_weighted,3.221,4.549605646137182,-1.3286056461371816,1.3286056461371816
+1005540.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1005540",paultre_2001,rectangular,,,Lasso alpha1,specimen_weighted,6.2914,4.3824266922181225,1.9089733077818778,1.9089733077818778
+1006052.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1006052",paultre_2001,rectangular,,,Lasso alpha1,specimen_weighted,4.0013,4.3824266922181225,-0.3811266922181229,0.3811266922181229
+1206040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1206040",paultre_2001,rectangular,,,Lasso alpha1,specimen_weighted,6.4793,4.3824266922181225,2.0968733077818777,2.0968733077818777
+806040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 806040",paultre_2001,rectangular,,,Lasso alpha1,specimen_weighted,9.5589,4.3824266922181225,5.176473307781877,5.176473307781877
+Pujol_10-2-2S.txt,"Pujol 2002, No. 10-2-2.25S",pujol_2002,rectangular,,,Lasso alpha1,specimen_weighted,0.5161,4.468630875854846,-3.952530875854846,3.952530875854846
+Pujol_10-3-1.5N.txt,"Pujol 2002, No. 10-3-1.5N",pujol_2002,rectangular,,,Lasso alpha1,specimen_weighted,0.9843,4.468630875854846,-3.4843308758548455,3.4843308758548455
+sod01C1.txt,"Soderstrom, 2001,C1",soderstrom_2001,spiral,,,Lasso alpha1,specimen_weighted,9.0167,6.846134983914389,2.170565016085611,2.170565016085611
+sod01C2.txt,"Soderstrom, 2001,C2",soderstrom_2001,spiral,,,Lasso alpha1,specimen_weighted,11.9756,6.846134983914389,5.129465016085611,5.129465016085611
+sod01C3.txt,"Soderstrom, 2001,C3",soderstrom_2001,spiral,,,Lasso alpha1,specimen_weighted,12.896,7.058720331681764,5.837279668318237,5.837279668318237
+sod01C4.txt,"Soderstrom, 2001,C4",soderstrom_2001,spiral,,,Lasso alpha1,specimen_weighted,1.5418,7.058720331681764,-5.516920331681764,5.516920331681764
+ws033ae.txt,"Wight and Sozen, 1973, spec. WS033AE",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,0.9098243948742287,4.9606264983487,-4.050802103474471,4.050802103474471
+ws033aw.txt,"Wight and Sozen, 1973, Spec. WS033AW",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,0.9437489207390779,4.9606264983487,-4.0168775776096215,4.0168775776096215
+ws048e.txt,"Wight and Sozen, 1973, Spec. WS048E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,4.315913452263704,4.963063084877227,-0.6471496326135231,0.6471496326135231
+ws048w.txt,"Wight and Sozen, 1973, Spec. WS048W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,4.301484652518445,4.963063084877227,-0.6615784323587821,0.6615784323587821
+ws033e.txt,"Wight and Soze, 1973, Spec. WS033E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,3.02754576150702,4.9606264983487,-1.9330807368416796,1.9330807368416796
+ws033w.txt,"Wight and Sozen, 1973, Spec. WS033W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,2.1537689359372147,4.9606264983487,-2.806857562411485,2.806857562411485
+ws25033e.txt,"Wight and Sozen, 1973, Spec. WS25033E",wight_1973,rectangular,shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,2.3725858570677087,4.9606264983487,-2.588040641280991,2.588040641280991
+ws25033w.txt,"Wight and Sozen, 1973, Spec. WS25033W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,2.036766851473592,4.9606264983487,-2.9238596468751075,2.9238596468751075
+ws067e.txt,"Wight and Sozen, 1973, Spec. WS067E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,0.9825090052646163,4.9654996714057535,-3.9829906661411374,3.9829906661411374
+ws067w.txt,"Wight and Sozen, 1973, Spec. WS067W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,1.2094760733875543,4.9654996714057535,-3.7560235980181993,3.7560235980181993
+ws147e.txt,"Wight and Soze, 1973, Spec. WS147E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,0.9753180215455945,4.975246017519861,-3.999927995974267,3.999927995974267
+ws147w.txt,"Wight and Sozen, 1973, Spec. WS147W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,0.994747160877446,4.975246017519861,-3.9804988566424155,3.9804988566424155
+ws092e.txt,"Wight and Sozen, 1973, Spec. WS092E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,0.9867403526951048,4.96793625793428,-3.981195905239175,3.981195905239175
+ws092w.txt,"Wight and Sozen, 1973, Spec. WS092W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,1.0,4.96793625793428,-3.96793625793428,3.96793625793428
+wong90u1.txt,"Wong et al. 1990, Spec. 1",wong_1990,spiral,,,Lasso alpha1,specimen_weighted,4.7725,6.6456582992861115,-1.8731582992861115,1.8731582992861115
+wong90u2.txt,"Wong et al. 1990, Spec. 2",wong_1990,spiral,,,Lasso alpha1,specimen_weighted,1.6482,5.265910888824729,-3.617710888824729,3.617710888824729
+wong90u3.txt,"Wong et al. 1990, Spec. 3",wong_1990,spiral,,,Lasso alpha1,specimen_weighted,3.7362,6.6456582992861115,-2.9094582992861113,2.9094582992861113
+zho1007.txt,"Zhou et al. 1985, Specimen 1007",zhou_1985,rectangular,,,Lasso alpha1,specimen_weighted,1.9223,4.687779677250733,-2.765479677250733,2.765479677250733
+zho1309.txt,"Zhou et al. 1985, Specimen 1309",zhou_1985,rectangular,,,Lasso alpha1,specimen_weighted,0.9235,4.687779677250733,-3.764279677250733,3.764279677250733
+zho806.txt,"Zhou et al. 1985, specimen 806",zhou_1985,rectangular,,,Lasso alpha1,specimen_weighted,1.9837,4.687779677250733,-2.704079677250733,2.704079677250733
+zho10408.txt,"Zhou et al. 1987, Specimen 10408",zhou_1987,rectangular,shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,2.1472100184237988,4.831702837462979,-2.68449281903918,2.68449281903918
+zho11408.txt,"Zhou et al. 1987, Specimen 11408",zhou_1987,rectangular,shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,2.527947254477465,4.831702837462979,-2.303755582985514,2.303755582985514
+zho12408.txt,"Zhou et al. 1987, Specimen 12408",zhou_1987,rectangular,shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,4.650302785627776,4.845613766611075,-0.19531098098329913,0.19531098098329913
+zho20408.txt,"Zhou et al. 1987, Specimen 20408",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,3.7060808575398663,4.831702837462979,-1.1256219799231126,1.1256219799231126
+zho21408.txt,"Zhou et al. 1987, Specimen 21408",zhou_1987,rectangular,flexure,A_official_PEER_code,Lasso alpha1,specimen_weighted,1.9368637256652974,4.831702837462979,-2.8948391117976815,2.8948391117976815
+zho22309.txt,"Zhou et al. 1987, Specimen 22309",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,1.533197655486812,4.845613766611075,-3.3124161111242634,3.3124161111242634
+zho30207.txt,"Zhou et al. 1987, Specimen 30207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,2.178170194277202,4.831702837462979,-2.653532643185777,2.653532643185777
+zho31207.txt,"Zhou et al. 1987, Specimen 31207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,2.861933573635427,4.831702837462979,-1.9697692638275517,1.9697692638275517
+zho32207.txt,"Zhou et al. 1987, Specimen 32207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,specimen_weighted,3.2800346892869725,4.845613766611075,-1.5655790773241027,1.5655790773241027
+ang81u3.txt,Ang et al. 1981 Specimen 3,ang_1981,rectangular,,,Lasso alpha1,campaign_balanced,4.7163,4.163095657780545,0.5532043422194555,0.5532043422194555
+ang81u4.txt,Ang et al. 1981 Specimen 4,ang_1981,rectangular,,,Lasso alpha1,campaign_balanced,7.8981,4.1529012031793595,3.745198796820641,3.745198796820641
+ang85u10.txt,"Ang et al. 1985, Spec. 10",ang_1985,spiral,,,Lasso alpha1,campaign_balanced,1.4253,6.026074396410263,-4.600774396410263,4.600774396410263
+ang85u12.txt,"Ang et al. 1985, Spec. 12",ang_1985,spiral,,,Lasso alpha1,campaign_balanced,2.0377,6.026074396410263,-3.988374396410263,3.988374396410263
+ang85u13.txt,"Ang et al. 1985, Spec. 13",ang_1985,spiral,,,Lasso alpha1,campaign_balanced,3.7603,6.026074396410263,-2.2657743964102632,2.2657743964102632
+ang85u16.txt,"Ang et al. 1985, Spec. 16",ang_1985,spiral,,,Lasso alpha1,campaign_balanced,4.6589,5.207065457609588,-0.5481654576095876,0.5481654576095876
+ang85u2.txt,"Ang et al. 1985, Spec. 2",ang_1985,spiral,,,Lasso alpha1,campaign_balanced,5.3532,5.207065457609588,0.14613454239041257,0.14613454239041257
+ang85u20.txt,"Ang et al. 1985, Spec. 20",ang_1985,spiral,,,Lasso alpha1,campaign_balanced,2.3935,4.998298473209416,-2.604798473209416,2.604798473209416
+ang85u22.txt,"Ang et al. 1985, Spec. 22",ang_1985,spiral,,,Lasso alpha1,campaign_balanced,4.6791,5.014357472009429,-0.33525747200942924,0.33525747200942924
+ang85u24.txt,"Ang et al. 1985, Spec. 24",ang_1985,spiral,,,Lasso alpha1,campaign_balanced,6.4697,5.624599426409932,0.8451005735900674,0.8451005735900674
+ang85u25.txt,"Ang et al. 1985, Spec. 25",ang_1985,spiral,,,Lasso alpha1,campaign_balanced,4.2234,4.388056518808913,-0.16465651880891308,0.16465651880891308
+ang85u4.txt,"Ang et al. 1985, Spec. 4",ang_1985,spiral,,,Lasso alpha1,campaign_balanced,2.2485,5.207065457609588,-2.9585654576095877,2.9585654576095877
+ang85u6.txt,"Ang et al. 1985, Spec. 6",ang_1985,spiral,,,Lasso alpha1,campaign_balanced,0.4787,5.207065457609588,-4.728365457609588,4.728365457609588
+ang85u8.txt,"Ang et al. 1985, Spec. 8",ang_1985,spiral,,,Lasso alpha1,campaign_balanced,2.5503,6.026074396410263,-3.475774396410263,3.475774396410263
+ang85u9.txt,"Ang et al. 1985, Spec. 9",ang_1985,spiral,,,Lasso alpha1,campaign_balanced,3.699,6.026074396410263,-2.3270743964102634,2.3270743964102634
+arak1.txt,"Arakawa et al. 1987, Spec. 1",arakawa_1987,spiral,,,Lasso alpha1,campaign_balanced,5.2306,4.689007012109037,0.5415929878909633,0.5415929878909633
+arak10.txt,Arakawa et al. 1987 No.10,arakawa_1987,spiral,,,Lasso alpha1,campaign_balanced,7.149,5.392236462823856,1.7567635371761439,1.7567635371761439
+arak11.txt,"Arakawa et al. 1987, Spec. 11",arakawa_1987,spiral,,,Lasso alpha1,campaign_balanced,2.2033,3.985777561394216,-1.782477561394216,1.782477561394216
+arak12.txt,"Arakawa et al. 1987, Spec. 12",arakawa_1987,spiral,,,Lasso alpha1,campaign_balanced,8.6562,4.689007012109037,3.9671929878909635,3.9671929878909635
+arak13.txt,"Arakawa et al. 1987, Spec. 13",arakawa_1987,spiral,,,Lasso alpha1,campaign_balanced,11.0001,5.392236462823856,5.607863537176144,5.607863537176144
+arak14.txt,"Arakawa et al. 1987, Spec. 14",arakawa_1987,spiral,,,Lasso alpha1,campaign_balanced,10.625,5.990729612368384,4.634270387631616,4.634270387631616
+arak2.txt,"Arakawa et al. 1987, Spec. 2",arakawa_1987,spiral,,,Lasso alpha1,campaign_balanced,5.3967,5.392236462823856,0.004463537176143895,0.004463537176143895
+arak3.txt,"Arakawa et al. 1987, Spec. 3",arakawa_1987,spiral,,,Lasso alpha1,campaign_balanced,6.3437,3.985777561394216,2.357922438605784,2.357922438605784
+arak4.txt,"Arakawa et al. 1987, Spec. 4",arakawa_1987,spiral,,,Lasso alpha1,campaign_balanced,7.6452,4.689007012109037,2.9561929878909634,2.9561929878909634
+arak6.txt,"Arakawa et al. 1987, Spec. 6",arakawa_1987,spiral,,,Lasso alpha1,campaign_balanced,10.1765,5.392236462823856,4.784263537176145,4.784263537176145
+arak8.txt,"Arakawa et al. 1987, Spec. 8",arakawa_1987,spiral,,,Lasso alpha1,campaign_balanced,11.3334,5.990729612368384,5.342670387631615,5.342670387631615
+arak9.txt,"Arakawa et al. 1987, Spec. 9",arakawa_1987,spiral,,,Lasso alpha1,campaign_balanced,10.3333,5.392236462823856,4.941063537176143,4.941063537176143
+arak20.txt,"Arakawa et al. 1988, Spec. 20",arakawa_1988,spiral,,,Lasso alpha1,campaign_balanced,5.2029,6.267972887027518,-1.0650728870275188,1.0650728870275188
+arak21.txt,"Arakawa et al. 1988, Spec. 21",arakawa_1988,spiral,,,Lasso alpha1,campaign_balanced,5.6119,5.158083733600039,0.4538162663999614,0.4538162663999614
+arak22.txt,"Arakawa et al. 1988, Spec. 22",arakawa_1988,spiral,,,Lasso alpha1,campaign_balanced,8.0491,5.149668689234673,2.8994313107653262,2.8994313107653262
+arak23.txt,"Arakawa et al. 1988, Spec. 23",arakawa_1988,spiral,,,Lasso alpha1,campaign_balanced,7.5684,5.149668689234673,2.4187313107653265,2.4187313107653265
+arak24.txt,"Arakawa et al. 1988, Spec. 24",arakawa_1988,spiral,,,Lasso alpha1,campaign_balanced,8.5626,5.141253644869306,3.4213463551306935,3.4213463551306935
+arak25.txt,"Arakawa et al. 1988, Spec. 25",arakawa_1988,spiral,,,Lasso alpha1,campaign_balanced,7.0713,5.149668689234673,1.921631310765327,1.921631310765327
+arak26.txt,"Arakawa et al. 1988, Spec. 26",arakawa_1988,spiral,,,Lasso alpha1,campaign_balanced,7.7145,5.158083733600039,2.5564162663999612,2.5564162663999612
+arak27.txt,"Arakawa et al. 1988, Spec. 27",arakawa_1988,spiral,,,Lasso alpha1,campaign_balanced,6.9074,5.149668689234673,1.757731310765327,1.757731310765327
+arak28.txt,"Arakawa et al. 1988, Spec. 28",arakawa_1988,spiral,,,Lasso alpha1,campaign_balanced,7.7207,5.149668689234673,2.571031310765327,2.571031310765327
+at75n10.txt,"Atalay and Penzien, 1975, Spec. 10",atalay_1975,rectangular,,,Lasso alpha1,campaign_balanced,3.2199,4.376024450688922,-1.156124450688922,1.156124450688922
+at75n11.txt,"Atalay and Penzien, 1975, Spec. 11",atalay_1975,rectangular,,,Lasso alpha1,campaign_balanced,1.8967,4.385425858724363,-2.4887258587243632,2.4887258587243632
+at75n9.txt,"Atalay and Penzien, 1975, Spec. 9",atalay_1975,rectangular,,,Lasso alpha1,campaign_balanced,4.4825,4.385425858724363,0.09707414127563663,0.09707414127563663
+j2spbaa1.txt,BRI No. 2 (Japan) spbaa1,bri_na,spiral,,,Lasso alpha1,campaign_balanced,8.8402,8.998694430584857,-0.15849443058485768,0.15849443058485768
+j3ws21bs.txt,BRI No. 3 (Japan) ws21bs,bri_na,spiral,,,Lasso alpha1,campaign_balanced,16.6097,11.425796966543423,5.183903033456577,5.183903033456577
+j3ws22bs.txt,BRI No. 3 (Japan) ws22bs,bri_na,spiral,,,Lasso alpha1,campaign_balanced,7.8497,5.892682094358162,1.9570179056418384,1.9570179056418384
+j3ws25bs.txt,BRI No. 3 (Japan) ws25bs,bri_na,spiral,,,Lasso alpha1,campaign_balanced,1.08,9.47393129077255,-8.39393129077255,8.39393129077255
+j3ws26bs.txt,BRI No. 3 (Japan) ws26bs,bri_na,spiral,,,Lasso alpha1,campaign_balanced,5.9486,5.451390724183877,0.4972092758161226,0.4972092758161226
+j3ws27bs.txt,BRI No. 3 (Japan) ws27bs,bri_na,spiral,,,Lasso alpha1,campaign_balanced,16.7139,9.966140895966944,6.7477591040330545,6.7477591040330545
+dav75u1.txt,"Davey 1975, Spec. 1",davey_1975,spiral,,,Lasso alpha1,campaign_balanced,3.3047,5.361256388786346,-2.0565563887863463,2.0565563887863463
+dav75u2.txt,"Davey 1975, Spec. 2",davey_1975,spiral,,,Lasso alpha1,campaign_balanced,3.4969,5.361256388786346,-1.8643563887863461,1.8643563887863461
+dav75u3.txt,"Davey 1975, Spec. 3",davey_1975,spiral,,,Lasso alpha1,campaign_balanced,0.4341,5.361256388786346,-4.927156388786346,4.927156388786346
+gill79s1.txt,Gill et al. 1979 Specimen 1,gill_1979,rectangular,,,Lasso alpha1,campaign_balanced,6.6101,4.292471372562383,2.3176286274376174,2.3176286274376174
+gill79s2.txt,Gill et al. 1979 Specimen 2,gill_1979,rectangular,,,Lasso alpha1,campaign_balanced,4.9364,4.305391084141096,0.6310089158589038,0.6310089158589038
+gill79s3.txt,Gill et al. 1979 Specimen 3,gill_1979,rectangular,,,Lasso alpha1,campaign_balanced,3.0561,4.300546192299079,-1.2444461922990788,1.2444461922990788
+gill79s4.txt,Gill et al. 1979 Specimen 4,gill_1979,rectangular,,,Lasso alpha1,campaign_balanced,3.0462,4.324770651509166,-1.278570651509166,1.278570651509166
+graf01C5.txt,"Graff, 2001, C5",graff_2001,spiral,,,Lasso alpha1,campaign_balanced,14.4632,6.207570986416595,8.255629013583405,8.255629013583405
+graf01C6.txt,"graff,2001,C6",graff_2001,spiral,,,Lasso alpha1,campaign_balanced,11.6463,6.207570986416595,5.438729013583405,5.438729013583405
+graf01C7.txt,"graff,2001,c7",graff_2001,spiral,,,Lasso alpha1,campaign_balanced,12.5242,6.207570986416595,6.316629013583405,6.316629013583405
+graf01C8.txt,"graff,2001,c8",graff_2001,spiral,,,Lasso alpha1,campaign_balanced,11.5102,6.207570986416595,5.302629013583404,5.302629013583404
+mcdanielS1-2.txt,"McDaniel 1997, S1-2",mcdaniel_1997,spiral,,,Lasso alpha1,campaign_balanced,2.9972,4.536828639585339,-1.5396286395853394,1.5396286395853394
+mcdanielS1.txt,"McDaniel 1997, S1",mcdaniel_1997,spiral,,,Lasso alpha1,campaign_balanced,4.4521,4.536828639585339,-0.0847286395853395,0.0847286395853395
+moc11.txt,"Mo and Wang, 2000 Test C1-1",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,campaign_balanced,7.392871384313365,4.066508864621425,3.3263625196919397,3.3263625196919397
+moc12.txt,"Mo and Wang, 2000 Test C1-2",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,campaign_balanced,6.624497022372445,4.066508864621425,2.55798815775102,2.55798815775102
+moc13.txt,"Mo and Wang, 2000 Test C1-3",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,campaign_balanced,6.228707301644677,4.066508864621425,2.1621984370232523,2.1621984370232523
+moc21.txt,"Mo and Wang, 2000 Test C2-1",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,campaign_balanced,8.533179527654665,4.066508864621425,4.4666706630332405,4.4666706630332405
+moc22.txt,"Mo and Wang, 2000 Test C2-2",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,campaign_balanced,7.212439364741844,4.066508864621425,3.1459305001204187,3.1459305001204187
+moc23.txt,"Mo and Wang, 2000 Test C2-3",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,campaign_balanced,6.5411798975868525,4.066508864621425,2.4746710329654276,2.4746710329654276
+moc31.txt,"Mo and Wang, 2000 Test C3-1",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,campaign_balanced,7.7873984484759635,4.066508864621425,3.7208895838545386,3.7208895838545386
+moc32.txt,"Mo and Wang, 2000 Test C3-2",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,campaign_balanced,6.22491568296796,4.066508864621425,2.158406818346535,2.158406818346535
+moc33.txt,"Mo and Wang, 2000 Test C3-3",mo_2000,rectangular,flexure,A_official_PEER_code,Lasso alpha1,campaign_balanced,6.291536382426202,4.066508864621425,2.2250275178047767,2.2250275178047767
+10013015.txt,"Paultre, Legeron,  July-August 2000 test 10013015",paultre_2000,rectangular,,,Lasso alpha1,campaign_balanced,6.6068,4.4902107519383,2.1165892480616995,2.1165892480616995
+10013025.txt,"Paultre, Legeron,  July-August 2000 test 10013025",paultre_2000,rectangular,,,Lasso alpha1,campaign_balanced,5.2756,4.500535604046265,0.7750643959537351,0.7750643959537351
+10013040.txt,"Paultre, Legeron,  July-August 2000 test 10013040",paultre_2000,rectangular,,,Lasso alpha1,campaign_balanced,2.7538,4.5240335433264605,-1.7702335433264604,1.7702335433264604
+1006025.txt,"Paultre, Legeron,  July-August 2000 test 1006025",paultre_2000,rectangular,,,Lasso alpha1,campaign_balanced,3.4031,4.484870311192801,-1.0817703111928014,1.0817703111928014
+1006040.txt,"Paultre, Legeron,  July-August 2000 test 1006040",paultre_2000,rectangular,,,Lasso alpha1,campaign_balanced,3.221,4.502315750961431,-1.281315750961431,1.281315750961431
+1005540.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1005540",paultre_2001,rectangular,,,Lasso alpha1,campaign_balanced,6.2914,4.090752493688925,2.2006475063110758,2.2006475063110758
+1006052.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1006052",paultre_2001,rectangular,,,Lasso alpha1,campaign_balanced,4.0013,4.090752493688925,-0.08945249368892494,0.08945249368892494
+1206040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1206040",paultre_2001,rectangular,,,Lasso alpha1,campaign_balanced,6.4793,4.090752493688925,2.3885475063110757,2.3885475063110757
+806040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 806040",paultre_2001,rectangular,,,Lasso alpha1,campaign_balanced,9.5589,4.090752493688925,5.468147506311075,5.468147506311075
+Pujol_10-2-2S.txt,"Pujol 2002, No. 10-2-2.25S",pujol_2002,rectangular,,,Lasso alpha1,campaign_balanced,0.5161,4.555842766541929,-4.039742766541929,4.039742766541929
+Pujol_10-3-1.5N.txt,"Pujol 2002, No. 10-3-1.5N",pujol_2002,rectangular,,,Lasso alpha1,campaign_balanced,0.9843,4.555842766541929,-3.5715427665419286,3.5715427665419286
+sod01C1.txt,"Soderstrom, 2001,C1",soderstrom_2001,spiral,,,Lasso alpha1,campaign_balanced,9.0167,6.874857107124368,2.1418428928756326,2.1418428928756326
+sod01C2.txt,"Soderstrom, 2001,C2",soderstrom_2001,spiral,,,Lasso alpha1,campaign_balanced,11.9756,6.874857107124368,5.100742892875632,5.100742892875632
+sod01C3.txt,"Soderstrom, 2001,C3",soderstrom_2001,spiral,,,Lasso alpha1,campaign_balanced,12.896,7.112561009926209,5.783438990073792,5.783438990073792
+sod01C4.txt,"Soderstrom, 2001,C4",soderstrom_2001,spiral,,,Lasso alpha1,campaign_balanced,1.5418,7.112561009926209,-5.570761009926208,5.570761009926208
+ws033ae.txt,"Wight and Sozen, 1973, spec. WS033AE",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,0.9098243948742287,3.3081402633915755,-2.3983158685173467,2.3983158685173467
+ws033aw.txt,"Wight and Sozen, 1973, Spec. WS033AW",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,0.9437489207390779,3.3081402633915755,-2.364391342652498,2.364391342652498
+ws048e.txt,"Wight and Sozen, 1973, Spec. WS048E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,4.315913452263704,3.3109872157839604,1.0049262364797436,1.0049262364797436
+ws048w.txt,"Wight and Sozen, 1973, Spec. WS048W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,4.301484652518445,3.3109872157839604,0.9904974367344845,0.9904974367344845
+ws033e.txt,"Wight and Soze, 1973, Spec. WS033E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,3.02754576150702,3.3081402633915755,-0.2805945018845555,0.2805945018845555
+ws033w.txt,"Wight and Sozen, 1973, Spec. WS033W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,2.1537689359372147,3.3081402633915755,-1.1543713274543608,1.1543713274543608
+ws25033e.txt,"Wight and Sozen, 1973, Spec. WS25033E",wight_1973,rectangular,shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,2.3725858570677087,3.3081402633915755,-0.9355544063238668,0.9355544063238668
+ws25033w.txt,"Wight and Sozen, 1973, Spec. WS25033W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,2.036766851473592,3.3081402633915755,-1.2713734119179834,1.2713734119179834
+ws067e.txt,"Wight and Sozen, 1973, Spec. WS067E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,0.9825090052646163,3.3138341681763457,-2.3313251629117295,2.3313251629117295
+ws067w.txt,"Wight and Sozen, 1973, Spec. WS067W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,1.2094760733875543,3.3138341681763457,-2.1043580947887914,2.1043580947887914
+ws147e.txt,"Wight and Soze, 1973, Spec. WS147E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,0.9753180215455945,3.3252219777458856,-2.349903956200291,2.349903956200291
+ws147w.txt,"Wight and Sozen, 1973, Spec. WS147W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,0.994747160877446,3.3252219777458856,-2.3304748168684397,2.3304748168684397
+ws092e.txt,"Wight and Sozen, 1973, Spec. WS092E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,0.9867403526951048,3.3166811205687305,-2.3299407678736257,2.3299407678736257
+ws092w.txt,"Wight and Sozen, 1973, Spec. WS092W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,1.0,3.3166811205687305,-2.3166811205687305,2.3166811205687305
+wong90u1.txt,"Wong et al. 1990, Spec. 1",wong_1990,spiral,,,Lasso alpha1,campaign_balanced,4.7725,6.817272792685844,-2.044772792685844,2.044772792685844
+wong90u2.txt,"Wong et al. 1990, Spec. 2",wong_1990,spiral,,,Lasso alpha1,campaign_balanced,1.6482,5.177198515677604,-3.5289985156776043,3.5289985156776043
+wong90u3.txt,"Wong et al. 1990, Spec. 3",wong_1990,spiral,,,Lasso alpha1,campaign_balanced,3.7362,6.817272792685844,-3.081072792685844,3.081072792685844
+zho1007.txt,"Zhou et al. 1985, Specimen 1007",zhou_1985,rectangular,,,Lasso alpha1,campaign_balanced,1.9223,4.49593707872726,-2.57363707872726,2.57363707872726
+zho1309.txt,"Zhou et al. 1985, Specimen 1309",zhou_1985,rectangular,,,Lasso alpha1,campaign_balanced,0.9235,4.49593707872726,-3.57243707872726,3.57243707872726
+zho806.txt,"Zhou et al. 1985, specimen 806",zhou_1985,rectangular,,,Lasso alpha1,campaign_balanced,1.9837,4.49593707872726,-2.51223707872726,2.51223707872726
+zho10408.txt,"Zhou et al. 1987, Specimen 10408",zhou_1987,rectangular,shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,2.1472100184237988,4.417425861172829,-2.27021584274903,2.27021584274903
+zho11408.txt,"Zhou et al. 1987, Specimen 11408",zhou_1987,rectangular,shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,2.527947254477465,4.417425861172829,-1.8894786066953637,1.8894786066953637
+zho12408.txt,"Zhou et al. 1987, Specimen 12408",zhou_1987,rectangular,shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,4.650302785627776,4.434264865638954,0.21603791998882205,0.21603791998882205
+zho20408.txt,"Zhou et al. 1987, Specimen 20408",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,3.7060808575398663,4.417425861172829,-0.7113450036329625,0.7113450036329625
+zho21408.txt,"Zhou et al. 1987, Specimen 21408",zhou_1987,rectangular,flexure,A_official_PEER_code,Lasso alpha1,campaign_balanced,1.9368637256652974,4.417425861172829,-2.4805621355075314,2.4805621355075314
+zho22309.txt,"Zhou et al. 1987, Specimen 22309",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,1.533197655486812,4.434264865638954,-2.901067210152142,2.901067210152142
+zho30207.txt,"Zhou et al. 1987, Specimen 30207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,2.178170194277202,4.417425861172829,-2.2392556668956267,2.2392556668956267
+zho31207.txt,"Zhou et al. 1987, Specimen 31207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,2.861933573635427,4.417425861172829,-1.5554922875374015,1.5554922875374015
+zho32207.txt,"Zhou et al. 1987, Specimen 32207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Lasso alpha1,campaign_balanced,3.2800346892869725,4.434264865638954,-1.1542301763519816,1.1542301763519816
+ang81u3.txt,Ang et al. 1981 Specimen 3,ang_1981,rectangular,,,Ridge alpha10,specimen_weighted,4.7163,4.073290697551691,0.6430093024483092,0.6430093024483092
+ang81u4.txt,Ang et al. 1981 Specimen 4,ang_1981,rectangular,,,Ridge alpha10,specimen_weighted,7.8981,4.553912899087462,3.3441871009125386,3.3441871009125386
+ang85u10.txt,"Ang et al. 1985, Spec. 10",ang_1985,spiral,,,Ridge alpha10,specimen_weighted,1.4253,7.986031044946116,-6.560731044946116,6.560731044946116
+ang85u12.txt,"Ang et al. 1985, Spec. 12",ang_1985,spiral,,,Ridge alpha10,specimen_weighted,2.0377,8.005358099819057,-5.967658099819057,5.967658099819057
+ang85u13.txt,"Ang et al. 1985, Spec. 13",ang_1985,spiral,,,Ridge alpha10,specimen_weighted,3.7603,8.007139991955224,-4.246839991955224,4.246839991955224
+ang85u16.txt,"Ang et al. 1985, Spec. 16",ang_1985,spiral,,,Ridge alpha10,specimen_weighted,4.6589,6.969077452846172,-2.3101774528461716,2.3101774528461716
+ang85u2.txt,"Ang et al. 1985, Spec. 2",ang_1985,spiral,,,Ridge alpha10,specimen_weighted,5.3532,5.4202633971214285,-0.06706339712142828,0.06706339712142828
+ang85u20.txt,"Ang et al. 1985, Spec. 20",ang_1985,spiral,,,Ridge alpha10,specimen_weighted,2.3935,7.03458909693048,-4.6410890969304806,4.6410890969304806
+ang85u22.txt,"Ang et al. 1985, Spec. 22",ang_1985,spiral,,,Ridge alpha10,specimen_weighted,4.6791,6.963211200963845,-2.284111200963845,2.284111200963845
+ang85u24.txt,"Ang et al. 1985, Spec. 24",ang_1985,spiral,,,Ridge alpha10,specimen_weighted,6.4697,7.750549635682219,-1.2808496356822197,1.2808496356822197
+ang85u25.txt,"Ang et al. 1985, Spec. 25",ang_1985,spiral,,,Ridge alpha10,specimen_weighted,4.2234,4.325428798767561,-0.10202879876756121,0.10202879876756121
+ang85u4.txt,"Ang et al. 1985, Spec. 4",ang_1985,spiral,,,Ridge alpha10,specimen_weighted,2.2485,7.218852632645083,-4.970352632645083,4.970352632645083
+ang85u6.txt,"Ang et al. 1985, Spec. 6",ang_1985,spiral,,,Ridge alpha10,specimen_weighted,0.4787,7.130992266572104,-6.652292266572104,6.652292266572104
+ang85u8.txt,"Ang et al. 1985, Spec. 8",ang_1985,spiral,,,Ridge alpha10,specimen_weighted,2.5503,8.023840933839594,-5.473540933839594,5.473540933839594
+ang85u9.txt,"Ang et al. 1985, Spec. 9",ang_1985,spiral,,,Ridge alpha10,specimen_weighted,3.699,8.095853856051281,-4.3968538560512815,4.3968538560512815
+arak1.txt,"Arakawa et al. 1987, Spec. 1",arakawa_1987,spiral,,,Ridge alpha10,specimen_weighted,5.2306,4.6226993791293705,0.6079006208706295,0.6079006208706295
+arak10.txt,Arakawa et al. 1987 No.10,arakawa_1987,spiral,,,Ridge alpha10,specimen_weighted,7.149,5.529916533958324,1.6190834660416762,1.6190834660416762
+arak11.txt,"Arakawa et al. 1987, Spec. 11",arakawa_1987,spiral,,,Ridge alpha10,specimen_weighted,2.2033,3.251913668665437,-1.0486136686654368,1.0486136686654368
+arak12.txt,"Arakawa et al. 1987, Spec. 12",arakawa_1987,spiral,,,Ridge alpha10,specimen_weighted,8.6562,4.125978327379692,4.530221672620308,4.530221672620308
+arak13.txt,"Arakawa et al. 1987, Spec. 13",arakawa_1987,spiral,,,Ridge alpha10,specimen_weighted,11.0001,5.045344302576942,5.9547556974230575,5.9547556974230575
+arak14.txt,"Arakawa et al. 1987, Spec. 14",arakawa_1987,spiral,,,Ridge alpha10,specimen_weighted,10.625,5.812733453424039,4.812266546575961,4.812266546575961
+arak2.txt,"Arakawa et al. 1987, Spec. 2",arakawa_1987,spiral,,,Ridge alpha10,specimen_weighted,5.3967,5.507164808583158,-0.1104648085831581,0.1104648085831581
+arak3.txt,"Arakawa et al. 1987, Spec. 3",arakawa_1987,spiral,,,Ridge alpha10,specimen_weighted,6.3437,3.4948441402984445,2.8488558597015556,2.8488558597015556
+arak4.txt,"Arakawa et al. 1987, Spec. 4",arakawa_1987,spiral,,,Ridge alpha10,specimen_weighted,7.6452,4.383773467517163,3.2614265324828366,3.2614265324828366
+arak6.txt,"Arakawa et al. 1987, Spec. 6",arakawa_1987,spiral,,,Ridge alpha10,specimen_weighted,10.1765,5.2645007224958205,4.91199927750418,4.91199927750418
+arak8.txt,"Arakawa et al. 1987, Spec. 8",arakawa_1987,spiral,,,Ridge alpha10,specimen_weighted,11.3334,6.037599932872142,5.295800067127857,5.295800067127857
+arak9.txt,"Arakawa et al. 1987, Spec. 9",arakawa_1987,spiral,,,Ridge alpha10,specimen_weighted,10.3333,5.018718334985489,5.314581665014511,5.314581665014511
+arak20.txt,"Arakawa et al. 1988, Spec. 20",arakawa_1988,spiral,,,Ridge alpha10,specimen_weighted,5.2029,7.362472629106808,-2.1595726291068083,2.1595726291068083
+arak21.txt,"Arakawa et al. 1988, Spec. 21",arakawa_1988,spiral,,,Ridge alpha10,specimen_weighted,5.6119,6.177237889697977,-0.565337889697977,0.565337889697977
+arak22.txt,"Arakawa et al. 1988, Spec. 22",arakawa_1988,spiral,,,Ridge alpha10,specimen_weighted,8.0491,5.838649296147842,2.2104507038521577,2.2104507038521577
+arak23.txt,"Arakawa et al. 1988, Spec. 23",arakawa_1988,spiral,,,Ridge alpha10,specimen_weighted,7.5684,6.0007625104536935,1.567637489546306,1.567637489546306
+arak24.txt,"Arakawa et al. 1988, Spec. 24",arakawa_1988,spiral,,,Ridge alpha10,specimen_weighted,8.5626,5.4951248045677685,3.0674751954322312,3.0674751954322312
+arak25.txt,"Arakawa et al. 1988, Spec. 25",arakawa_1988,spiral,,,Ridge alpha10,specimen_weighted,7.0713,5.681096794071218,1.390203205928782,1.390203205928782
+arak26.txt,"Arakawa et al. 1988, Spec. 26",arakawa_1988,spiral,,,Ridge alpha10,specimen_weighted,7.7145,5.908827768468862,1.8056722315311378,1.8056722315311378
+arak27.txt,"Arakawa et al. 1988, Spec. 27",arakawa_1988,spiral,,,Ridge alpha10,specimen_weighted,6.9074,5.348069427663411,1.559330572336589,1.559330572336589
+arak28.txt,"Arakawa et al. 1988, Spec. 28",arakawa_1988,spiral,,,Ridge alpha10,specimen_weighted,7.7207,5.800730746104754,1.9199692538952462,1.9199692538952462
+at75n10.txt,"Atalay and Penzien, 1975, Spec. 10",atalay_1975,rectangular,,,Ridge alpha10,specimen_weighted,3.2199,6.141862337999423,-2.921962337999423,2.921962337999423
+at75n11.txt,"Atalay and Penzien, 1975, Spec. 11",atalay_1975,rectangular,,,Ridge alpha10,specimen_weighted,1.8967,6.1374838005549055,-4.2407838005549054,4.2407838005549054
+at75n9.txt,"Atalay and Penzien, 1975, Spec. 9",atalay_1975,rectangular,,,Ridge alpha10,specimen_weighted,4.4825,6.161853142804804,-1.6793531428048043,1.6793531428048043
+j2spbaa1.txt,BRI No. 2 (Japan) spbaa1,bri_na,spiral,,,Ridge alpha10,specimen_weighted,8.8402,7.0231161016680215,1.817083898331978,1.817083898331978
+j3ws21bs.txt,BRI No. 3 (Japan) ws21bs,bri_na,spiral,,,Ridge alpha10,specimen_weighted,16.6097,8.479965711009857,8.129734288990143,8.129734288990143
+j3ws22bs.txt,BRI No. 3 (Japan) ws22bs,bri_na,spiral,,,Ridge alpha10,specimen_weighted,7.8497,5.358804363565211,2.4908956364347894,2.4908956364347894
+j3ws25bs.txt,BRI No. 3 (Japan) ws25bs,bri_na,spiral,,,Ridge alpha10,specimen_weighted,1.08,7.751471492631239,-6.671471492631239,6.671471492631239
+j3ws26bs.txt,BRI No. 3 (Japan) ws26bs,bri_na,spiral,,,Ridge alpha10,specimen_weighted,5.9486,5.602165008757069,0.34643499124293076,0.34643499124293076
+j3ws27bs.txt,BRI No. 3 (Japan) ws27bs,bri_na,spiral,,,Ridge alpha10,specimen_weighted,16.7139,9.426010271439498,7.287889728560501,7.287889728560501
+dav75u1.txt,"Davey 1975, Spec. 1",davey_1975,spiral,,,Ridge alpha10,specimen_weighted,3.3047,8.19339954176964,-4.88869954176964,4.88869954176964
+dav75u2.txt,"Davey 1975, Spec. 2",davey_1975,spiral,,,Ridge alpha10,specimen_weighted,3.4969,8.16937528792905,-4.67247528792905,4.67247528792905
+dav75u3.txt,"Davey 1975, Spec. 3",davey_1975,spiral,,,Ridge alpha10,specimen_weighted,0.4341,8.185664355490342,-7.751564355490342,7.751564355490342
+gill79s1.txt,Gill et al. 1979 Specimen 1,gill_1979,rectangular,,,Ridge alpha10,specimen_weighted,6.6101,0.7278579982643301,5.88224200173567,5.88224200173567
+gill79s2.txt,Gill et al. 1979 Specimen 2,gill_1979,rectangular,,,Ridge alpha10,specimen_weighted,4.9364,0.5267023914453679,4.409697608554632,4.409697608554632
+gill79s3.txt,Gill et al. 1979 Specimen 3,gill_1979,rectangular,,,Ridge alpha10,specimen_weighted,3.0561,-0.20383104325515067,3.2599310432551505,3.2599310432551505
+gill79s4.txt,Gill et al. 1979 Specimen 4,gill_1979,rectangular,,,Ridge alpha10,specimen_weighted,3.0462,-1.4446853970580698,4.4908853970580696,4.4908853970580696
+graf01C5.txt,"Graff, 2001, C5",graff_2001,spiral,,,Ridge alpha10,specimen_weighted,14.4632,8.025134713936176,6.438065286063825,6.438065286063825
+graf01C6.txt,"graff,2001,C6",graff_2001,spiral,,,Ridge alpha10,specimen_weighted,11.6463,8.021249309332674,3.625050690667326,3.625050690667326
+graf01C7.txt,"graff,2001,c7",graff_2001,spiral,,,Ridge alpha10,specimen_weighted,12.5242,8.021249309332674,4.502950690667326,4.502950690667326
+graf01C8.txt,"graff,2001,c8",graff_2001,spiral,,,Ridge alpha10,specimen_weighted,11.5102,8.025134713936176,3.485065286063824,3.485065286063824
+mcdanielS1-2.txt,"McDaniel 1997, S1-2",mcdaniel_1997,spiral,,,Ridge alpha10,specimen_weighted,2.9972,3.7853248066468907,-0.7881248066468909,0.7881248066468909
+mcdanielS1.txt,"McDaniel 1997, S1",mcdaniel_1997,spiral,,,Ridge alpha10,specimen_weighted,4.4521,3.7644621275252876,0.6876378724747121,0.6876378724747121
+moc11.txt,"Mo and Wang, 2000 Test C1-1",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,specimen_weighted,7.392871384313365,2.188041855561713,5.2048295287516515,5.2048295287516515
+moc12.txt,"Mo and Wang, 2000 Test C1-2",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,specimen_weighted,6.624497022372445,2.112809742049947,4.511687280322498,4.511687280322498
+moc13.txt,"Mo and Wang, 2000 Test C1-3",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,specimen_weighted,6.228707301644677,1.9537386551636255,4.274968646481051,4.274968646481051
+moc21.txt,"Mo and Wang, 2000 Test C2-1",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,specimen_weighted,8.533179527654665,2.201214951747372,6.331964575907294,6.331964575907294
+moc22.txt,"Mo and Wang, 2000 Test C2-2",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,specimen_weighted,7.212439364741844,2.127487628011333,5.084951736730511,5.084951736730511
+moc23.txt,"Mo and Wang, 2000 Test C2-3",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,specimen_weighted,6.5411798975868525,1.983687864218798,4.557492033368055,4.557492033368055
+moc31.txt,"Mo and Wang, 2000 Test C3-1",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,specimen_weighted,7.7873984484759635,2.2366724939571188,5.550725954518844,5.550725954518844
+moc32.txt,"Mo and Wang, 2000 Test C3-2",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,specimen_weighted,6.22491568296796,2.1419786626999637,4.082937020267996,4.082937020267996
+moc33.txt,"Mo and Wang, 2000 Test C3-3",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,specimen_weighted,6.291536382426202,1.9879004567795229,4.303635925646679,4.303635925646679
+10013015.txt,"Paultre, Legeron,  July-August 2000 test 10013015",paultre_2000,rectangular,,,Ridge alpha10,specimen_weighted,6.6068,7.150450615138758,-0.5436506151387581,0.5436506151387581
+10013025.txt,"Paultre, Legeron,  July-August 2000 test 10013025",paultre_2000,rectangular,,,Ridge alpha10,specimen_weighted,5.2756,6.917102425916507,-1.6415024259165074,1.6415024259165074
+10013040.txt,"Paultre, Legeron,  July-August 2000 test 10013040",paultre_2000,rectangular,,,Ridge alpha10,specimen_weighted,2.7538,6.846769493556106,-4.092969493556106,4.092969493556106
+1006025.txt,"Paultre, Legeron,  July-August 2000 test 1006025",paultre_2000,rectangular,,,Ridge alpha10,specimen_weighted,3.4031,6.858881191945176,-3.4557811919451766,3.4557811919451766
+1006040.txt,"Paultre, Legeron,  July-August 2000 test 1006040",paultre_2000,rectangular,,,Ridge alpha10,specimen_weighted,3.221,6.747775742359658,-3.526775742359658,3.526775742359658
+1005540.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1005540",paultre_2001,rectangular,,,Ridge alpha10,specimen_weighted,6.2914,4.1829152907613585,2.108484709238642,2.108484709238642
+1006052.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1006052",paultre_2001,rectangular,,,Ridge alpha10,specimen_weighted,4.0013,3.852328814832738,0.1489711851672615,0.1489711851672615
+1206040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1206040",paultre_2001,rectangular,,,Ridge alpha10,specimen_weighted,6.4793,4.1826609056637585,2.296639094336242,2.296639094336242
+806040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 806040",paultre_2001,rectangular,,,Ridge alpha10,specimen_weighted,9.5589,4.623631669693634,4.935268330306365,4.935268330306365
+Pujol_10-2-2S.txt,"Pujol 2002, No. 10-2-2.25S",pujol_2002,rectangular,,,Ridge alpha10,specimen_weighted,0.5161,2.0967753000086145,-1.5806753000086144,1.5806753000086144
+Pujol_10-3-1.5N.txt,"Pujol 2002, No. 10-3-1.5N",pujol_2002,rectangular,,,Ridge alpha10,specimen_weighted,0.9843,2.094498810320376,-1.110198810320376,1.110198810320376
+sod01C1.txt,"Soderstrom, 2001,C1",soderstrom_2001,spiral,,,Ridge alpha10,specimen_weighted,9.0167,9.256996792144937,-0.24029679214493704,0.24029679214493704
+sod01C2.txt,"Soderstrom, 2001,C2",soderstrom_2001,spiral,,,Ridge alpha10,specimen_weighted,11.9756,9.251166548688268,2.7244334513117323,2.7244334513117323
+sod01C3.txt,"Soderstrom, 2001,C3",soderstrom_2001,spiral,,,Ridge alpha10,specimen_weighted,12.896,9.5804657006037,3.315534299396301,3.315534299396301
+sod01C4.txt,"Soderstrom, 2001,C4",soderstrom_2001,spiral,,,Ridge alpha10,specimen_weighted,1.5418,9.490930005859221,-7.949130005859221,7.949130005859221
+ws033ae.txt,"Wight and Sozen, 1973, spec. WS033AE",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,0.9098243948742287,1.2900247725525356,-0.38020037767830683,0.38020037767830683
+ws033aw.txt,"Wight and Sozen, 1973, Spec. WS033AW",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,0.9437489207390779,1.2900247725525356,-0.34627585181345766,0.34627585181345766
+ws048e.txt,"Wight and Sozen, 1973, Spec. WS048E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,4.315913452263704,1.2381042272457536,3.0778092250179503,3.0778092250179503
+ws048w.txt,"Wight and Sozen, 1973, Spec. WS048W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,4.301484652518445,1.2381042272457536,3.0633804252726913,3.0633804252726913
+ws033e.txt,"Wight and Soze, 1973, Spec. WS033E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,3.02754576150702,1.3080500180892232,1.7194957434177969,1.7194957434177969
+ws033w.txt,"Wight and Sozen, 1973, Spec. WS033W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,2.1537689359372147,1.3080500180892232,0.8457189178479916,0.8457189178479916
+ws25033e.txt,"Wight and Sozen, 1973, Spec. WS25033E",wight_1973,rectangular,shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,2.3725858570677087,1.4615548529468052,0.9110310041209035,0.9110310041209035
+ws25033w.txt,"Wight and Sozen, 1973, Spec. WS25033W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,2.036766851473592,1.4615548529468052,0.575211998526787,0.575211998526787
+ws067e.txt,"Wight and Sozen, 1973, Spec. WS067E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,0.9825090052646163,1.3139823205006822,-0.33147331523606594,0.33147331523606594
+ws067w.txt,"Wight and Sozen, 1973, Spec. WS067W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,1.2094760733875543,1.3139823205006822,-0.10450624711312795,0.10450624711312795
+ws147e.txt,"Wight and Soze, 1973, Spec. WS147E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,0.9753180215455945,1.3289862393316119,-0.3536682177860173,0.3536682177860173
+ws147w.txt,"Wight and Sozen, 1973, Spec. WS147W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,0.994747160877446,1.3289862393316119,-0.3342390784541659,0.3342390784541659
+ws092e.txt,"Wight and Sozen, 1973, Spec. WS092E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,0.9867403526951048,1.3182076059513586,-0.3314672532562537,0.3314672532562537
+ws092w.txt,"Wight and Sozen, 1973, Spec. WS092W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,1.0,1.3182076059513586,-0.31820760595135855,0.31820760595135855
+wong90u1.txt,"Wong et al. 1990, Spec. 1",wong_1990,spiral,,,Ridge alpha10,specimen_weighted,4.7725,7.5908630498806735,-2.8183630498806735,2.8183630498806735
+wong90u2.txt,"Wong et al. 1990, Spec. 2",wong_1990,spiral,,,Ridge alpha10,specimen_weighted,1.6482,5.741781010845945,-4.093581010845945,4.093581010845945
+wong90u3.txt,"Wong et al. 1990, Spec. 3",wong_1990,spiral,,,Ridge alpha10,specimen_weighted,3.7362,7.726549248541145,-3.990349248541145,3.990349248541145
+zho1007.txt,"Zhou et al. 1985, Specimen 1007",zhou_1985,rectangular,,,Ridge alpha10,specimen_weighted,1.9223,3.989568400264147,-2.067268400264147,2.067268400264147
+zho1309.txt,"Zhou et al. 1985, Specimen 1309",zhou_1985,rectangular,,,Ridge alpha10,specimen_weighted,0.9235,3.324994462272028,-2.4014944622720282,2.4014944622720282
+zho806.txt,"Zhou et al. 1985, specimen 806",zhou_1985,rectangular,,,Ridge alpha10,specimen_weighted,1.9837,4.321738434410013,-2.338038434410013,2.338038434410013
+zho10408.txt,"Zhou et al. 1987, Specimen 10408",zhou_1987,rectangular,shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,2.1472100184237988,3.003241259950025,-0.8560312415262263,0.8560312415262263
+zho11408.txt,"Zhou et al. 1987, Specimen 11408",zhou_1987,rectangular,shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,2.527947254477465,3.003241259950025,-0.47529400547256007,0.47529400547256007
+zho12408.txt,"Zhou et al. 1987, Specimen 12408",zhou_1987,rectangular,shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,4.650302785627776,3.023041531795901,1.627261253831875,1.627261253831875
+zho20408.txt,"Zhou et al. 1987, Specimen 20408",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,3.7060808575398663,3.348202166271406,0.35787869126846017,0.35787869126846017
+zho21408.txt,"Zhou et al. 1987, Specimen 21408",zhou_1987,rectangular,flexure,A_official_PEER_code,Ridge alpha10,specimen_weighted,1.9368637256652974,3.348202166271406,-1.4113384406061087,1.4113384406061087
+zho22309.txt,"Zhou et al. 1987, Specimen 22309",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,1.533197655486812,3.0483957885988837,-1.5151981331120716,1.5151981331120716
+zho30207.txt,"Zhou et al. 1987, Specimen 30207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,2.178170194277202,3.9418502960795654,-1.7636801018023633,1.7636801018023633
+zho31207.txt,"Zhou et al. 1987, Specimen 31207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,2.861933573635427,3.9418502960795654,-1.0799167224441382,1.0799167224441382
+zho32207.txt,"Zhou et al. 1987, Specimen 32207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,specimen_weighted,3.2800346892869725,3.9629801472890196,-0.6829454580020471,0.6829454580020471
+ang81u3.txt,Ang et al. 1981 Specimen 3,ang_1981,rectangular,,,Ridge alpha10,campaign_balanced,4.7163,3.644726051566967,1.0715739484330333,1.0715739484330333
+ang81u4.txt,Ang et al. 1981 Specimen 4,ang_1981,rectangular,,,Ridge alpha10,campaign_balanced,7.8981,4.117417648696713,3.7806823513032874,3.7806823513032874
+ang85u10.txt,"Ang et al. 1985, Spec. 10",ang_1985,spiral,,,Ridge alpha10,campaign_balanced,1.4253,7.043158399890421,-5.617858399890421,5.617858399890421
+ang85u12.txt,"Ang et al. 1985, Spec. 12",ang_1985,spiral,,,Ridge alpha10,campaign_balanced,2.0377,6.999528170445498,-4.961828170445498,4.961828170445498
+ang85u13.txt,"Ang et al. 1985, Spec. 13",ang_1985,spiral,,,Ridge alpha10,campaign_balanced,3.7603,7.094153111380117,-3.333853111380117,3.333853111380117
+ang85u16.txt,"Ang et al. 1985, Spec. 16",ang_1985,spiral,,,Ridge alpha10,campaign_balanced,4.6589,6.061033577684185,-1.402133577684185,1.402133577684185
+ang85u2.txt,"Ang et al. 1985, Spec. 2",ang_1985,spiral,,,Ridge alpha10,campaign_balanced,5.3532,4.497637932626337,0.855562067373663,0.855562067373663
+ang85u20.txt,"Ang et al. 1985, Spec. 20",ang_1985,spiral,,,Ridge alpha10,campaign_balanced,2.3935,6.1358102545132835,-3.7423102545132836,3.7423102545132836
+ang85u22.txt,"Ang et al. 1985, Spec. 22",ang_1985,spiral,,,Ridge alpha10,campaign_balanced,4.6791,6.048665786411108,-1.3695657864111084,1.3695657864111084
+ang85u24.txt,"Ang et al. 1985, Spec. 24",ang_1985,spiral,,,Ridge alpha10,campaign_balanced,6.4697,6.822398525118632,-0.3526985251186323,0.3526985251186323
+ang85u25.txt,"Ang et al. 1985, Spec. 25",ang_1985,spiral,,,Ridge alpha10,campaign_balanced,4.2234,3.348121772447633,0.875278227552367,0.875278227552367
+ang85u4.txt,"Ang et al. 1985, Spec. 4",ang_1985,spiral,,,Ridge alpha10,campaign_balanced,2.2485,6.296252255679105,-4.0477522556791055,4.0477522556791055
+ang85u6.txt,"Ang et al. 1985, Spec. 6",ang_1985,spiral,,,Ridge alpha10,campaign_balanced,0.4787,6.167978510442178,-5.689278510442178,5.689278510442178
+ang85u8.txt,"Ang et al. 1985, Spec. 8",ang_1985,spiral,,,Ridge alpha10,campaign_balanced,2.5503,7.0569927339073,-4.5066927339073,4.5066927339073
+ang85u9.txt,"Ang et al. 1985, Spec. 9",ang_1985,spiral,,,Ridge alpha10,campaign_balanced,3.699,7.179954641023595,-3.4809546410235948,3.4809546410235948
+arak1.txt,"Arakawa et al. 1987, Spec. 1",arakawa_1987,spiral,,,Ridge alpha10,campaign_balanced,5.2306,3.939727421205652,1.2908725787943478,1.2908725787943478
+arak10.txt,Arakawa et al. 1987 No.10,arakawa_1987,spiral,,,Ridge alpha10,campaign_balanced,7.149,5.1649937486118,1.9840062513882,1.9840062513882
+arak11.txt,"Arakawa et al. 1987, Spec. 11",arakawa_1987,spiral,,,Ridge alpha10,campaign_balanced,2.2033,2.592233646559182,-0.38893364655918194,0.38893364655918194
+arak12.txt,"Arakawa et al. 1987, Spec. 12",arakawa_1987,spiral,,,Ridge alpha10,campaign_balanced,8.6562,3.543980680575346,5.1122193194246535,5.1122193194246535
+arak13.txt,"Arakawa et al. 1987, Spec. 13",arakawa_1987,spiral,,,Ridge alpha10,campaign_balanced,11.0001,4.543878196238076,6.456221803761924,6.456221803761924
+arak14.txt,"Arakawa et al. 1987, Spec. 14",arakawa_1987,spiral,,,Ridge alpha10,campaign_balanced,10.625,5.3761538147676715,5.2488461852323285,5.2488461852323285
+arak2.txt,"Arakawa et al. 1987, Spec. 2",arakawa_1987,spiral,,,Ridge alpha10,campaign_balanced,5.3967,4.904537712495158,0.4921622875048417,0.4921622875048417
+arak3.txt,"Arakawa et al. 1987, Spec. 3",arakawa_1987,spiral,,,Ridge alpha10,campaign_balanced,6.3437,2.7834422948370166,3.5602577051629836,3.5602577051629836
+arak4.txt,"Arakawa et al. 1987, Spec. 4",arakawa_1987,spiral,,,Ridge alpha10,campaign_balanced,7.6452,3.7550866300854007,3.8901133699145993,3.8901133699145993
+arak6.txt,"Arakawa et al. 1987, Spec. 6",arakawa_1987,spiral,,,Ridge alpha10,campaign_balanced,10.1765,4.710962436626196,5.465537563373805,5.465537563373805
+arak8.txt,"Arakawa et al. 1987, Spec. 8",arakawa_1987,spiral,,,Ridge alpha10,campaign_balanced,11.3334,5.553848676335353,5.779551323664646,5.779551323664646
+arak9.txt,"Arakawa et al. 1987, Spec. 9",arakawa_1987,spiral,,,Ridge alpha10,campaign_balanced,10.3333,4.283154480095987,6.050145519904013,6.050145519904013
+arak20.txt,"Arakawa et al. 1988, Spec. 20",arakawa_1988,spiral,,,Ridge alpha10,campaign_balanced,5.2029,6.285995922130878,-1.0830959221308785,1.0830959221308785
+arak21.txt,"Arakawa et al. 1988, Spec. 21",arakawa_1988,spiral,,,Ridge alpha10,campaign_balanced,5.6119,5.01763365553804,0.5942663444619605,0.5942663444619605
+arak22.txt,"Arakawa et al. 1988, Spec. 22",arakawa_1988,spiral,,,Ridge alpha10,campaign_balanced,8.0491,4.6925941565342475,3.3565058434657518,3.3565058434657518
+arak23.txt,"Arakawa et al. 1988, Spec. 23",arakawa_1988,spiral,,,Ridge alpha10,campaign_balanced,7.5684,4.9297543807343445,2.638645619265655,2.638645619265655
+arak24.txt,"Arakawa et al. 1988, Spec. 24",arakawa_1988,spiral,,,Ridge alpha10,campaign_balanced,8.5626,4.454474779134845,4.108125220865155,4.108125220865155
+arak25.txt,"Arakawa et al. 1988, Spec. 25",arakawa_1988,spiral,,,Ridge alpha10,campaign_balanced,7.0713,4.602869413990456,2.4684305860095437,2.4684305860095437
+arak26.txt,"Arakawa et al. 1988, Spec. 26",arakawa_1988,spiral,,,Ridge alpha10,campaign_balanced,7.7145,4.797601544259408,2.9168984557405917,2.9168984557405917
+arak27.txt,"Arakawa et al. 1988, Spec. 27",arakawa_1988,spiral,,,Ridge alpha10,campaign_balanced,6.9074,4.286089399784149,2.6213106002158506,2.6213106002158506
+arak28.txt,"Arakawa et al. 1988, Spec. 28",arakawa_1988,spiral,,,Ridge alpha10,campaign_balanced,7.7207,4.757666441208187,2.963033558791813,2.963033558791813
+at75n10.txt,"Atalay and Penzien, 1975, Spec. 10",atalay_1975,rectangular,,,Ridge alpha10,campaign_balanced,3.2199,5.899158939695511,-2.6792589396955107,2.6792589396955107
+at75n11.txt,"Atalay and Penzien, 1975, Spec. 11",atalay_1975,rectangular,,,Ridge alpha10,campaign_balanced,1.8967,5.893120721705808,-3.9964207217058076,3.9964207217058076
+at75n9.txt,"Atalay and Penzien, 1975, Spec. 9",atalay_1975,rectangular,,,Ridge alpha10,campaign_balanced,4.4825,5.9208444721279525,-1.4383444721279526,1.4383444721279526
+j2spbaa1.txt,BRI No. 2 (Japan) spbaa1,bri_na,spiral,,,Ridge alpha10,campaign_balanced,8.8402,8.497559636463764,0.34264036353623517,0.34264036353623517
+j3ws21bs.txt,BRI No. 3 (Japan) ws21bs,bri_na,spiral,,,Ridge alpha10,campaign_balanced,16.6097,10.10519081512005,6.50450918487995,6.50450918487995
+j3ws22bs.txt,BRI No. 3 (Japan) ws22bs,bri_na,spiral,,,Ridge alpha10,campaign_balanced,7.8497,5.891299173787614,1.9584008262123866,1.9584008262123866
+j3ws25bs.txt,BRI No. 3 (Japan) ws25bs,bri_na,spiral,,,Ridge alpha10,campaign_balanced,1.08,8.808902473488462,-7.728902473488462,7.728902473488462
+j3ws26bs.txt,BRI No. 3 (Japan) ws26bs,bri_na,spiral,,,Ridge alpha10,campaign_balanced,5.9486,5.838031869402933,0.11056813059706716,0.11056813059706716
+j3ws27bs.txt,BRI No. 3 (Japan) ws27bs,bri_na,spiral,,,Ridge alpha10,campaign_balanced,16.7139,9.769259706103936,6.944640293896063,6.944640293896063
+dav75u1.txt,"Davey 1975, Spec. 1",davey_1975,spiral,,,Ridge alpha10,campaign_balanced,3.3047,8.058534104720016,-4.753834104720015,4.753834104720015
+dav75u2.txt,"Davey 1975, Spec. 2",davey_1975,spiral,,,Ridge alpha10,campaign_balanced,3.4969,8.035757631216207,-4.538857631216207,4.538857631216207
+dav75u3.txt,"Davey 1975, Spec. 3",davey_1975,spiral,,,Ridge alpha10,campaign_balanced,0.4341,8.053317459560738,-7.619217459560738,7.619217459560738
+gill79s1.txt,Gill et al. 1979 Specimen 1,gill_1979,rectangular,,,Ridge alpha10,campaign_balanced,6.6101,0.3089112782568071,6.301188721743193,6.301188721743193
+gill79s2.txt,Gill et al. 1979 Specimen 2,gill_1979,rectangular,,,Ridge alpha10,campaign_balanced,4.9364,0.06075523164637442,4.8756447683536255,4.8756447683536255
+gill79s3.txt,Gill et al. 1979 Specimen 3,gill_1979,rectangular,,,Ridge alpha10,campaign_balanced,3.0561,-0.7663608472695014,3.822460847269501,3.822460847269501
+gill79s4.txt,Gill et al. 1979 Specimen 4,gill_1979,rectangular,,,Ridge alpha10,campaign_balanced,3.0462,-2.2364610809455057,5.2826610809455055,5.2826610809455055
+graf01C5.txt,"Graff, 2001, C5",graff_2001,spiral,,,Ridge alpha10,campaign_balanced,14.4632,8.157382036419959,6.305817963580042,6.305817963580042
+graf01C6.txt,"graff,2001,C6",graff_2001,spiral,,,Ridge alpha10,campaign_balanced,11.6463,8.201381637461042,3.4449183625389583,3.4449183625389583
+graf01C7.txt,"graff,2001,c7",graff_2001,spiral,,,Ridge alpha10,campaign_balanced,12.5242,8.201381637461042,4.322818362538959,4.322818362538959
+graf01C8.txt,"graff,2001,c8",graff_2001,spiral,,,Ridge alpha10,campaign_balanced,11.5102,8.157382036419959,3.3528179635800406,3.3528179635800406
+mcdanielS1-2.txt,"McDaniel 1997, S1-2",mcdaniel_1997,spiral,,,Ridge alpha10,campaign_balanced,2.9972,5.037329050557262,-2.0401290505572622,2.0401290505572622
+mcdanielS1.txt,"McDaniel 1997, S1",mcdaniel_1997,spiral,,,Ridge alpha10,campaign_balanced,4.4521,5.049976682379538,-0.5978766823795381,0.5978766823795381
+moc11.txt,"Mo and Wang, 2000 Test C1-1",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,campaign_balanced,7.392871384313365,3.7827133033628817,3.610158080950483,3.610158080950483
+moc12.txt,"Mo and Wang, 2000 Test C1-2",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,campaign_balanced,6.624497022372445,3.688724020494501,2.935773001877944,2.935773001877944
+moc13.txt,"Mo and Wang, 2000 Test C1-3",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,campaign_balanced,6.228707301644677,3.5352116249799526,2.6934956766647247,2.6934956766647247
+moc21.txt,"Mo and Wang, 2000 Test C2-1",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,campaign_balanced,8.533179527654665,3.7918647806164456,4.74131474703822,4.74131474703822
+moc22.txt,"Mo and Wang, 2000 Test C2-2",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,campaign_balanced,7.212439364741844,3.699321935610417,3.5131174291314267,3.5131174291314267
+moc23.txt,"Mo and Wang, 2000 Test C2-3",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,campaign_balanced,6.5411798975868525,3.557855580320838,2.9833243172660144,2.9833243172660144
+moc31.txt,"Mo and Wang, 2000 Test C3-1",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,campaign_balanced,7.7873984484759635,3.8162926701607285,3.971105778315235,3.971105778315235
+moc32.txt,"Mo and Wang, 2000 Test C3-2",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,campaign_balanced,6.22491568296796,3.709740245069848,2.5151754378981117,2.5151754378981117
+moc33.txt,"Mo and Wang, 2000 Test C3-3",mo_2000,rectangular,flexure,A_official_PEER_code,Ridge alpha10,campaign_balanced,6.291536382426202,3.561027119318932,2.73050926310727,2.73050926310727
+10013015.txt,"Paultre, Legeron,  July-August 2000 test 10013015",paultre_2000,rectangular,,,Ridge alpha10,campaign_balanced,6.6068,7.549929208009526,-0.9431292080095259,0.9431292080095259
+10013025.txt,"Paultre, Legeron,  July-August 2000 test 10013025",paultre_2000,rectangular,,,Ridge alpha10,campaign_balanced,5.2756,7.173488796774944,-1.8978887967749438,1.8978887967749438
+10013040.txt,"Paultre, Legeron,  July-August 2000 test 10013040",paultre_2000,rectangular,,,Ridge alpha10,campaign_balanced,2.7538,7.158351129757275,-4.404551129757275,4.404551129757275
+1006025.txt,"Paultre, Legeron,  July-August 2000 test 1006025",paultre_2000,rectangular,,,Ridge alpha10,campaign_balanced,3.4031,7.07286776525194,-3.66976776525194,3.66976776525194
+1006040.txt,"Paultre, Legeron,  July-August 2000 test 1006040",paultre_2000,rectangular,,,Ridge alpha10,campaign_balanced,3.221,7.002621897174696,-3.7816218971746958,3.7816218971746958
+1005540.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1005540",paultre_2001,rectangular,,,Ridge alpha10,campaign_balanced,6.2914,3.651215388194201,2.6401846118057994,2.6401846118057994
+1006052.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1006052",paultre_2001,rectangular,,,Ridge alpha10,campaign_balanced,4.0013,3.257647441546311,0.7436525584536886,0.7436525584536886
+1206040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1206040",paultre_2001,rectangular,,,Ridge alpha10,campaign_balanced,6.4793,3.649739275908785,2.8295607240912153,2.8295607240912153
+806040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 806040",paultre_2001,rectangular,,,Ridge alpha10,campaign_balanced,9.5589,4.050254691690451,5.508645308309548,5.508645308309548
+Pujol_10-2-2S.txt,"Pujol 2002, No. 10-2-2.25S",pujol_2002,rectangular,,,Ridge alpha10,campaign_balanced,0.5161,2.2470374724354807,-1.7309374724354807,1.7309374724354807
+Pujol_10-3-1.5N.txt,"Pujol 2002, No. 10-3-1.5N",pujol_2002,rectangular,,,Ridge alpha10,campaign_balanced,0.9843,2.2286239419632254,-1.2443239419632255,1.2443239419632255
+sod01C1.txt,"Soderstrom, 2001,C1",soderstrom_2001,spiral,,,Ridge alpha10,campaign_balanced,9.0167,9.194812938267585,-0.178112938267585,0.178112938267585
+sod01C2.txt,"Soderstrom, 2001,C2",soderstrom_2001,spiral,,,Ridge alpha10,campaign_balanced,11.9756,9.201719786164771,2.7738802138352288,2.7738802138352288
+sod01C3.txt,"Soderstrom, 2001,C3",soderstrom_2001,spiral,,,Ridge alpha10,campaign_balanced,12.896,9.586332658421863,3.3096673415781375,3.3096673415781375
+sod01C4.txt,"Soderstrom, 2001,C4",soderstrom_2001,spiral,,,Ridge alpha10,campaign_balanced,1.5418,9.496550536252165,-7.954750536252165,7.954750536252165
+ws033ae.txt,"Wight and Sozen, 1973, spec. WS033AE",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,0.9098243948742287,1.2017354030549257,-0.29191100818069693,0.29191100818069693
+ws033aw.txt,"Wight and Sozen, 1973, Spec. WS033AW",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,0.9437489207390779,1.2017354030549257,-0.25798648231584775,0.25798648231584775
+ws048e.txt,"Wight and Sozen, 1973, Spec. WS048E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,4.315913452263704,1.1142218408122835,3.2016916114514204,3.2016916114514204
+ws048w.txt,"Wight and Sozen, 1973, Spec. WS048W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,4.301484652518445,1.1142218408122835,3.1872628117061614,3.1872628117061614
+ws033e.txt,"Wight and Soze, 1973, Spec. WS033E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,3.02754576150702,1.2136550995124358,1.8138906619945843,1.8138906619945843
+ws033w.txt,"Wight and Sozen, 1973, Spec. WS033W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,2.1537689359372147,1.2136550995124358,0.940113836424779,0.940113836424779
+ws25033e.txt,"Wight and Sozen, 1973, Spec. WS25033E",wight_1973,rectangular,shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,2.3725858570677087,1.3580613996642095,1.0145244574034993,1.0145244574034993
+ws25033w.txt,"Wight and Sozen, 1973, Spec. WS25033W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,2.036766851473592,1.3580613996642095,0.6787054518093827,0.6787054518093827
+ws067e.txt,"Wight and Sozen, 1973, Spec. WS067E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,0.9825090052646163,1.2190377004036375,-0.2365286951390212,0.2365286951390212
+ws067w.txt,"Wight and Sozen, 1973, Spec. WS067W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,1.2094760733875543,1.2190377004036375,-0.009561627016083207,0.009561627016083207
+ws147e.txt,"Wight and Soze, 1973, Spec. WS147E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,0.9753180215455945,1.2350435496989114,-0.25972552815331684,0.25972552815331684
+ws147w.txt,"Wight and Sozen, 1973, Spec. WS147W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,0.994747160877446,1.2350435496989114,-0.24029638882146542,0.24029638882146542
+ws092e.txt,"Wight and Sozen, 1973, Spec. WS092E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,0.9867403526951048,1.2238280828810177,-0.2370877301859129,0.2370877301859129
+ws092w.txt,"Wight and Sozen, 1973, Spec. WS092W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,1.0,1.2238280828810177,-0.22382808288101774,0.22382808288101774
+wong90u1.txt,"Wong et al. 1990, Spec. 1",wong_1990,spiral,,,Ridge alpha10,campaign_balanced,4.7725,8.083017325710761,-3.3105173257107614,3.3105173257107614
+wong90u2.txt,"Wong et al. 1990, Spec. 2",wong_1990,spiral,,,Ridge alpha10,campaign_balanced,1.6482,6.654465800044738,-5.006265800044738,5.006265800044738
+wong90u3.txt,"Wong et al. 1990, Spec. 3",wong_1990,spiral,,,Ridge alpha10,campaign_balanced,3.7362,8.831808811893058,-5.095608811893058,5.095608811893058
+zho1007.txt,"Zhou et al. 1985, Specimen 1007",zhou_1985,rectangular,,,Ridge alpha10,campaign_balanced,1.9223,4.277281367234531,-2.354981367234531,2.354981367234531
+zho1309.txt,"Zhou et al. 1985, Specimen 1309",zhou_1985,rectangular,,,Ridge alpha10,campaign_balanced,0.9235,3.7366022830827768,-2.8131022830827765,2.8131022830827765
+zho806.txt,"Zhou et al. 1985, specimen 806",zhou_1985,rectangular,,,Ridge alpha10,campaign_balanced,1.9837,4.528802583956814,-2.5451025839568144,2.5451025839568144
+zho10408.txt,"Zhou et al. 1987, Specimen 10408",zhou_1987,rectangular,shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,2.1472100184237988,1.9516722269879252,0.19553779143587358,0.19553779143587358
+zho11408.txt,"Zhou et al. 1987, Specimen 11408",zhou_1987,rectangular,shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,2.527947254477465,1.9516722269879252,0.5762750274895398,0.5762750274895398
+zho12408.txt,"Zhou et al. 1987, Specimen 12408",zhou_1987,rectangular,shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,4.650302785627776,1.9723225567162386,2.6779802289115375,2.6779802289115375
+zho20408.txt,"Zhou et al. 1987, Specimen 20408",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,3.7060808575398663,2.226512471519108,1.4795683860207585,1.4795683860207585
+zho21408.txt,"Zhou et al. 1987, Specimen 21408",zhou_1987,rectangular,flexure,A_official_PEER_code,Ridge alpha10,campaign_balanced,1.9368637256652974,2.226512471519108,-0.2896487458538104,0.2896487458538104
+zho22309.txt,"Zhou et al. 1987, Specimen 22309",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,1.533197655486812,1.8650175771938549,-0.3318199217070428,0.3318199217070428
+zho30207.txt,"Zhou et al. 1987, Specimen 30207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,2.178170194277202,2.8681301624542117,-0.6899599681770097,0.6899599681770097
+zho31207.txt,"Zhou et al. 1987, Specimen 31207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,2.861933573635427,2.8681301624542117,-0.0061965888187844875,0.0061965888187844875
+zho32207.txt,"Zhou et al. 1987, Specimen 32207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,Ridge alpha10,campaign_balanced,3.2800346892869725,2.8897648136692746,0.3902698756176979,0.3902698756176979
+ang81u3.txt,Ang et al. 1981 Specimen 3,ang_1981,rectangular,,,ElasticNet alpha0.5,campaign_balanced,4.7163,3.869201704210786,0.8470982957892144,0.8470982957892144
+ang81u4.txt,Ang et al. 1981 Specimen 4,ang_1981,rectangular,,,ElasticNet alpha0.5,campaign_balanced,7.8981,4.083176857437316,3.8149231425626846,3.8149231425626846
+ang85u10.txt,"Ang et al. 1985, Spec. 10",ang_1985,spiral,,,ElasticNet alpha0.5,campaign_balanced,1.4253,6.398728116152592,-4.973428116152592,4.973428116152592
+ang85u12.txt,"Ang et al. 1985, Spec. 12",ang_1985,spiral,,,ElasticNet alpha0.5,campaign_balanced,2.0377,6.424955275755394,-4.387255275755394,4.387255275755394
+ang85u13.txt,"Ang et al. 1985, Spec. 13",ang_1985,spiral,,,ElasticNet alpha0.5,campaign_balanced,3.7603,6.462903575261707,-2.7026035752617066,2.7026035752617066
+ang85u16.txt,"Ang et al. 1985, Spec. 16",ang_1985,spiral,,,ElasticNet alpha0.5,campaign_balanced,4.6589,5.5179496355991855,-0.8590496355991855,0.8590496355991855
+ang85u2.txt,"Ang et al. 1985, Spec. 2",ang_1985,spiral,,,ElasticNet alpha0.5,campaign_balanced,5.3532,5.280534112578652,0.07266588742134861,0.07266588742134861
+ang85u20.txt,"Ang et al. 1985, Spec. 20",ang_1985,spiral,,,ElasticNet alpha0.5,campaign_balanced,2.3935,5.289170631522346,-2.895670631522346,2.895670631522346
+ang85u22.txt,"Ang et al. 1985, Spec. 22",ang_1985,spiral,,,ElasticNet alpha0.5,campaign_balanced,4.6791,5.398283850607712,-0.7191838506077124,0.7191838506077124
+ang85u24.txt,"Ang et al. 1985, Spec. 24",ang_1985,spiral,,,ElasticNet alpha0.5,campaign_balanced,6.4697,6.113895023341256,0.3558049766587432,0.3558049766587432
+ang85u25.txt,"Ang et al. 1985, Spec. 25",ang_1985,spiral,,,ElasticNet alpha0.5,campaign_balanced,4.2234,4.300143299332138,-0.07674329933213819,0.07674329933213819
+ang85u4.txt,"Ang et al. 1985, Spec. 4",ang_1985,spiral,,,ElasticNet alpha0.5,campaign_balanced,2.2485,5.624256729336946,-3.3757567293369464,3.3757567293369464
+ang85u6.txt,"Ang et al. 1985, Spec. 6",ang_1985,spiral,,,ElasticNet alpha0.5,campaign_balanced,0.4787,5.561866295023264,-5.083166295023264,5.083166295023264
+ang85u8.txt,"Ang et al. 1985, Spec. 8",ang_1985,spiral,,,ElasticNet alpha0.5,campaign_balanced,2.5503,6.411399276976555,-3.861099276976555,3.861099276976555
+ang85u9.txt,"Ang et al. 1985, Spec. 9",ang_1985,spiral,,,ElasticNet alpha0.5,campaign_balanced,3.699,6.466425685688336,-2.7674256856883366,2.7674256856883366
+arak1.txt,"Arakawa et al. 1987, Spec. 1",arakawa_1987,spiral,,,ElasticNet alpha0.5,campaign_balanced,5.2306,4.09028187855805,1.1403181214419496,1.1403181214419496
+arak10.txt,Arakawa et al. 1987 No.10,arakawa_1987,spiral,,,ElasticNet alpha0.5,campaign_balanced,7.149,4.945215448297652,2.2037845517023484,2.2037845517023484
+arak11.txt,"Arakawa et al. 1987, Spec. 11",arakawa_1987,spiral,,,ElasticNet alpha0.5,campaign_balanced,2.2033,3.137823445613465,-0.9345234456134648,0.9345234456134648
+arak12.txt,"Arakawa et al. 1987, Spec. 12",arakawa_1987,spiral,,,ElasticNet alpha0.5,campaign_balanced,8.6562,4.031582497909796,4.624617502090204,4.624617502090204
+arak13.txt,"Arakawa et al. 1987, Spec. 13",arakawa_1987,spiral,,,ElasticNet alpha0.5,campaign_balanced,11.0001,4.915569785078369,6.084530214921631,6.084530214921631
+arak14.txt,"Arakawa et al. 1987, Spec. 14",arakawa_1987,spiral,,,ElasticNet alpha0.5,campaign_balanced,10.625,5.663271991753843,4.961728008246157,4.961728008246157
+arak2.txt,"Arakawa et al. 1987, Spec. 2",arakawa_1987,spiral,,,ElasticNet alpha0.5,campaign_balanced,5.3967,4.979458114232985,0.41724188576701504,0.41724188576701504
+arak3.txt,"Arakawa et al. 1987, Spec. 3",arakawa_1987,spiral,,,ElasticNet alpha0.5,campaign_balanced,6.3437,3.1673562985107298,3.1763437014892704,3.1763437014892704
+arak4.txt,"Arakawa et al. 1987, Spec. 4",arakawa_1987,spiral,,,ElasticNet alpha0.5,campaign_balanced,7.6452,4.059026882929346,3.586173117070654,3.586173117070654
+arak6.txt,"Arakawa et al. 1987, Spec. 6",arakawa_1987,spiral,,,ElasticNet alpha0.5,campaign_balanced,10.1765,4.954466885727763,5.222033114272238,5.222033114272238
+arak8.txt,"Arakawa et al. 1987, Spec. 8",arakawa_1987,spiral,,,ElasticNet alpha0.5,campaign_balanced,11.3334,5.689801222510281,5.643598777489718,5.643598777489718
+arak9.txt,"Arakawa et al. 1987, Spec. 9",arakawa_1987,spiral,,,ElasticNet alpha0.5,campaign_balanced,10.3333,4.943621345105147,5.389678654894852,5.389678654894852
+arak20.txt,"Arakawa et al. 1988, Spec. 20",arakawa_1988,spiral,,,ElasticNet alpha0.5,campaign_balanced,5.2029,6.1819338727595206,-0.9790338727595209,0.9790338727595209
+arak21.txt,"Arakawa et al. 1988, Spec. 21",arakawa_1988,spiral,,,ElasticNet alpha0.5,campaign_balanced,5.6119,4.971372068168117,0.6405279318318833,0.6405279318318833
+arak22.txt,"Arakawa et al. 1988, Spec. 22",arakawa_1988,spiral,,,ElasticNet alpha0.5,campaign_balanced,8.0491,4.828115578981957,3.2209844210180423,3.2209844210180423
+arak23.txt,"Arakawa et al. 1988, Spec. 23",arakawa_1988,spiral,,,ElasticNet alpha0.5,campaign_balanced,7.5684,4.869868697303661,2.6985313026963382,2.6985313026963382
+arak24.txt,"Arakawa et al. 1988, Spec. 24",arakawa_1988,spiral,,,ElasticNet alpha0.5,campaign_balanced,8.5626,4.639664519037769,3.9229354809622308,3.9229354809622308
+arak25.txt,"Arakawa et al. 1988, Spec. 25",arakawa_1988,spiral,,,ElasticNet alpha0.5,campaign_balanced,7.0713,4.770104564567696,2.3011954354323043,2.3011954354323043
+arak26.txt,"Arakawa et al. 1988, Spec. 26",arakawa_1988,spiral,,,ElasticNet alpha0.5,campaign_balanced,7.7145,4.911362171268852,2.803137828731148,2.803137828731148
+arak27.txt,"Arakawa et al. 1988, Spec. 27",arakawa_1988,spiral,,,ElasticNet alpha0.5,campaign_balanced,6.9074,4.731796507631928,2.1756034923680723,2.1756034923680723
+arak28.txt,"Arakawa et al. 1988, Spec. 28",arakawa_1988,spiral,,,ElasticNet alpha0.5,campaign_balanced,7.7207,4.82113639548432,2.89956360451568,2.89956360451568
+at75n10.txt,"Atalay and Penzien, 1975, Spec. 10",atalay_1975,rectangular,,,ElasticNet alpha0.5,campaign_balanced,3.2199,5.230786765283768,-2.010886765283768,2.010886765283768
+at75n11.txt,"Atalay and Penzien, 1975, Spec. 11",atalay_1975,rectangular,,,ElasticNet alpha0.5,campaign_balanced,1.8967,5.228403955975902,-3.331703955975902,3.331703955975902
+at75n9.txt,"Atalay and Penzien, 1975, Spec. 9",atalay_1975,rectangular,,,ElasticNet alpha0.5,campaign_balanced,4.4825,5.249730966676263,-0.7672309666762631,0.7672309666762631
+j2spbaa1.txt,BRI No. 2 (Japan) spbaa1,bri_na,spiral,,,ElasticNet alpha0.5,campaign_balanced,8.8402,9.404135989921347,-0.5639359899213474,0.5639359899213474
+j3ws21bs.txt,BRI No. 3 (Japan) ws21bs,bri_na,spiral,,,ElasticNet alpha0.5,campaign_balanced,16.6097,11.973606376070084,4.636093623929916,4.636093623929916
+j3ws22bs.txt,BRI No. 3 (Japan) ws22bs,bri_na,spiral,,,ElasticNet alpha0.5,campaign_balanced,7.8497,5.85885057534719,1.9908494246528106,1.9908494246528106
+j3ws25bs.txt,BRI No. 3 (Japan) ws25bs,bri_na,spiral,,,ElasticNet alpha0.5,campaign_balanced,1.08,9.838443225325896,-8.758443225325896,8.758443225325896
+j3ws26bs.txt,BRI No. 3 (Japan) ws26bs,bri_na,spiral,,,ElasticNet alpha0.5,campaign_balanced,5.9486,5.441775935131153,0.5068240648688471,0.5068240648688471
+j3ws27bs.txt,BRI No. 3 (Japan) ws27bs,bri_na,spiral,,,ElasticNet alpha0.5,campaign_balanced,16.7139,10.452621300282239,6.26127869971776,6.26127869971776
+dav75u1.txt,"Davey 1975, Spec. 1",davey_1975,spiral,,,ElasticNet alpha0.5,campaign_balanced,3.3047,6.482650401271309,-3.177950401271309,3.177950401271309
+dav75u2.txt,"Davey 1975, Spec. 2",davey_1975,spiral,,,ElasticNet alpha0.5,campaign_balanced,3.4969,6.480451829842308,-2.983551829842308,2.983551829842308
+dav75u3.txt,"Davey 1975, Spec. 3",davey_1975,spiral,,,ElasticNet alpha0.5,campaign_balanced,0.4341,6.482012512981964,-6.047912512981964,6.047912512981964
+gill79s1.txt,Gill et al. 1979 Specimen 1,gill_1979,rectangular,,,ElasticNet alpha0.5,campaign_balanced,6.6101,3.9697112519673565,2.6403887480326436,2.6403887480326436
+gill79s2.txt,Gill et al. 1979 Specimen 2,gill_1979,rectangular,,,ElasticNet alpha0.5,campaign_balanced,4.9364,4.157917786046917,0.7784822139530831,0.7784822139530831
+gill79s3.txt,Gill et al. 1979 Specimen 3,gill_1979,rectangular,,,ElasticNet alpha0.5,campaign_balanced,3.0561,3.8047236201585246,-0.7486236201585248,0.7486236201585248
+gill79s4.txt,Gill et al. 1979 Specimen 4,gill_1979,rectangular,,,ElasticNet alpha0.5,campaign_balanced,3.0462,3.6650022061957195,-0.6188022061957197,0.6188022061957197
+graf01C5.txt,"Graff, 2001, C5",graff_2001,spiral,,,ElasticNet alpha0.5,campaign_balanced,14.4632,7.235535274680342,7.227664725319658,7.227664725319658
+graf01C6.txt,"graff,2001,C6",graff_2001,spiral,,,ElasticNet alpha0.5,campaign_balanced,11.6463,7.246158144466291,4.400141855533709,4.400141855533709
+graf01C7.txt,"graff,2001,c7",graff_2001,spiral,,,ElasticNet alpha0.5,campaign_balanced,12.5242,7.246158144466291,5.27804185553371,5.27804185553371
+graf01C8.txt,"graff,2001,c8",graff_2001,spiral,,,ElasticNet alpha0.5,campaign_balanced,11.5102,7.235535274680342,4.274664725319657,4.274664725319657
+mcdanielS1-2.txt,"McDaniel 1997, S1-2",mcdaniel_1997,spiral,,,ElasticNet alpha0.5,campaign_balanced,2.9972,4.875337739560932,-1.8781377395609318,1.8781377395609318
+mcdanielS1.txt,"McDaniel 1997, S1",mcdaniel_1997,spiral,,,ElasticNet alpha0.5,campaign_balanced,4.4521,4.894019097537881,-0.4419190975378813,0.4419190975378813
+moc11.txt,"Mo and Wang, 2000 Test C1-1",mo_2000,rectangular,flexure,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,7.392871384313365,4.0094498385159625,3.383421545797402,3.383421545797402
+moc12.txt,"Mo and Wang, 2000 Test C1-2",mo_2000,rectangular,flexure,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,6.624497022372445,3.9993167334989606,2.6251802888734845,2.6251802888734845
+moc13.txt,"Mo and Wang, 2000 Test C1-3",mo_2000,rectangular,flexure,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,6.228707301644677,3.945881344053671,2.2828259575910064,2.2828259575910064
+moc21.txt,"Mo and Wang, 2000 Test C2-1",mo_2000,rectangular,flexure,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,8.533179527654665,4.016439332339399,4.516740195315267,4.516740195315267
+moc22.txt,"Mo and Wang, 2000 Test C2-2",mo_2000,rectangular,flexure,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,7.212439364741844,4.0067342173681535,3.20570514737369,3.20570514737369
+moc23.txt,"Mo and Wang, 2000 Test C2-3",mo_2000,rectangular,flexure,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,6.5411798975868525,3.9600743908865144,2.581105506700338,2.581105506700338
+moc31.txt,"Mo and Wang, 2000 Test C3-1",mo_2000,rectangular,flexure,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,7.7873984484759635,4.035441872617347,3.7519565758586166,3.7519565758586166
+moc32.txt,"Mo and Wang, 2000 Test C3-2",mo_2000,rectangular,flexure,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,6.22491568296796,4.014098557279256,2.2108171256887035,2.2108171256887035
+moc33.txt,"Mo and Wang, 2000 Test C3-3",mo_2000,rectangular,flexure,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,6.291536382426202,3.9620832355321385,2.329453146894063,2.329453146894063
+10013015.txt,"Paultre, Legeron,  July-August 2000 test 10013015",paultre_2000,rectangular,,,ElasticNet alpha0.5,campaign_balanced,6.6068,6.244890021710201,0.3619099782897992,0.3619099782897992
+10013025.txt,"Paultre, Legeron,  July-August 2000 test 10013025",paultre_2000,rectangular,,,ElasticNet alpha0.5,campaign_balanced,5.2756,6.156330295979089,-0.880730295979089,0.880730295979089
+10013040.txt,"Paultre, Legeron,  July-August 2000 test 10013040",paultre_2000,rectangular,,,ElasticNet alpha0.5,campaign_balanced,2.7538,6.1572852808717915,-3.4034852808717915,3.4034852808717915
+1006025.txt,"Paultre, Legeron,  July-August 2000 test 1006025",paultre_2000,rectangular,,,ElasticNet alpha0.5,campaign_balanced,3.4031,6.065898659810323,-2.662798659810323,2.662798659810323
+1006040.txt,"Paultre, Legeron,  July-August 2000 test 1006040",paultre_2000,rectangular,,,ElasticNet alpha0.5,campaign_balanced,3.221,6.025667051269298,-2.8046670512692975,2.8046670512692975
+1005540.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1005540",paultre_2001,rectangular,,,ElasticNet alpha0.5,campaign_balanced,6.2914,4.639223074282582,1.6521769257174181,1.6521769257174181
+1006052.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1006052",paultre_2001,rectangular,,,ElasticNet alpha0.5,campaign_balanced,4.0013,4.5057831100079,-0.5044831100079001,0.5044831100079001
+1206040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1206040",paultre_2001,rectangular,,,ElasticNet alpha0.5,campaign_balanced,6.4793,4.636279947789862,1.8430200522101385,1.8430200522101385
+806040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 806040",paultre_2001,rectangular,,,ElasticNet alpha0.5,campaign_balanced,9.5589,4.5250770644146625,5.033822935585337,5.033822935585337
+Pujol_10-2-2S.txt,"Pujol 2002, No. 10-2-2.25S",pujol_2002,rectangular,,,ElasticNet alpha0.5,campaign_balanced,0.5161,3.703990482963265,-3.1878904829632653,3.1878904829632653
+Pujol_10-3-1.5N.txt,"Pujol 2002, No. 10-3-1.5N",pujol_2002,rectangular,,,ElasticNet alpha0.5,campaign_balanced,0.9843,3.668596259307768,-2.684296259307768,2.684296259307768
+sod01C1.txt,"Soderstrom, 2001,C1",soderstrom_2001,spiral,,,ElasticNet alpha0.5,campaign_balanced,9.0167,8.181169065322447,0.8355309346775535,0.8355309346775535
+sod01C2.txt,"Soderstrom, 2001,C2",soderstrom_2001,spiral,,,ElasticNet alpha0.5,campaign_balanced,11.9756,8.191160627976545,3.7844393720234546,3.7844393720234546
+sod01C3.txt,"Soderstrom, 2001,C3",soderstrom_2001,spiral,,,ElasticNet alpha0.5,campaign_balanced,12.896,8.516103370716435,4.379896629283566,4.379896629283566
+sod01C4.txt,"Soderstrom, 2001,C4",soderstrom_2001,spiral,,,ElasticNet alpha0.5,campaign_balanced,1.5418,8.446297675655664,-6.904497675655664,6.904497675655664
+ws033ae.txt,"Wight and Sozen, 1973, spec. WS033AE",wight_1973,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,0.9098243948742287,1.8582589337821283,-0.9484345389078995,0.9484345389078995
+ws033aw.txt,"Wight and Sozen, 1973, Spec. WS033AW",wight_1973,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,0.9437489207390779,1.8582589337821283,-0.9145100130430504,0.9145100130430504
+ws048e.txt,"Wight and Sozen, 1973, Spec. WS048E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,4.315913452263704,1.7637995527487536,2.5521138995149504,2.5521138995149504
+ws048w.txt,"Wight and Sozen, 1973, Spec. WS048W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,4.301484652518445,1.7637995527487536,2.5376850997696914,2.5376850997696914
+ws033e.txt,"Wight and Soze, 1973, Spec. WS033E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,3.02754576150702,1.855334391853253,1.172211369653767,1.172211369653767
+ws033w.txt,"Wight and Sozen, 1973, Spec. WS033W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,2.1537689359372147,1.855334391853253,0.29843454408396175,0.29843454408396175
+ws25033e.txt,"Wight and Sozen, 1973, Spec. WS25033E",wight_1973,rectangular,shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,2.3725858570677087,1.9144066480068953,0.45817920906081344,0.45817920906081344
+ws25033w.txt,"Wight and Sozen, 1973, Spec. WS25033W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,2.036766851473592,1.9144066480068953,0.12236020346669685,0.12236020346669685
+ws067e.txt,"Wight and Sozen, 1973, Spec. WS067E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,0.9825090052646163,1.8600130612351604,-0.8775040559705442,0.8775040559705442
+ws067w.txt,"Wight and Sozen, 1973, Spec. WS067W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,1.2094760733875543,1.8600130612351604,-0.6505369878476062,0.6505369878476062
+ws147e.txt,"Wight and Soze, 1973, Spec. WS147E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,0.9753180215455945,1.8750512227059546,-0.89973320116036,0.89973320116036
+ws147w.txt,"Wight and Sozen, 1973, Spec. WS147W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,0.994747160877446,1.8750512227059546,-0.8803040618285086,0.8803040618285086
+ws092e.txt,"Wight and Sozen, 1973, Spec. WS092E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,0.9867403526951048,1.8646249370507126,-0.8778845843556078,0.8778845843556078
+ws092w.txt,"Wight and Sozen, 1973, Spec. WS092W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,1.0,1.8646249370507126,-0.8646249370507126,0.8646249370507126
+wong90u1.txt,"Wong et al. 1990, Spec. 1",wong_1990,spiral,,,ElasticNet alpha0.5,campaign_balanced,4.7725,7.243278373221265,-2.4707783732212647,2.4707783732212647
+wong90u2.txt,"Wong et al. 1990, Spec. 2",wong_1990,spiral,,,ElasticNet alpha0.5,campaign_balanced,1.6482,5.527873935878825,-3.8796739358788246,3.8796739358788246
+wong90u3.txt,"Wong et al. 1990, Spec. 3",wong_1990,spiral,,,ElasticNet alpha0.5,campaign_balanced,3.7362,7.425683289224095,-3.6894832892240945,3.6894832892240945
+zho1007.txt,"Zhou et al. 1985, Specimen 1007",zhou_1985,rectangular,,,ElasticNet alpha0.5,campaign_balanced,1.9223,4.092462901255484,-2.170162901255484,2.170162901255484
+zho1309.txt,"Zhou et al. 1985, Specimen 1309",zhou_1985,rectangular,,,ElasticNet alpha0.5,campaign_balanced,0.9235,4.013880650762438,-3.0903806507624383,3.0903806507624383
+zho806.txt,"Zhou et al. 1985, specimen 806",zhou_1985,rectangular,,,ElasticNet alpha0.5,campaign_balanced,1.9837,4.105821411123171,-2.122121411123171,2.122121411123171
+zho10408.txt,"Zhou et al. 1987, Specimen 10408",zhou_1987,rectangular,shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,2.1472100184237988,2.9785475873437783,-0.8313375689199796,0.8313375689199796
+zho11408.txt,"Zhou et al. 1987, Specimen 11408",zhou_1987,rectangular,shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,2.527947254477465,2.9785475873437783,-0.4506003328663133,0.4506003328663133
+zho12408.txt,"Zhou et al. 1987, Specimen 12408",zhou_1987,rectangular,shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,4.650302785627776,2.9991359783869287,1.6511668072408474,1.6511668072408474
+zho20408.txt,"Zhou et al. 1987, Specimen 20408",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,3.7060808575398663,3.161927988969494,0.5441528685703725,0.5441528685703725
+zho21408.txt,"Zhou et al. 1987, Specimen 21408",zhou_1987,rectangular,flexure,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,1.9368637256652974,3.161927988969494,-1.2250642633041964,1.2250642633041964
+zho22309.txt,"Zhou et al. 1987, Specimen 22309",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,1.533197655486812,3.0323719724592886,-1.4991743169724765,1.4991743169724765
+zho30207.txt,"Zhou et al. 1987, Specimen 30207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,2.178170194277202,3.537787785771135,-1.359617591493933,1.359617591493933
+zho31207.txt,"Zhou et al. 1987, Specimen 31207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,2.861933573635427,3.537787785771135,-0.6758542121357078,0.6758542121357078
+zho32207.txt,"Zhou et al. 1987, Specimen 32207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,ElasticNet alpha0.5,campaign_balanced,3.2800346892869725,3.5575329823213213,-0.2774982930343488,0.2774982930343488
+ang81u3.txt,Ang et al. 1981 Specimen 3,ang_1981,rectangular,,,HistGBDT regularized,campaign_balanced,4.7163,3.6179280415802126,1.0983719584197877,1.0983719584197877
+ang81u4.txt,Ang et al. 1981 Specimen 4,ang_1981,rectangular,,,HistGBDT regularized,campaign_balanced,7.8981,4.970006254757122,2.9280937452428786,2.9280937452428786
+ang85u10.txt,"Ang et al. 1985, Spec. 10",ang_1985,spiral,,,HistGBDT regularized,campaign_balanced,1.4253,6.646284473518893,-5.220984473518893,5.220984473518893
+ang85u12.txt,"Ang et al. 1985, Spec. 12",ang_1985,spiral,,,HistGBDT regularized,campaign_balanced,2.0377,5.276142189826712,-3.2384421898267117,3.2384421898267117
+ang85u13.txt,"Ang et al. 1985, Spec. 13",ang_1985,spiral,,,HistGBDT regularized,campaign_balanced,3.7603,4.578858828176217,-0.8185588281762168,0.8185588281762168
+ang85u16.txt,"Ang et al. 1985, Spec. 16",ang_1985,spiral,,,HistGBDT regularized,campaign_balanced,4.6589,3.4999831099380536,1.1589168900619464,1.1589168900619464
+ang85u2.txt,"Ang et al. 1985, Spec. 2",ang_1985,spiral,,,HistGBDT regularized,campaign_balanced,5.3532,4.056543924585088,1.2966560754149121,1.2966560754149121
+ang85u20.txt,"Ang et al. 1985, Spec. 20",ang_1985,spiral,,,HistGBDT regularized,campaign_balanced,2.3935,4.321655787403555,-1.9281557874035546,1.9281557874035546
+ang85u22.txt,"Ang et al. 1985, Spec. 22",ang_1985,spiral,,,HistGBDT regularized,campaign_balanced,4.6791,4.90448254570254,-0.2253825457025398,0.2253825457025398
+ang85u24.txt,"Ang et al. 1985, Spec. 24",ang_1985,spiral,,,HistGBDT regularized,campaign_balanced,6.4697,5.648790820509766,0.8209091794902337,0.8209091794902337
+ang85u25.txt,"Ang et al. 1985, Spec. 25",ang_1985,spiral,,,HistGBDT regularized,campaign_balanced,4.2234,4.056543924585088,0.16685607541491176,0.16685607541491176
+ang85u4.txt,"Ang et al. 1985, Spec. 4",ang_1985,spiral,,,HistGBDT regularized,campaign_balanced,2.2485,5.066454385337546,-2.817954385337546,2.817954385337546
+ang85u6.txt,"Ang et al. 1985, Spec. 6",ang_1985,spiral,,,HistGBDT regularized,campaign_balanced,0.4787,5.066454385337546,-4.587754385337546,4.587754385337546
+ang85u8.txt,"Ang et al. 1985, Spec. 8",ang_1985,spiral,,,HistGBDT regularized,campaign_balanced,2.5503,6.492941103407772,-3.942641103407772,3.942641103407772
+ang85u9.txt,"Ang et al. 1985, Spec. 9",ang_1985,spiral,,,HistGBDT regularized,campaign_balanced,3.699,6.646284473518893,-2.947284473518893,2.947284473518893
+arak1.txt,"Arakawa et al. 1987, Spec. 1",arakawa_1987,spiral,,,HistGBDT regularized,campaign_balanced,5.2306,4.640889003777403,0.589710996222597,0.589710996222597
+arak10.txt,Arakawa et al. 1987 No.10,arakawa_1987,spiral,,,HistGBDT regularized,campaign_balanced,7.149,5.06363343174646,2.08536656825354,2.08536656825354
+arak11.txt,"Arakawa et al. 1987, Spec. 11",arakawa_1987,spiral,,,HistGBDT regularized,campaign_balanced,2.2033,6.156436122353008,-3.953136122353008,3.953136122353008
+arak12.txt,"Arakawa et al. 1987, Spec. 12",arakawa_1987,spiral,,,HistGBDT regularized,campaign_balanced,8.6562,5.924843989964789,2.731356010035211,2.731356010035211
+arak13.txt,"Arakawa et al. 1987, Spec. 13",arakawa_1987,spiral,,,HistGBDT regularized,campaign_balanced,11.0001,6.929149131439146,4.070950868560854,4.070950868560854
+arak14.txt,"Arakawa et al. 1987, Spec. 14",arakawa_1987,spiral,,,HistGBDT regularized,campaign_balanced,10.625,7.211958129888136,3.413041870111864,3.413041870111864
+arak2.txt,"Arakawa et al. 1987, Spec. 2",arakawa_1987,spiral,,,HistGBDT regularized,campaign_balanced,5.3967,5.9168053059268555,-0.5201053059268554,0.5201053059268554
+arak3.txt,"Arakawa et al. 1987, Spec. 3",arakawa_1987,spiral,,,HistGBDT regularized,campaign_balanced,6.3437,4.290920422660323,2.0527795773396775,2.0527795773396775
+arak4.txt,"Arakawa et al. 1987, Spec. 4",arakawa_1987,spiral,,,HistGBDT regularized,campaign_balanced,7.6452,3.922891188797745,3.722308811202255,3.722308811202255
+arak6.txt,"Arakawa et al. 1987, Spec. 6",arakawa_1987,spiral,,,HistGBDT regularized,campaign_balanced,10.1765,5.2223929974440395,4.954107002555961,4.954107002555961
+arak8.txt,"Arakawa et al. 1987, Spec. 8",arakawa_1987,spiral,,,HistGBDT regularized,campaign_balanced,11.3334,5.252376279045051,6.081023720954948,6.081023720954948
+arak9.txt,"Arakawa et al. 1987, Spec. 9",arakawa_1987,spiral,,,HistGBDT regularized,campaign_balanced,10.3333,5.06363343174646,5.269666568253539,5.269666568253539
+arak20.txt,"Arakawa et al. 1988, Spec. 20",arakawa_1988,spiral,,,HistGBDT regularized,campaign_balanced,5.2029,9.46388140855307,-4.26098140855307,4.26098140855307
+arak21.txt,"Arakawa et al. 1988, Spec. 21",arakawa_1988,spiral,,,HistGBDT regularized,campaign_balanced,5.6119,5.972946371461812,-0.3610463714618115,0.3610463714618115
+arak22.txt,"Arakawa et al. 1988, Spec. 22",arakawa_1988,spiral,,,HistGBDT regularized,campaign_balanced,8.0491,6.593879392529517,1.4552206074704825,1.4552206074704825
+arak23.txt,"Arakawa et al. 1988, Spec. 23",arakawa_1988,spiral,,,HistGBDT regularized,campaign_balanced,7.5684,5.43165028456204,2.1367497154379596,2.1367497154379596
+arak24.txt,"Arakawa et al. 1988, Spec. 24",arakawa_1988,spiral,,,HistGBDT regularized,campaign_balanced,8.5626,6.495590491515238,2.0670095084847615,2.0670095084847615
+arak25.txt,"Arakawa et al. 1988, Spec. 25",arakawa_1988,spiral,,,HistGBDT regularized,campaign_balanced,7.0713,6.710663832492997,0.36063616750700334,0.36063616750700334
+arak26.txt,"Arakawa et al. 1988, Spec. 26",arakawa_1988,spiral,,,HistGBDT regularized,campaign_balanced,7.7145,6.495590491515238,1.2189095084847619,1.2189095084847619
+arak27.txt,"Arakawa et al. 1988, Spec. 27",arakawa_1988,spiral,,,HistGBDT regularized,campaign_balanced,6.9074,8.692103444202896,-1.7847034442028962,1.7847034442028962
+arak28.txt,"Arakawa et al. 1988, Spec. 28",arakawa_1988,spiral,,,HistGBDT regularized,campaign_balanced,7.7207,5.906119546487796,1.814580453512204,1.814580453512204
+at75n10.txt,"Atalay and Penzien, 1975, Spec. 10",atalay_1975,rectangular,,,HistGBDT regularized,campaign_balanced,3.2199,4.763828078423666,-1.543928078423666,1.543928078423666
+at75n11.txt,"Atalay and Penzien, 1975, Spec. 11",atalay_1975,rectangular,,,HistGBDT regularized,campaign_balanced,1.8967,4.922302593043659,-3.0256025930436588,3.0256025930436588
+at75n9.txt,"Atalay and Penzien, 1975, Spec. 9",atalay_1975,rectangular,,,HistGBDT regularized,campaign_balanced,4.4825,4.884102878479707,-0.4016028784797072,0.4016028784797072
+j2spbaa1.txt,BRI No. 2 (Japan) spbaa1,bri_na,spiral,,,HistGBDT regularized,campaign_balanced,8.8402,9.330371880833955,-0.49017188083395524,0.49017188083395524
+j3ws21bs.txt,BRI No. 3 (Japan) ws21bs,bri_na,spiral,,,HistGBDT regularized,campaign_balanced,16.6097,9.427360320551458,7.182339679448543,7.182339679448543
+j3ws22bs.txt,BRI No. 3 (Japan) ws22bs,bri_na,spiral,,,HistGBDT regularized,campaign_balanced,7.8497,6.349713488069635,1.4999865119303655,1.4999865119303655
+j3ws25bs.txt,BRI No. 3 (Japan) ws25bs,bri_na,spiral,,,HistGBDT regularized,campaign_balanced,1.08,9.40590756406559,-8.32590756406559,8.32590756406559
+j3ws26bs.txt,BRI No. 3 (Japan) ws26bs,bri_na,spiral,,,HistGBDT regularized,campaign_balanced,5.9486,5.520647205589124,0.4279527944108761,0.4279527944108761
+j3ws27bs.txt,BRI No. 3 (Japan) ws27bs,bri_na,spiral,,,HistGBDT regularized,campaign_balanced,16.7139,8.8331889810755,7.880711018924499,7.880711018924499
+dav75u1.txt,"Davey 1975, Spec. 1",davey_1975,spiral,,,HistGBDT regularized,campaign_balanced,3.3047,6.281603109156114,-2.976903109156114,2.976903109156114
+dav75u2.txt,"Davey 1975, Spec. 2",davey_1975,spiral,,,HistGBDT regularized,campaign_balanced,3.4969,6.281603109156114,-2.784703109156114,2.784703109156114
+dav75u3.txt,"Davey 1975, Spec. 3",davey_1975,spiral,,,HistGBDT regularized,campaign_balanced,0.4341,6.281603109156114,-5.847503109156114,5.847503109156114
+gill79s1.txt,Gill et al. 1979 Specimen 1,gill_1979,rectangular,,,HistGBDT regularized,campaign_balanced,6.6101,5.475925034117232,1.1341749658827682,1.1341749658827682
+gill79s2.txt,Gill et al. 1979 Specimen 2,gill_1979,rectangular,,,HistGBDT regularized,campaign_balanced,4.9364,5.8685044472040575,-0.9321044472040576,0.9321044472040576
+gill79s3.txt,Gill et al. 1979 Specimen 3,gill_1979,rectangular,,,HistGBDT regularized,campaign_balanced,3.0561,5.026247338282784,-1.9701473382827839,1.9701473382827839
+gill79s4.txt,Gill et al. 1979 Specimen 4,gill_1979,rectangular,,,HistGBDT regularized,campaign_balanced,3.0462,5.026247338282784,-1.980047338282784,1.980047338282784
+graf01C5.txt,"Graff, 2001, C5",graff_2001,spiral,,,HistGBDT regularized,campaign_balanced,14.4632,5.7650724283957615,8.698127571604239,8.698127571604239
+graf01C6.txt,"graff,2001,C6",graff_2001,spiral,,,HistGBDT regularized,campaign_balanced,11.6463,6.441106871132349,5.205193128867651,5.205193128867651
+graf01C7.txt,"graff,2001,c7",graff_2001,spiral,,,HistGBDT regularized,campaign_balanced,12.5242,6.441106871132349,6.0830931288676515,6.0830931288676515
+graf01C8.txt,"graff,2001,c8",graff_2001,spiral,,,HistGBDT regularized,campaign_balanced,11.5102,5.7650724283957615,5.745127571604238,5.745127571604238
+mcdanielS1-2.txt,"McDaniel 1997, S1-2",mcdaniel_1997,spiral,,,HistGBDT regularized,campaign_balanced,2.9972,5.434708416683671,-2.4375084166836714,2.4375084166836714
+mcdanielS1.txt,"McDaniel 1997, S1",mcdaniel_1997,spiral,,,HistGBDT regularized,campaign_balanced,4.4521,5.07338128493189,-0.6212812849318903,0.6212812849318903
+moc11.txt,"Mo and Wang, 2000 Test C1-1",mo_2000,rectangular,flexure,A_official_PEER_code,HistGBDT regularized,campaign_balanced,7.392871384313365,3.2502273038246274,4.142644080488737,4.142644080488737
+moc12.txt,"Mo and Wang, 2000 Test C1-2",mo_2000,rectangular,flexure,A_official_PEER_code,HistGBDT regularized,campaign_balanced,6.624497022372445,3.5179466529327463,3.1065503694396988,3.1065503694396988
+moc13.txt,"Mo and Wang, 2000 Test C1-3",mo_2000,rectangular,flexure,A_official_PEER_code,HistGBDT regularized,campaign_balanced,6.228707301644677,4.8479801468939465,1.3807271547507307,1.3807271547507307
+moc21.txt,"Mo and Wang, 2000 Test C2-1",mo_2000,rectangular,flexure,A_official_PEER_code,HistGBDT regularized,campaign_balanced,8.533179527654665,3.2502273038246274,5.282952223830038,5.282952223830038
+moc22.txt,"Mo and Wang, 2000 Test C2-2",mo_2000,rectangular,flexure,A_official_PEER_code,HistGBDT regularized,campaign_balanced,7.212439364741844,3.5179466529327463,3.6944927118090973,3.6944927118090973
+moc23.txt,"Mo and Wang, 2000 Test C2-3",mo_2000,rectangular,flexure,A_official_PEER_code,HistGBDT regularized,campaign_balanced,6.5411798975868525,4.8479801468939465,1.693199750692906,1.693199750692906
+moc31.txt,"Mo and Wang, 2000 Test C3-1",mo_2000,rectangular,flexure,A_official_PEER_code,HistGBDT regularized,campaign_balanced,7.7873984484759635,3.2502273038246274,4.537171144651336,4.537171144651336
+moc32.txt,"Mo and Wang, 2000 Test C3-2",mo_2000,rectangular,flexure,A_official_PEER_code,HistGBDT regularized,campaign_balanced,6.22491568296796,3.5179466529327463,2.7069690300352134,2.7069690300352134
+moc33.txt,"Mo and Wang, 2000 Test C3-3",mo_2000,rectangular,flexure,A_official_PEER_code,HistGBDT regularized,campaign_balanced,6.291536382426202,4.8479801468939465,1.443556235532255,1.443556235532255
+10013015.txt,"Paultre, Legeron,  July-August 2000 test 10013015",paultre_2000,rectangular,,,HistGBDT regularized,campaign_balanced,6.6068,5.5286837016642485,1.0781162983357513,1.0781162983357513
+10013025.txt,"Paultre, Legeron,  July-August 2000 test 10013025",paultre_2000,rectangular,,,HistGBDT regularized,campaign_balanced,5.2756,5.692217863198723,-0.41661786319872274,0.41661786319872274
+10013040.txt,"Paultre, Legeron,  July-August 2000 test 10013040",paultre_2000,rectangular,,,HistGBDT regularized,campaign_balanced,2.7538,5.547781450411807,-2.793981450411807,2.793981450411807
+1006025.txt,"Paultre, Legeron,  July-August 2000 test 1006025",paultre_2000,rectangular,,,HistGBDT regularized,campaign_balanced,3.4031,5.692217863198723,-2.289117863198723,2.289117863198723
+1006040.txt,"Paultre, Legeron,  July-August 2000 test 1006040",paultre_2000,rectangular,,,HistGBDT regularized,campaign_balanced,3.221,5.547781450411807,-2.326781450411807,2.326781450411807
+1005540.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1005540",paultre_2001,rectangular,,,HistGBDT regularized,campaign_balanced,6.2914,3.23322819777896,3.0581718022210405,3.0581718022210405
+1006052.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1006052",paultre_2001,rectangular,,,HistGBDT regularized,campaign_balanced,4.0013,3.23322819777896,0.7680718022210398,0.7680718022210398
+1206040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 1206040",paultre_2001,rectangular,,,HistGBDT regularized,campaign_balanced,6.4793,3.23322819777896,3.2460718022210404,3.2460718022210404
+806040.txt,"Paultre, Legeron, Mongequ, July-August 2001 test 806040",paultre_2001,rectangular,,,HistGBDT regularized,campaign_balanced,9.5589,3.23322819777896,6.32567180222104,6.32567180222104
+Pujol_10-2-2S.txt,"Pujol 2002, No. 10-2-2.25S",pujol_2002,rectangular,,,HistGBDT regularized,campaign_balanced,0.5161,2.950808257796829,-2.434708257796829,2.434708257796829
+Pujol_10-3-1.5N.txt,"Pujol 2002, No. 10-3-1.5N",pujol_2002,rectangular,,,HistGBDT regularized,campaign_balanced,0.9843,3.0539250175630026,-2.069625017563003,2.069625017563003
+sod01C1.txt,"Soderstrom, 2001,C1",soderstrom_2001,spiral,,,HistGBDT regularized,campaign_balanced,9.0167,8.81851810980593,0.1981818901940695,0.1981818901940695
+sod01C2.txt,"Soderstrom, 2001,C2",soderstrom_2001,spiral,,,HistGBDT regularized,campaign_balanced,11.9756,8.81851810980593,3.1570818901940694,3.1570818901940694
+sod01C3.txt,"Soderstrom, 2001,C3",soderstrom_2001,spiral,,,HistGBDT regularized,campaign_balanced,12.896,8.81851810980593,4.07748189019407,4.07748189019407
+sod01C4.txt,"Soderstrom, 2001,C4",soderstrom_2001,spiral,,,HistGBDT regularized,campaign_balanced,1.5418,12.145338252486187,-10.603538252486187,10.603538252486187
+ws033ae.txt,"Wight and Sozen, 1973, spec. WS033AE",wight_1973,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,0.9098243948742287,4.492353939794224,-3.5825295449199954,3.5825295449199954
+ws033aw.txt,"Wight and Sozen, 1973, Spec. WS033AW",wight_1973,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,0.9437489207390779,4.492353939794224,-3.548605019055146,3.548605019055146
+ws048e.txt,"Wight and Sozen, 1973, Spec. WS048E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,4.315913452263704,4.7941969241007145,-0.4782834718370106,0.4782834718370106
+ws048w.txt,"Wight and Sozen, 1973, Spec. WS048W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,4.301484652518445,4.7941969241007145,-0.4927122715822696,0.4927122715822696
+ws033e.txt,"Wight and Soze, 1973, Spec. WS033E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,3.02754576150702,4.492353939794224,-1.4648081782872042,1.4648081782872042
+ws033w.txt,"Wight and Sozen, 1973, Spec. WS033W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,2.1537689359372147,4.492353939794224,-2.3385850038570095,2.3385850038570095
+ws25033e.txt,"Wight and Sozen, 1973, Spec. WS25033E",wight_1973,rectangular,shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,2.3725858570677087,3.5626409397474617,-1.190055082679753,1.190055082679753
+ws25033w.txt,"Wight and Sozen, 1973, Spec. WS25033W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,2.036766851473592,3.5626409397474617,-1.5258740882738695,1.5258740882738695
+ws067e.txt,"Wight and Sozen, 1973, Spec. WS067E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,0.9825090052646163,4.492353939794224,-3.509844934529608,3.509844934529608
+ws067w.txt,"Wight and Sozen, 1973, Spec. WS067W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,1.2094760733875543,4.492353939794224,-3.28287786640667,3.28287786640667
+ws147e.txt,"Wight and Soze, 1973, Spec. WS147E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,0.9753180215455945,4.492353939794224,-3.51703591824863,3.51703591824863
+ws147w.txt,"Wight and Sozen, 1973, Spec. WS147W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,0.994747160877446,4.492353939794224,-3.4976067789167784,3.4976067789167784
+ws092e.txt,"Wight and Sozen, 1973, Spec. WS092E",wight_1973,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,0.9867403526951048,4.492353939794224,-3.5056135870991194,3.5056135870991194
+ws092w.txt,"Wight and Sozen, 1973, Spec. WS092W",wight_1973,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,1.0,4.492353939794224,-3.4923539397942243,3.4923539397942243
+wong90u1.txt,"Wong et al. 1990, Spec. 1",wong_1990,spiral,,,HistGBDT regularized,campaign_balanced,4.7725,9.031610466095943,-4.259110466095943,4.259110466095943
+wong90u2.txt,"Wong et al. 1990, Spec. 2",wong_1990,spiral,,,HistGBDT regularized,campaign_balanced,1.6482,4.623637732645963,-2.975437732645963,2.975437732645963
+wong90u3.txt,"Wong et al. 1990, Spec. 3",wong_1990,spiral,,,HistGBDT regularized,campaign_balanced,3.7362,9.61899173337669,-5.88279173337669,5.88279173337669
+zho1007.txt,"Zhou et al. 1985, Specimen 1007",zhou_1985,rectangular,,,HistGBDT regularized,campaign_balanced,1.9223,2.3529006932136505,-0.4306006932136506,0.4306006932136506
+zho1309.txt,"Zhou et al. 1985, Specimen 1309",zhou_1985,rectangular,,,HistGBDT regularized,campaign_balanced,0.9235,2.377972833428592,-1.4544728334285921,1.4544728334285921
+zho806.txt,"Zhou et al. 1985, specimen 806",zhou_1985,rectangular,,,HistGBDT regularized,campaign_balanced,1.9837,2.377972833428592,-0.3942728334285921,0.3942728334285921
+zho10408.txt,"Zhou et al. 1987, Specimen 10408",zhou_1987,rectangular,shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,2.1472100184237988,3.1268539447119688,-0.97964392628817,0.97964392628817
+zho11408.txt,"Zhou et al. 1987, Specimen 11408",zhou_1987,rectangular,shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,2.527947254477465,3.1268539447119688,-0.5989066902345037,0.5989066902345037
+zho12408.txt,"Zhou et al. 1987, Specimen 12408",zhou_1987,rectangular,shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,4.650302785627776,3.1268539447119688,1.5234488409158073,1.5234488409158073
+zho20408.txt,"Zhou et al. 1987, Specimen 20408",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,3.7060808575398663,3.1268539447119688,0.5792269128278975,0.5792269128278975
+zho21408.txt,"Zhou et al. 1987, Specimen 21408",zhou_1987,rectangular,flexure,A_official_PEER_code,HistGBDT regularized,campaign_balanced,1.9368637256652974,3.1268539447119688,-1.1899902190466713,1.1899902190466713
+zho22309.txt,"Zhou et al. 1987, Specimen 22309",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,1.533197655486812,3.1480104132645095,-1.6148127577776974,1.6148127577776974
+zho30207.txt,"Zhou et al. 1987, Specimen 30207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,2.178170194277202,2.8616753919506217,-0.6835051976734197,0.6835051976734197
+zho31207.txt,"Zhou et al. 1987, Specimen 31207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,2.861933573635427,2.8616753919506217,0.00025818168480551407,0.00025818168480551407
+zho32207.txt,"Zhou et al. 1987, Specimen 32207",zhou_1987,rectangular,flexure-shear,A_official_PEER_code,HistGBDT regularized,campaign_balanced,3.2800346892869725,2.8616753919506217,0.4183592973363508,0.4183592973363508
