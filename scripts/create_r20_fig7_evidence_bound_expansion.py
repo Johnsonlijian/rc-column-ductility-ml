@@ -237,7 +237,7 @@ def main() -> None:
         fontsize=7.4,
         color=PALETTE["muted"],
     )
-    out_base = FIG_DIR / "Fig7_Evidence_Bound_Expansion_redesign"
+    out_base = FIG_DIR / "Fig7_Evidence_Ceiling_redesign"
     for ext in ("png", "pdf", "svg"):
         fig.savefig(out_base.with_suffix(f".{ext}"), bbox_inches="tight")
     plt.close(fig)
