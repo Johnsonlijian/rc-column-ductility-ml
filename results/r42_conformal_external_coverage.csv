@@ -1,0 +1,5 @@
+model,weighting,alpha,calibration_variant,margin_q,n_external,covered_fraction,per_family_coverage
+ElasticNet alpha0.5,campaign_balanced,0.1,specimen_level,4.044549253053313,32,1.0,"{""mo_2000"": 1.0, ""wight_1973"": 1.0, ""zhou_1987"": 1.0}"
+ElasticNet alpha0.5,campaign_balanced,0.1,campaign_level_max,9.015891696739649,32,1.0,"{""mo_2000"": 1.0, ""wight_1973"": 1.0, ""zhou_1987"": 1.0}"
+ElasticNet alpha0.5,campaign_balanced,0.25,specimen_level,3.0536451185576565,32,1.0,"{""mo_2000"": 1.0, ""wight_1973"": 1.0, ""zhou_1987"": 1.0}"
+ElasticNet alpha0.5,campaign_balanced,0.25,campaign_level_max,5.353592682552795,32,1.0,"{""mo_2000"": 1.0, ""wight_1973"": 1.0, ""zhou_1987"": 1.0}"

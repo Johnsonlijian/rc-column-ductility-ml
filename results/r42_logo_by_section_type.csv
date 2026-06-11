@@ -1,0 +1,5 @@
+model,weighting,section_type,n,logo_R2,logo_MAE
+ElasticNet alpha0.5,campaign_balanced,rectangular,55,0.1906800719067392,1.771204988365926
+ElasticNet alpha0.5,campaign_balanced,spiral,56,0.08379201662255897,3.241565137177377
+Lasso alpha1,campaign_balanced,rectangular,55,0.03120056771358204,2.05039791889993
+Lasso alpha1,campaign_balanced,spiral,56,0.12731297896843075,3.0840490913474787

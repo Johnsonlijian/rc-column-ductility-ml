@@ -1,0 +1,13 @@
+yield_rule,model,weighting,n,sources,logo_R2,logo_MAE
+yield-60,ElasticNet alpha0.5,campaign_balanced,79,16,-0.0239636290389571,3.5764547371847786
+yield-60,Lasso alpha1,campaign_balanced,79,16,0.054791352969405516,3.4587261904495734
+yield-60,Dummy mean,campaign_balanced,79,16,-0.09329266072878362,3.681776659598255
+yield-60,HistGBDT naive,specimen_weighted,79,16,-0.289226475411531,3.9427905909627055
+yield-70,ElasticNet alpha0.5,campaign_balanced,79,16,0.12250895871534484,2.955737098106796
+yield-70,Lasso alpha1,campaign_balanced,79,16,0.20159104991402266,2.765354021709204
+yield-70,Dummy mean,campaign_balanced,79,16,-0.10202590157603275,3.1326816764037644
+yield-70,HistGBDT naive,specimen_weighted,79,16,-0.13294834914341336,3.250636401377575
+yield-80,ElasticNet alpha0.5,campaign_balanced,79,16,-0.18379561511495623,2.6584536761589073
+yield-80,Lasso alpha1,campaign_balanced,79,16,-0.14922701681746764,2.5169591509315428
+yield-80,Dummy mean,campaign_balanced,79,16,-0.11209662672681886,2.475138192397851
+yield-80,HistGBDT naive,specimen_weighted,79,16,-0.28702521996887764,2.6749626931104604

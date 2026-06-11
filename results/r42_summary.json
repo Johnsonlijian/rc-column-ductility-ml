@@ -1,0 +1,65 @@
+{
+  "date": "2026-06-11",
+  "dataset_rows": 111,
+  "dataset_sources": 19,
+  "applicability_gate": {
+    "gate_threshold_p90": 3.407260949378662,
+    "inside_campaigns": 17,
+    "outside_campaigns": 2,
+    "inside_median_MAE": 2.4608883210470314,
+    "outside_median_MAE": 2.4731329616427513,
+    "spearman_distance_vs_MAE": -0.2798077500980119
+  },
+  "paired_bootstrap": [
+    {
+      "model": "ElasticNet alpha0.5",
+      "weighting": "campaign_balanced",
+      "n_boot_effective": 2000,
+      "model_R2_mean": 0.19145415797046872,
+      "model_R2_CI95": [
+        -0.17693598448689402,
+        0.4425159616764073
+      ],
+      "model_MAE_mean": 2.516100725440541,
+      "model_MAE_CI95": [
+        1.935393761137019,
+        3.1062368623108316
+      ],
+      "delta_R2_vs_dummy_mean": 0.32335441964850825,
+      "delta_R2_vs_dummy_CI95": [
+        -0.027485502250674147,
+        0.5999762790167735
+      ],
+      "delta_MAE_vs_dummy_mean": -0.48869396420059824,
+      "delta_MAE_vs_dummy_CI95": [
+        -1.171988668392196,
+        0.13795259124327286
+      ]
+    },
+    {
+      "model": "Lasso alpha1",
+      "weighting": "campaign_balanced",
+      "n_boot_effective": 2000,
+      "model_R2_mean": 0.1887117881091009,
+      "model_R2_CI95": [
+        -0.09899545147770371,
+        0.3814701585146823
+      ],
+      "model_MAE_mean": 2.5740102277157493,
+      "model_MAE_CI95": [
+        2.1146352929856183,
+        3.089154199461181
+      ],
+      "delta_R2_vs_dummy_mean": 0.3206120497871406,
+      "delta_R2_vs_dummy_CI95": [
+        0.07030942938518567,
+        0.5229165504208895
+      ],
+      "delta_MAE_vs_dummy_mean": -0.43078446192538994,
+      "delta_MAE_vs_dummy_CI95": [
+        -0.9037023572859365,
+        0.016904533906527942
+      ]
+    }
+  ]
+}

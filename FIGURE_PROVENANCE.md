@@ -24,4 +24,5 @@ Submission-facing scientific figures in this repository must be generated from r
 - Post-test failure and XML damage metadata are audit/context metadata and are not deployable pre-test predictors.
 - Boundary-extension rows are single-specimen probes and should not be presented as a stable external-validation set.
 - The R31 verified public-data expansion figure is a robustness synthesis for the 111/19 derived chain; it should not be read as independent external validation.
+- R42_Fig1-R42_Fig4 are generated from R42 analysis outputs. They summarize the three-stage framework, expanded-chain validation contrast, post-freeze external-domain test and bounded conservative deliverable. They are script-generated scientific/technical figures, not AI-generated evidence.
 - Source data and scripts are included in the reproducibility repository for traceability.

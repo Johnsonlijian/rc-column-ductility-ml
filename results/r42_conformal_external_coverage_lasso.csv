@@ -1,0 +1,5 @@
+model,weighting,alpha,calibration_variant,margin_q,n_external,covered_fraction,per_family_coverage
+Lasso alpha1,campaign_balanced,0.1,specimen_level,3.849401401609783,32,1.0,"{""mo_2000"": 1.0, ""wight_1973"": 1.0, ""zhou_1987"": 1.0}"
+Lasso alpha1,campaign_balanced,0.1,campaign_level_max,8.62253083917979,32,1.0,"{""mo_2000"": 1.0, ""wight_1973"": 1.0, ""zhou_1987"": 1.0}"
+Lasso alpha1,campaign_balanced,0.25,specimen_level,2.2170328380351974,32,0.65625,"{""mo_2000"": 1.0, ""wight_1973"": 0.5, ""zhou_1987"": 0.5555555555555556}"
+Lasso alpha1,campaign_balanced,0.25,campaign_level_max,4.922026542559711,32,1.0,"{""mo_2000"": 1.0, ""wight_1973"": 1.0, ""zhou_1987"": 1.0}"
