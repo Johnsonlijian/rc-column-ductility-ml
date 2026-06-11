@@ -1,4 +1,4 @@
-"""R42 rescue headline figures, generated only from r42 result CSVs.
+"""R42 bounded-deployment headline figures, generated only from r42 result CSVs.
 
 Outputs (png/pdf/svg) to upgraded_figures/:
 - R42_Fig1_framework            three-stage source-aware framework schematic
@@ -93,7 +93,7 @@ def fig1_framework() -> None:
         "#fdf3e7")
     box(7.0, 2.5, 2.9, 2.6, "Stage 3 - Bounded delivery",
         ["Expanded chain", "111 specimens / 19 campaigns", "",
-         "Closed-form screening equation", "+ certified conservative margin", "+ applicability statement"],
+         "Closed-form screening equation", "+ audited conservative margin", "+ applicability statement"],
         "#edf6f0")
     arrow(3.1, 3.8, 3.6, 3.8)
     arrow(6.5, 3.8, 7.0, 3.8)
@@ -252,7 +252,7 @@ def fig4_bounded_deliverable() -> None:
     ax.set_xlabel("Specimens sorted by observed ductility")
     ax.set_ylabel("Displacement ductility")
     ax.legend(frameon=False, fontsize=7.0, loc="upper left", bbox_to_anchor=(0.0, 0.78))
-    ax.set_title("A. Certified conservative screening bound (group-conformal, $\\alpha$ = 0.10)",
+    ax.set_title("A. Audited conservative screening bound (group-conformal, $\\alpha$ = 0.10)",
                  loc="left", fontsize=10.0, weight="bold")
     ax.grid(axis="y", color=COLORS["grid"], linewidth=0.5, zorder=0)
     for spine in ["top", "right"]:
