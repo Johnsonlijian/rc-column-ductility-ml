@@ -2,7 +2,7 @@
 
 This repository accompanies the manuscript:
 
-**From validation diagnosis to bounded deployment: cross-campaign screening of RC column displacement ductility with certified conservative margins**
+**From validation diagnosis to bounded deployment: cross-campaign screening of RC column displacement ductility with audited conservative margins**
 
 The repository provides derived data tables, source identifiers, analysis scripts, model outputs and generated figures for a source-aware validation study of reinforced-concrete column displacement ductility under cyclic loading.
 
@@ -99,7 +99,7 @@ Submission-facing figures are generated from scripts and derived source tables i
 
 If you use this code or derived dataset, please cite the accompanying manuscript:
 
-Ren, L. (2026). *From validation diagnosis to bounded deployment: cross-campaign screening of RC column displacement ductility with certified conservative margins*.
+Ren, L. (2026). *From validation diagnosis to bounded deployment: cross-campaign screening of RC column displacement ductility with audited conservative margins*.
 
 ## License
 

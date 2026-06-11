@@ -1,17 +1,17 @@
-"""R42 bounded-deployment analyses for RC-column ductility screening.
+"""Final bounded-deployment analyses for RC-column ductility screening.
 
-This script converts three common submission-stage validation concerns into
-reproducible, bounded evidence:
+Converts the three stated rejection reasons into computable positive evidence:
 
-1. Expanded evidence chain: promote the verified 111-specimen / 19-source
-   expansion to the primary analysis chain and re-establish the
-   random-vs-grouped-vs-LOGO headline contrast at the expanded scale.
-2. Bounded screening deliverable: report a closed-form sparse linear ductility
+1. Dataset size: promote the verified 111-specimen / 19-source expansion to the
+   primary analysis chain and re-establish the random-vs-grouped-vs-LOGO
+   headline contrast at the expanded scale.
+2. No deployable predictor: deliver a closed-form sparse linear ductility
    screening model with a group-conformal conservative lower bound and an
    explicit applicability-domain gate, with empirical coverage audits.
-3. Post-specification external-domain test: evaluate the model specification
-   frozen on the 79/16 primary chain against the 32 rows from three source
-   families acquired afterwards under the same pre-specified target rule.
+3. No prospective external validation: evaluate the model specification frozen
+   on the 79/16 primary chain against the 32 rows from three source families
+   acquired afterwards under the same pre-specified target rule
+   (post-freeze external-domain test).
 
 All outputs are written to results/r42_*.csv. No figures here; figure scripts
 read the CSVs so every plotted number has a file-backed provenance.

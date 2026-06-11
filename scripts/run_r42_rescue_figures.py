@@ -1,4 +1,4 @@
-"""R42 bounded-deployment headline figures, generated only from r42 result CSVs.
+"""Final bounded-deployment headline figures, generated only from derived result CSVs.
 
 Outputs (png/pdf/svg) to upgraded_figures/:
 - R42_Fig1_framework            three-stage source-aware framework schematic
@@ -93,7 +93,7 @@ def fig1_framework() -> None:
         "#fdf3e7")
     box(7.0, 2.5, 2.9, 2.6, "Stage 3 - Bounded delivery",
         ["Expanded chain", "111 specimens / 19 campaigns", "",
-         "Closed-form screening equation", "+ audited conservative margin", "+ applicability statement"],
+        "Closed-form screening equation", "+ audited conservative margin", "+ applicability statement"],
         "#edf6f0")
     arrow(3.1, 3.8, 3.6, 3.8)
     arrow(6.5, 3.8, 7.0, 3.8)
